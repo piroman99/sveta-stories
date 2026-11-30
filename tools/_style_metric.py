@@ -37,24 +37,28 @@ def metrics(path, w=800):
     flat = float((grad < 2.0).mean())
     hsv = np.asarray(im.convert("HSV")).astype(np.float32)
     sat = float(hsv[:, :, 1].mean() / 255.0)
+    # доля ЯВНО ЗЕЛЁНЫХ пикселей: тон 55…115 (из 255) при заметной насыщенности
+    # и не в тени — по этому числу ловится «слишком зелено для октября»
+    h, s, v = hsv[:, :, 0], hsv[:, :, 1], hsv[:, :, 2]
+    grn = float(((h > 55) & (h < 115) & (s > 60) & (v > 40)).mean())
     cols = []
     for y in range(0, im.height - 63, 64):
         for x in range(0, im.width - 63, 64):
             blk = a[y:y + 64, x:x + 64].reshape(-1, 3)
             cols.append(len(np.unique(blk, axis=0)))
     return {"flat": flat, "col64": float(np.mean(cols)) if cols else 0.0,
-            "sat": sat, "size": im.size}
+            "sat": sat, "grn": grn, "size": im.size}
 
 
 def main():
     paths = sys.argv[1:]
     if not paths:
         sys.exit(__doc__)
-    print("%-46s %6s %7s %6s" % ("файл", "flat", "col64", "sat"))
+    print("%-46s %6s %7s %6s %6s" % ("файл", "flat", "col64", "sat", "зелень"))
     for p in paths:
         m = metrics(p)
-        print("%-46s %6.3f %7.0f %6.3f" % (os.path.basename(p), m["flat"],
-                                           m["col64"], m["sat"]))
+        print("%-46s %6.3f %7.0f %6.3f %6.3f" % (os.path.basename(p), m["flat"],
+                                                  m["col64"], m["sat"], m["grn"]))
 
 
 if __name__ == "__main__":
