@@ -1,0 +1,21 @@
+# python
+__pycache__/
+*.pyc
+
+# локальный ключ PlusVibe, если появится в проекте
+.pv_key
+
+# скриншоты и черновики проверок
+_shots/
+
+# мастера озвучки (wav) и временные файлы — только локально,
+# в репо едет mp3 (64k моно 24 кГц) + _vo/manifest.json
+_vo/raw/
+_vo/mp3/
+_vo/_tmp/
+_vo/.gen.lock
+
+# временные файлы сборки
+*.tmp
+.commitmsg.tmp
+@.commitmsg.tmp
