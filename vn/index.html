@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d1117">
+<!-- бета: убирает адресную строку при запуске с иконки «На экран Домой» (iOS/Android) -->
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Света. Истории">
+<title>Как Света провела выходной и что из этого вышло — истории про Свету</title>
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="stage">
+    <div id="bg-a" class="bg"></div>
+    <div id="bg-b" class="bg"></div>
+    <!-- ПРЕДМЕТЫ СЦЕНЫ (статичные): скамейка под сидящим персонажем и т.п.
+         Отдельный слой именно для того, чтобы предмет НЕ дышал вместе со спрайтом
+         (правка Ивана 2026-11-05: «скамейка не должна вибрировать вместе с поэтом»).
+         Ставится по узлу: nd.prop = {src, left, bottom, h} в content.js. -->
+    <div id="props" aria-hidden="true"><img class="prop" alt=""></div>
+    <div id="cast">
+      <img class="sprite" data-slot="0" alt="">
+      <img class="sprite" data-slot="1" alt="">
+    </div>
+    <div id="vignette"></div>
+
+    <!-- ТИТР-СЛОЙ КАДРА: надписи, которые раньше вжигались в PNG (плашка вопроса,
+         лозунг, чип «два места»). Живут ПО СТРАНИЦАМ (pg.ovl в content.js):
+         страница = фраза, поэтому строка появляется вместе со своей фразой. -->
+    <div id="ovl" aria-hidden="true"></div>
+
+    <!-- Перебивка между сценами: акварельная «промокашка» на время смены фона.
+         Нужна, чтобы смена кадра не выглядела рывком; текст и надписи не трогает. -->
+    <div id="brk" aria-hidden="true"></div>
+
+    <!-- Долгий переход в кабинет Старика (из пролога-крыльца в флешбэк):
+         затемнение → лого в темноте → осветление. Узел помечается trans:"fade". -->
+    <div id="trans" aria-hidden="true"><img id="translogo" class="tlogo" src="img/trans_logo.png" alt=""></div>
+
+    <!-- тулбар: авто / тумблеры текст / голос / музыка -->
+    <div id="tools">
+      <button id="t-auto"  class="tg wide" title="Авто-режим (листается само)">Авто</button>
+      <button id="t-pause" class="tg" title="Пауза / продолжить (P)" hidden>⏸</button>
+      <button id="t-text"  class="tg" title="Текст (подстрочник)">Aa</button>
+      <button id="t-voice" class="tg" title="Голос закадра">🎙</button>
+      <button id="t-music" class="tg" title="Музыка">♪</button>
+      <button id="t-full"  class="tg" title="Полный экран">⛶</button>
+      <!-- Оглавление доступно и из середины игры (Иван 2026-11-10, вариант A:
+           иконка-книжка в ряду). На заставке прячется: там есть большая кнопка. -->
+      <button id="t-toc"   class="tg" title="Оглавление" style="display:none">📖</button>
+      <!-- в портрете ряд кнопок прячется за этот тумблер (см. style.css) -->
+      <button id="t-menu"  class="tg" aria-expanded="false" title="Кнопки">☰</button>
+    </div>
+
+    <!-- Титры: обложка рассказа. Сверху — серия мелкой надписью, по центру —
+         название крупно в две-три строки, под ним — вторая половина названия.
+         Название приходит из content.js (D.title), вторая строка — D.episode. -->
+    <section id="title" class="screen show">
+      <div class="title-inner">
+        <p class="sub kicker">Света · Истории</p>
+        <h1 id="tt">Как Света провела выходной</h1>
+        <p class="ep" id="tep">и что из этого вышло</p>
+        <button id="start">Начать</button>
+        <button id="toc-open" class="ghost">Оглавление</button>
+        <div id="pl" class="pl"><div id="plbar"></div></div>
+        <p id="pltext" class="pltext"></p>
+        <button id="teaser" class="ghost" hidden>▶ Тизер</button>
+        <p class="by" id="byline"></p>
+      </div>
+    </section>
+
+    <!-- Оглавление «как в книге» (запрос Ивана 2026-11-09). Главы и кадры;
+         что ещё не пройдено — с замком и не нажимается. Прогресс помнит
+         localStorage, список строится в app.js (TOC). -->
+    <section id="toc" class="screen" aria-hidden="true">
+      <div class="toc-inner">
+        <div class="toc-head">
+          <h2 class="toc-ttl">Оглавление</h2>
+          <button id="toc-x" class="toc-x" title="Закрыть (Esc)">✕</button>
+        </div>
+        <div class="toc-list" id="toclist"></div>
+        <div class="toc-foot">
+          <span class="toc-note" id="tocnote"></span>
+          <button id="toc-reset" class="toc-reset" title="Забыть, что пройдено">Сбросить прогресс</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПАСХАЛКА «iddqd»: быстрый переход на нужную страницу — чтобы смотреть
+         кадры и спрайты, не правя адрес руками. Открывается набором iddqd на
+         клавиатуре или пятью тапами по названию главы (логотипу на заставке).
+         Прогресс при переходе НЕ пишется: иначе «Продолжить» уехало бы туда,
+         куда прыгнули. Поле принимает номер страницы («42») или узел со
+         страницей внутри него («alley 4»). -->
+    <section id="jump" class="screen" aria-hidden="true">
+      <div class="jump-inner">
+        <div class="jump-head">
+          <h2 class="jump-ttl">Переход на страницу</h2>
+          <button id="jump-x" class="jump-x" title="Закрыть (Esc)">✕</button>
+        </div>
+        <form id="jump-form" class="jump-form">
+          <input id="jump-in" class="jump-in" type="text" inputmode="numeric"
+                 autocomplete="off" spellcheck="false" placeholder="42 или alley 4"
+                 aria-label="Страница">
+          <button id="jump-go" class="jump-go" type="submit">Перейти</button>
+        </form>
+        <p class="jump-hint" id="jump-hint"></p>
+      </div>
+    </section>
+
+    <!-- Видео-узел: интро-значок -->
+    <div id="vlayer" hidden>
+      <video id="znak" playsinline preload="auto"></video>
+      <button id="vskip">Пропустить ▸</button>
+    </div>
+
+    <!-- Посвящение: сразу после лого-значка, до первой сцены пролога.
+         Текст — дословно из рассказа (строки 1 и 3 файла story.txt). -->
+    <section id="ded" class="screen" aria-hidden="true">
+      <div class="ded-inner">
+        <p class="ded-l1" id="ded-l1"></p>
+        <p class="ded-l2" id="ded-l2"></p>
+      </div>
+    </section>
+
+    <!-- Навигация: назад / далее -->
+    <div id="nav">
+      <button id="prev" title="Назад (←)">‹</button>
+      <button id="next" title="Далее (→)">›</button>
+    </div>
+
+    <!-- Диалог -->
+    <div id="hud">
+      <div id="chapter"></div>
+      <div id="box">
+        <div id="name"></div>
+        <div id="text"></div>
+        <div id="hint">▸ пробел / клик — далее · ← — назад</div>
+      </div>
+    </div>
+
+    <!-- Конец серии -->
+    <section id="end" class="screen">
+      <div class="title-inner">
+        <p class="endkicker">Конец первой серии</p>
+        <h2 class="endttl">Ждите следующих серий</h2>
+        <div class="endbtns">
+          <button id="e-menu">В меню</button>
+          <button id="e-credits" class="ghost">Титры</button>
+          <button id="e-teaser" class="ghost" hidden>▶ Тизер</button>
+        </div>
+        <p class="by" id="e-byline"></p>
+      </div>
+    </section>
+
+    <!-- Титры: кинематографический ролл (появляются в конце серии сами) -->
+    <section id="credits" class="screen" aria-hidden="true">
+      <div class="cr-stars" aria-hidden="true"><i class="l0"></i><i class="l1"></i><i class="l2"></i></div>
+      <div class="cr-view" id="crview">
+        <div class="cr-roll" id="crlist"></div>
+      </div>
+      <button id="cr-skip" class="ghost crskip">Пропустить ▸</button>
+    </section>
+
+    <!-- Кинозал (тизер/AVM) -->
+    <div id="cinema" hidden>
+      <video id="avm" playsinline preload="none"></video>
+      <div id="chint">Разверните телефон — кадр станет больше</div>
+      <button id="skip">Пропустить ▸</button>
+    </div>
+  </div>
+
+  <div id="toast" role="status"></div>
+  <audio id="music" loop preload="auto"></audio>
+  <audio id="voice" preload="auto"></audio>
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
