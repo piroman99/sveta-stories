@@ -31,7 +31,7 @@ def main():
     data = json.loads(open(os.path.join(ROOT, 'vn', 'content.js'), encoding='utf-8')
                       .read().split('window.VN = ', 1)[1].rsplit(';', 1)[0])
     ids = [n['id'] for n in data['nodes']]
-    i_week = ids.index('skameyka')
+    i_week = ids.index('utro')
 
     b = Browser(1600, 900)
     try:
