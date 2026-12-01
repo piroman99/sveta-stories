@@ -7,6 +7,12 @@
 Формат — веб, 16:9 full-bleed, тот же движок, что у «Зарянки» и «Светы».
 Графический роман на бумаге — производная от веб-версии.
 
+**[Читать: piroman99.github.io/sveta-stories/vn](https://piroman99.github.io/sveta-stories/vn/)**
+
+![Обложка](docs/live-cover.png)
+
+![Страница](docs/live-page.png)
+
 ## Сквозная линия: Константин
 
 Несколько серий про одного героя, конец счастливый.
@@ -54,6 +60,20 @@ python3 tools/_music_check.py    # проверка тем: смена толь�
   прогресс в `localStorage`).
 
 Текст, кадры и сборка — nanobot 🐈; сюжет, правки и отбор кадров — Иван Карпухин.
+
+## Правка и публикация
+
+```sh
+python3 tools/_stories_pages.py --wait 480   # сверить живой Pages с локальной сборкой (md5)
+python3 tools/_stories_live.py               # живой сайт в headless: темы, паузы, js-ошибки
+python3 tools/_stories_cover.py              # обложка на 390×844 / 1280×720 / 1920×1080
+python3 tools/_stories_shot.py skameyka 4    # снимок конкретной страницы живого сайта
+python3 tools/_prune_vn.py [--write]         # лишние файлы в собранной vn/
+python3 tools/_stories_secrets.py            # ключи/домашние пути в публичном репо
+```
+
+Пуш — `python3 tools/_git.py push` (в песочнице не работает `cd && git push`).
+Сообщение коммита — из файла `@.commitmsg.tmp`: кириллица в командной строке ловится гвардом.
 
 ## Права
 
