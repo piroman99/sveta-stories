@@ -76,7 +76,7 @@ def parse_script(path):
     cur = None
     buf = []
     music = []          # [(ключ, файл)] из строк "# music: ключ | файл.mp3"
-    state = {'bg': None}
+    state = {'bg': None, 'music': None}
 
     def flush():
         nonlocal buf
@@ -95,7 +95,8 @@ def parse_script(path):
                     parts = [p.strip() for p in body[len('node:'):].split('|')]
                     if len(parts) != 3:
                         sys.exit('битая строка узла: %r' % line)
-                    cur = {'id': parts[0], 'label': parts[1], 'bg': parts[2], 'pages': []}
+                    cur = {'id': parts[0], 'label': parts[1], 'bg': parts[2],
+                           'music': None, 'pages': []}
                     nodes.append(cur)
                     state['bg'] = None      # @bg живёт до следующего @bg, но не через узел
                 elif body.startswith('music:'):
@@ -103,6 +104,13 @@ def parse_script(path):
                     if len(parts) != 2:
                         sys.exit('битая строка музыки: %r' % line)
                     music.append((parts[0], parts[1]))
+                continue
+            if line.strip().startswith('@music '):
+                flush()
+                key = line.strip()[len('@music '):].strip()
+                if cur is None:
+                    sys.exit('@music вне узла: %r' % line)
+                cur['music'] = key     # тема узла, действует до конца узла
                 continue
             if line.strip().startswith('@bg '):
                 flush()
@@ -247,8 +255,12 @@ def main():
                 out['vo'], out['vwho'] = v
             pages.append(out)
         total += len(pages)
+        nd_key = nd.get('music') or music_key
+        if nd_key and nd_key not in music_map:
+            sys.exit('узел %s: темы %r нет среди # music: (%s)'
+                     % (nd['id'], nd_key, ', '.join(music_map) or 'нет'))
         out_nodes.append({'id': nd['id'], 't': 'scene', 'label': nd['label'],
-                          'music': music_key,
+                          'music': nd_key,
                           'bg': 'img/%s.webp' % bg, 'pages': pages})
         chapters.append({'t': nd['label'], 'items': [[nd['id'], '']]})
 
@@ -275,7 +287,10 @@ def main():
         fh.write(';\n')
     print('content.js -> %d узлов / %d страниц' % (len(out_nodes), total))
     if music_map:
-        print('  музыка: %s (%s)' % (music_key, ', '.join(music_map.values())))
+        print('  музыка: default %s (%s)' % (music_key, ', '.join(music_map.values())))
+        for nd in out_nodes:
+            if nd['music'] != music_key:
+                print('    узел %-11s тема %s' % (nd['id'], nd['music'] or '—'))
     for nd in out_nodes:
         print('  %-10s %-12s %2d стр.  %s' % (nd['id'], nd['label'], len(nd['pages']), nd['bg']))
     if skipped:

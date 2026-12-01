@@ -46,7 +46,8 @@ window.VN = {
  "voVer": 0,
  "avm": "",
  "music": {
-  "main": "audio/sveta_main.mp3"
+  "vyhodnoy": "audio/stories_vyhodnoy.mp3",
+  "buden": "audio/stories_buden.mp3"
  },
  "chars": {},
  "chapters": [
@@ -101,7 +102,7 @@ window.VN = {
    "id": "utro",
    "t": "scene",
    "label": "Суббота",
-   "music": "main",
+   "music": "vyhodnoy",
    "bg": "img/k00_utro_room.webp",
    "pages": [
     {
@@ -128,7 +129,7 @@ window.VN = {
    "id": "vyhodnoy",
    "t": "scene",
    "label": "Кино и Макдональдс",
-   "music": "main",
+   "music": "vyhodnoy",
    "bg": "img/k02_mcdonalds.webp",
    "pages": [
     {
@@ -149,7 +150,7 @@ window.VN = {
    "id": "mashina",
    "t": "scene",
    "label": "Машина",
-   "music": "main",
+   "music": "vyhodnoy",
    "bg": "img/f06_club_merc.webp",
    "pages": [
     {
@@ -167,7 +168,7 @@ window.VN = {
    "id": "skameyka",
    "t": "scene",
    "label": "Скамейка",
-   "music": "main",
+   "music": "vyhodnoy",
    "bg": "img/k05_bench_night.webp",
    "pages": [
     {
@@ -218,7 +219,7 @@ window.VN = {
    "id": "ponedelnik",
    "t": "scene",
    "label": "Понедельник",
-   "music": "main",
+   "music": "buden",
    "bg": "img/k01_yard_day.webp",
    "pages": [
     {
