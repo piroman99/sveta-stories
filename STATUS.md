@@ -332,3 +332,23 @@ checkpoint, а поведение gpt-image-2: оно рисует «краси�
   После переключения — сверить Pages побайтово и дать ссылку.
   Открытый вопрос: `STATUS.md` (журнал с ценами) тоже станет публичным — оставляем?
 
+## Опубликовано (2026-12-01, поздний вечер)
+
+- Иван переключил репо в публичный и включил Pages (Deploy from a branch, `main`, `/`).
+  Живой адрес **https://piroman99.github.io/sveta-stories/vn/**
+- **Pages сверен побайтово:** `tools/_stories_pages.py` — 14/14 совпало (content.js,
+  index.html, app.js, style.css, 7 кадров, 3 mp3).
+- **Живая проверка `tools/_stories_live.py` = ok:** движок открывается, заголовок и темы
+  узлов совпадают с `content.js`, в `<audio>` играет `stories_vyhodnoy5b.mp3`,
+  на «Понедельнике» ОДНА смена на `stories_buden.mp3` (шаг 11), пауз и откатов нет,
+  js-ошибок 0.
+- **Обложка `tools/_stories_cover.py` = ok:** на 390×844 (эмуляция CDP — headless
+  игнорирует `--window-size` для `innerWidth`), 1280×720 и 1920×1080 перелива нет,
+  заголовок в 2 строки на телефоне, в 1 на 16:9.
+- **Чистка собранной игры:** `tools/_prune_vn.py` нашёл и убрал осиротевший
+  `vn/audio/stories_vyhodnoy.mp3` (2.39 МБ — тема, которую больше не играем);
+  в `assets/` исходники остались.
+- `STATUS.md` остаётся в публичном репо (решение Ивана: «да, устроит»).
+- Инструменты проверки в репо: `_stories_pages.py`, `_stories_vis.py`, `_stories_live.py`,
+  `_stories_cover.py`, `_prune_vn.py`.
+
