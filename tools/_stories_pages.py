@@ -45,14 +45,23 @@ def wanted():
         for pg in nd.get('pages', []):
             if pg.get('bg'):
                 cand.append('vn/' + pg['bg'])
+            vo = pg.get('vo')
+            if isinstance(vo, str):
+                cand.append('vn/' + vo)
+            elif isinstance(vo, list):
+                cand.extend('vn/' + v for v in vo)
         for rel in cand:
             if rel not in rels:
                 rels.append(rel)
-    adir = os.path.join(ROOT, 'vn', 'audio')
-    if os.path.isdir(adir):
+    for sub in ('audio', os.path.join('audio', 'vo')):
+        adir = os.path.join(ROOT, 'vn', sub)
+        if not os.path.isdir(adir):
+            continue
         for nm in sorted(os.listdir(adir)):
             if nm.endswith(('.mp3', '.ogg', '.m4a')):
-                rels.append('vn/audio/' + nm)
+                rel = 'vn/' + sub.replace(os.sep, '/') + '/' + nm
+                if rel not in rels:
+                    rels.append(rel)
     return rels
 
 

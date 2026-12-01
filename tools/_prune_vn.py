@@ -14,6 +14,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 VN = os.path.join(ROOT, 'vn')
 WRITE = '--write' in sys.argv
+# картинки, которые берёт не content.js, а index.html/app.js — их не трогаем
+KEEP = {'logo.png', 'trans_logo.png'}
 
 
 def main():
@@ -23,24 +25,43 @@ def main():
     for rel in (data.get('music') or {}).values():
         used.add(rel.replace('\\', '/'))
     for nd in data['nodes']:
-        for rel in (nd.get('bg'),) + tuple(p.get('bg') for p in nd.get('pages', [])):
+        rels = [nd.get('bg')] + [p.get('bg') for p in nd.get('pages', [])]
+        for p in nd.get('pages', []):
+            vo = p.get('vo')
+            if isinstance(vo, str):
+                rels.append(vo)
+            elif isinstance(vo, list):
+                rels.extend(vo)
+        for rel in rels:
             if rel:
                 used.add(rel.replace('\\', '/'))
 
-    adir = os.path.join(VN, 'audio')
-    stray = []
-    for nm in sorted(os.listdir(adir)):
-        rel = 'audio/' + nm
-        if rel not in used:
-            stray.append(nm)
-    print('в content.js занято:', ', '.join(sorted(x for x in used if x.startswith('audio/'))) or '-')
-    for nm in stray:
-        p = os.path.join(adir, nm)
-        print('  лишний: %-32s %d Б' % (nm, os.path.getsize(p)))
-        if WRITE:
-            os.remove(p)
-    if not stray:
-        print('  лишних файлов нет')
+    # каталоги, где могут остаться файлы прежних версий
+    dirs = [os.path.join(VN, 'audio'), os.path.join(VN, 'audio', 'vo'),
+            os.path.join(VN, 'img')]
+    total = 0
+    for d in dirs:
+        if not os.path.isdir(d):
+            continue
+        stray = []
+        for nm in sorted(os.listdir(d)):
+            p = os.path.join(d, nm)
+            if not os.path.isfile(p):
+                continue
+            rel = os.path.relpath(p, VN).replace('\\', '/')
+            if rel not in used and nm not in KEEP:
+                stray.append(nm)
+        if not stray:
+            continue
+        print('  в %s:' % os.path.relpath(d, VN))
+        for nm in stray:
+            p = os.path.join(d, nm)
+            print('    лишний: %-34s %7.1f КБ' % (nm, os.path.getsize(p) / 1024.0))
+            total += 1
+            if WRITE:
+                os.remove(p)
+    print('занято в content.js: %d файлов' % len(used))
+    print('лишних: %d%s' % (total, '' if WRITE else ' (пробный прогон, для удаления — --write)'))
     return 0
 
 

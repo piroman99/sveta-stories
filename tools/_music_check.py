@@ -62,8 +62,8 @@ def main():
             fails.append('узел %s: темы %r нет в D.music' % (nd['id'], nd['music']))
 
     ids = [n['id'] for n in data['nodes']]
-    i_weekend = ids.index('skameyka')
-    i_buden = ids.index('ponedelnik')
+    i_weekend = ids.index('utro')
+    i_buden = ids.index('vtornik')
 
     srv, port = serve()
     b = Browser(1280, 720)
@@ -76,7 +76,7 @@ def main():
         b.js('document.querySelector("#start") && document.querySelector("#start").click(), 1')
         time.sleep(1.5)
         seen = []
-        for step in range(18):
+        for step in range(26):
             st = json.loads(b.js(PROBE) or 'null')
             if st:
                 seen.append((step, st.get('key'), round(st.get('t', 0), 2),

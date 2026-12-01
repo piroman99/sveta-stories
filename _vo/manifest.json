@@ -1,0 +1,731 @@
+{
+ "utro_00_0": {
+  "sha": "dbddb453a0d2520b",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_00_0_0.wav",
+  "text": "Будильник она не завела с вечера: в выходной он не нужен. И проснулась сама, от солнца. Полоса света лежала поперёк обоев, и в ней медленно поворачивалась пыль",
+  "dur": 13.42,
+  "price": 0.9
+ },
+ "utro_01_0": {
+  "sha": "19a75c0fe8250772",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_01_0_0.wav",
+  "text": "Половина двенадцатого. Форточка была открыта всю ночь, и в комнате стоял холод. В квартире тихо, на кухне бормотало радио, во дворе кто-то выбивал ковёр, глухо, с паузами",
+  "dur": 14.79,
+  "price": 0.97
+ },
+ "utro_02_0": {
+  "sha": "ebabf8f6253b5192",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_02_0_0.wav",
+  "text": "На столе лежали конспекты, чашка от вчерашнего чая и две кассеты. На коробках чужой рукой, крупно, синей пастой Наутилус И Чиж Кассеты были переписаны с чужого магнитофона, и она знала, чей это почерк",
+  "dur": 18.47,
+  "price": 1.14
+ },
+ "utro_03_0": {
+  "sha": "b6408aa14e791914",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_03_0_0.wav",
+  "text": "Костя жил в соседнем подъезде и был на год старше, единственное преимущество, которое у него было. Он добивался её с весны: провожал до дома, ждал после смены, приносил кассеты. В гараже у знакомого платили мало, и половина уходила на бензин: отцовскую Шестёрку Ему давали только по воскресеньям",
+  "dur": 21.19,
+  "price": 1.67
+ },
+ "utro_04_0": {
+  "sha": "4c31f71db745a726",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_04_0_0.wav",
+  "text": "На кухне мама пила чай и слушала Маяк",
+  "dur": 3.92,
+  "price": 0.21
+ },
+ "utro_04_1": {
+  "sha": "f79f0f2dc0a3aece",
+  "role": "mama",
+  "voice": "Gacrux",
+  "file": "utro_04_1_0.wav",
+  "text": "Ты бы хоть вставала как человек",
+  "dur": 2.71,
+  "price": 0.18
+ },
+ "utro_04_2": {
+  "sha": "e7d86e651e63da92",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_04_2_0.wav",
+  "text": "Сказала она без злости",
+  "dur": 2.74,
+  "price": 0.13
+ },
+ "utro_04_3": {
+  "sha": "abcc5a89739bbe59",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "utro_04_3_0.wav",
+  "text": "Выходной",
+  "dur": 1.01,
+  "price": 0.05
+ },
+ "utro_04_4": {
+  "sha": "b3e990dda931e486",
+  "role": "mama",
+  "voice": "Gacrux",
+  "file": "utro_04_4_0.wav",
+  "text": "Вот именно",
+  "dur": 1.39,
+  "price": 0.06
+ },
+ "utro_04_5": {
+  "sha": "a44e8fe5b17ace26",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_04_5_0.wav",
+  "text": "Про Костю у мамы была одна фраза, всегда одна и та же Сын слесаря с третьего этажа Дальше можно было не продолжать, там уже всё было сказано, просто вслух не произносилось",
+  "dur": 12.91,
+  "price": 0.97
+ },
+ "utro_05_0": {
+  "sha": "de09ae91908d5400",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_05_0_0.wav",
+  "text": "Она стояла у окна с чашкой и никуда не спешила. Двор был залит солнцем, листва лежала вдоль бордюра, из форточки тянуло мокрой листвой и дымом. До вечера от неё ничего не требовалось",
+  "dur": 15.17,
+  "price": 1.03
+ },
+ "vyhodnoy_00_0": {
+  "sha": "8c6ad19e1e15528a",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vyhodnoy_00_0_0.wav",
+  "text": "Денег хватило на кино и на Макдональдс В кино она положила голову ему на плечо, просто потому, что было неудобно сидеть,, а он до конца сеанса боялся вздохнуть",
+  "dur": 11.87,
+  "price": 0.9
+ },
+ "vyhodnoy_01_0": {
+  "sha": "4b3fa9ab88bc8e15",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vyhodnoy_01_0_0.wav",
+  "text": "У кассы он считал мелочь, а она смотрела в сторону, на плакат с клоуном, и делала вид, что изучает меню. Она сказала",
+  "dur": 9.25,
+  "price": 0.66
+ },
+ "vyhodnoy_01_1": {
+  "sha": "6f063e4e9c7e5c92",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "vyhodnoy_01_1_0.wav",
+  "text": "Давай я",
+  "dur": 1.28,
+  "price": 0.04
+ },
+ "vyhodnoy_01_2": {
+  "sha": "bb37049dffadafb6",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vyhodnoy_01_2_0.wav",
+  "text": "Он сказал",
+  "dur": 1.25,
+  "price": 0.06
+ },
+ "vyhodnoy_01_3": {
+  "sha": "9ba4cc247fa8e191",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "vyhodnoy_01_3_0.wav",
+  "text": "У меня есть",
+  "dur": 2.97,
+  "price": 0.07
+ },
+ "vyhodnoy_01_4": {
+  "sha": "756db959b18b3838",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vyhodnoy_01_4_0.wav",
+  "text": "Мелочи не хватило на два больших",
+  "dur": 3.05,
+  "price": 0.19
+ },
+ "vyhodnoy_02_0": {
+  "sha": "f8edd1c4d50f8156",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vyhodnoy_02_0_0.wav",
+  "text": "Потом они сидели у окна. Она ела картошку, облизывала пальцы и смеялась над парнем, который не мог открыть коробку. Он смотрел, как она смеётся, и запоминал",
+  "dur": 11.91,
+  "price": 0.89
+ },
+ "vyhodnoy_03_0": {
+  "sha": "9d44cffed90f7ac3",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vyhodnoy_03_0_0.wav",
+  "text": "С этого дня он стал на что-то надеяться. Надежда была нелепая и тихая: позвонить, придумать повод, принести гвоздики. Она брала трубку. Она не отказывала. Она и не обещала, так умеют только в восемнадцать, когда вся жизнь ещё впереди и ни одна дверь не захлопнулась",
+  "dur": 22.23,
+  "price": 1.5
+ },
+ "skameyka_00_0": {
+  "sha": "32fb98f499257a7b",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "skameyka_00_0_0.wav",
+  "text": "Он постоял ещё немного и вышел из-за баков",
+  "dur": 4.54,
+  "price": 0.24
+ },
+ "skameyka_01_0": {
+  "sha": "8aa46bbd84865020",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "skameyka_01_0_0.wav",
+  "text": "Ты чего?",
+  "dur": 1.29,
+  "price": 0.05
+ },
+ "skameyka_01_1": {
+  "sha": "34fc729ad0abd5f2",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "skameyka_01_1_0.wav",
+  "text": "Ничего. Просто",
+  "dur": 2.89,
+  "price": 0.08
+ },
+ "skameyka_01_2": {
+  "sha": "c46cd3be4b5fbfe0",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "skameyka_01_2_0.wav",
+  "text": "Он сел на скамейку первым, и она села рядом, будто делала ему одолжение",
+  "dur": 6.84,
+  "price": 0.41
+ },
+ "skameyka_02_0": {
+  "sha": "f117824ed35716fd",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "skameyka_02_0_0.wav",
+  "text": "Он спросил не про машину, а про марку",
+  "dur": 3.84,
+  "price": 0.21
+ },
+ "skameyka_02_1": {
+  "sha": "e7880e2909e0c271",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "skameyka_02_1_0.wav",
+  "text": "Это мерседес?",
+  "dur": 2.08,
+  "price": 0.08
+ },
+ "skameyka_02_2": {
+  "sha": "8906b4e7ac640edc",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "skameyka_02_2_0.wav",
+  "text": "Не знаю. Чёрный",
+  "dur": 2.33,
+  "price": 0.09
+ },
+ "skameyka_02_3": {
+  "sha": "b7707131f9cc8ff4",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "skameyka_02_3_0.wav",
+  "text": "Он кивнул, будто это что-то объясняло",
+  "dur": 2.95,
+  "price": 0.21
+ },
+ "skameyka_03_0": {
+  "sha": "6f89236a562797a7",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "skameyka_03_0_0.wav",
+  "text": "Потом всё-таки",
+  "dur": 1.71,
+  "price": 0.08
+ },
+ "skameyka_03_1": {
+  "sha": "7aee7ff80551c86c",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "skameyka_03_1_0.wav",
+  "text": "Кто он?",
+  "dur": 1.15,
+  "price": 0.04
+ },
+ "skameyka_03_2": {
+  "sha": "0b70cb974b591155",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "skameyka_03_2_0.wav",
+  "text": "Аркадий",
+  "dur": 1.05,
+  "price": 0.04
+ },
+ "skameyka_03_3": {
+  "sha": "156baf78636f596b",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "skameyka_03_3_0.wav",
+  "text": "И?",
+  "dur": 0.86,
+  "price": 0.02
+ },
+ "skameyka_04_0": {
+  "sha": "a41179cf29dfaaef",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "skameyka_04_0_0.wav",
+  "text": "Ты у него была?",
+  "dur": 1.16,
+  "price": 0.09
+ },
+ "skameyka_05_0": {
+  "sha": "0f00d5d9b60cd22d",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "skameyka_05_0_0.wav",
+  "text": "Он ждал, что она начнёт объяснять, скажет, что вышло случайно, что ничего не значит. Она молчала, и в этом молчании было всё: за него не держались",
+  "dur": 12.9,
+  "price": 0.83
+ },
+ "skameyka_06_0": {
+  "sha": "9388512a053a21af",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "skameyka_06_0_0.wav",
+  "text": "Он тебе нравится?",
+  "dur": 2.85,
+  "price": 0.1
+ },
+ "skameyka_06_1": {
+  "sha": "ac135036943c371c",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "skameyka_06_1_0.wav",
+  "text": "Он мне ничего не обещает",
+  "dur": 2.36,
+  "price": 0.14
+ },
+ "skameyka_07_0": {
+  "sha": "69502707049ab925",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "skameyka_07_0_0.wav",
+  "text": "Мне с тобой легко. Как с братом",
+  "dur": 3.52,
+  "price": 0.18
+ },
+ "skameyka_07_1": {
+  "sha": "0bbb8e873595ae3d",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "skameyka_07_1_0.wav",
+  "text": "Она сказала и сама поморщилась, понимала, что жестоко, но мягче не выходило",
+  "dur": 6.47,
+  "price": 0.43
+ },
+ "skameyka_08_0": {
+  "sha": "d753e62699f2a774",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "skameyka_08_0_0.wav",
+  "text": "А с ним?",
+  "dur": 1.1,
+  "price": 0.05
+ },
+ "skameyka_09_0": {
+  "sha": "20d37093172a117b",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "skameyka_09_0_0.wav",
+  "text": "Всё, что у нас есть",
+  "dur": 1.34,
+  "price": 0.11
+ },
+ "skameyka_09_1": {
+  "sha": "a3a5c6e1cde7da66",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "skameyka_09_1_0.wav",
+  "text": "Это кино и Макдональдс. Раз в неделю. И то не всегда",
+  "dur": 5.04,
+  "price": 0.3
+ },
+ "skameyka_09_2": {
+  "sha": "6665277dfbe357a9",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "skameyka_09_2_0.wav",
+  "text": "А я?",
+  "dur": 1.14,
+  "price": 0.03
+ },
+ "skameyka_10_0": {
+  "sha": "69c8139c56bdd8bc",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "skameyka_10_0_0.wav",
+  "text": "А вдруг я заболею?",
+  "dur": 1.37,
+  "price": 0.11
+ },
+ "vtornik_00_0": {
+  "sha": "8890c02ff23486d2",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vtornik_00_0_0.wav",
+  "text": "Во вторник у неё была смена в клубе",
+  "dur": 2.34,
+  "price": 0.2
+ },
+ "vtornik_01_0": {
+  "sha": "9dfcd17af89416ff",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vtornik_01_0_0.wav",
+  "text": "Подсобка, фартук на гвозде, к полуночи ног не чувствуешь",
+  "dur": 4.91,
+  "price": 0.32
+ },
+ "vtornik_02_0": {
+  "sha": "8a6c9d05381c9d34",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vtornik_02_0_0.wav",
+  "text": "За угловым столиком сидел Аркадий. Конверт он оставлял на столике, не в руки",
+  "dur": 6.49,
+  "price": 0.43
+ },
+ "vtornik_03_0": {
+  "sha": "c9508b8aa036e95e",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vtornik_03_0_0.wav",
+  "text": "В начале восьмого она села в чёрный Мерседес И машина поехала не домой",
+  "dur": 6.35,
+  "price": 0.4
+ },
+ "vtornik_04_0": {
+  "sha": "eb65d0758ccf86f5",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vtornik_04_0_0.wav",
+  "text": "Квартира снятая, чужая: тяжёлые шторы, ровный паркет, ни одной фотографии на стенах",
+  "dur": 8.67,
+  "price": 0.47
+ },
+ "vtornik_05_0": {
+  "sha": "cfe6b8b462c45d9d",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vtornik_05_0_0.wav",
+  "text": "Дверь закрылась. В прихожей остался свет, а на стуле, галстук",
+  "dur": 6.21,
+  "price": 0.35
+ },
+ "vtornik_06_0": {
+  "sha": "68a73b964554bfd6",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vtornik_06_0_0.wav",
+  "text": "Смятая кровать, одна туфля на полу, часы на тумбочке",
+  "dur": 4.93,
+  "price": 0.3
+ },
+ "vtornik_07_0": {
+  "sha": "23488330221b0482",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vtornik_07_0_0.wav",
+  "text": "Обратно её вёз тот же Мерседес",
+  "dur": 2.67,
+  "price": 0.17
+ },
+ "vtornik_08_0": {
+  "sha": "4176e6725b9d3712",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vtornik_08_0_0.wav",
+  "text": "Машина встала у бордюра, двигатель ещё работал. Костя стоял у подъезда уже полчаса: пришёл без повода, в кармане размягчилась шоколадка. Он шагнул назад, в тень у баков",
+  "dur": 15.02,
+  "price": 0.96
+ },
+ "vtornik_09_0": {
+  "sha": "be495157fc24b27a",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vtornik_09_0_0.wav",
+  "text": "Она вышла первой, не спеша, поправляя куртку. Мужчина в пальто обошёл машину и придержал ей дверь, не потому, что было тяжело, а потому, что так было принято в его мире. Часы с браслетом блеснули",
+  "dur": 17.28,
+  "price": 1.11
+ },
+ "vtornik_10_0": {
+  "sha": "241fab87fc8b73eb",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vtornik_10_0_0.wav",
+  "text": "Окликнуть не получилось, горло не дало. Машина уехала. Шоколадка осталась в кармане, и он весь вечер чувствовал её через подкладку",
+  "dur": 12.77,
+  "price": 0.74
+ },
+ "skameyka_03_4": {
+  "sha": "7abc8bbf72139b1a",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "skameyka_03_4_0.wav",
+  "text": "И ничего",
+  "dur": 1.07,
+  "price": 0.05
+ },
+ "skameyka_03_5": {
+  "sha": "c35455333cfd4d02",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "skameyka_03_5_0.wav",
+  "text": "Она смотрела прямо, без вины, и от этого было хуже, чем если бы она врала",
+  "dur": 6.71,
+  "price": 0.42
+ },
+ "skameyka_04_1": {
+  "sha": "8f334455e6398666",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "skameyka_04_1_0.wav",
+  "text": "Она подняла с асфальта мокрый лист и стала отрывать от него по кусочку",
+  "dur": 5.02,
+  "price": 0.4
+ },
+ "skameyka_04_2": {
+  "sha": "223909725b8221d0",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "skameyka_04_2_0.wav",
+  "text": "Была",
+  "dur": 0.62,
+  "price": 0.03
+ },
+ "skameyka_04_3": {
+  "sha": "8611075b363ea01e",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "skameyka_04_3_0.wav",
+  "text": "И больше ничего. В темноте это звучало не как признание, а как погода",
+  "dur": 7.03,
+  "price": 0.4
+ },
+ "skameyka_06_2": {
+  "sha": "6665277dfbe357a9",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "skameyka_06_2_0.wav",
+  "text": "А я?",
+  "dur": 1.14,
+  "price": 0.03
+ },
+ "skameyka_06_3": {
+  "sha": "88f26448204bfb27",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "skameyka_06_3_0.wav",
+  "text": "Ты хороший, Костя",
+  "dur": 1.84,
+  "price": 0.1
+ },
+ "skameyka_06_4": {
+  "sha": "fdf37a5272712156",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "skameyka_06_4_0.wav",
+  "text": "Он засмеялся коротко и нехорошо",
+  "dur": 3.97,
+  "price": 0.18
+ },
+ "skameyka_06_5": {
+  "sha": "b6748f8576cd1371",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "skameyka_06_5_0.wav",
+  "text": "Ты это как приговор сказала",
+  "dur": 3.1,
+  "price": 0.16
+ },
+ "skameyka_06_6": {
+  "sha": "b2cf84b811874560",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "skameyka_06_6_0.wav",
+  "text": "Я это как есть сказала",
+  "dur": 1.97,
+  "price": 0.13
+ },
+ "skameyka_08_1": {
+  "sha": "ec36cd7b6499ce8f",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "skameyka_08_1_0.wav",
+  "text": "А с ним ничего не легко",
+  "dur": 1.83,
+  "price": 0.14
+ },
+ "skameyka_08_2": {
+  "sha": "86db857971571e5b",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "skameyka_08_2_0.wav",
+  "text": "Она наконец отбросила лист",
+  "dur": 2.79,
+  "price": 0.15
+ },
+ "skameyka_08_3": {
+  "sha": "938f57f4869d863b",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "skameyka_08_3_0.wav",
+  "text": "Я не хочу всю жизнь считать мелочь у кассы. И дело не в тебе. Я про себя",
+  "dur": 6.24,
+  "price": 0.41
+ },
+ "skameyka_09_3": {
+  "sha": "fa4ff8effbed9620",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "skameyka_09_3_0.wav",
+  "text": "Она не ответила",
+  "dur": 1.52,
+  "price": 0.09
+ },
+ "skameyka_10_1": {
+  "sha": "adc589d4bc70a01a",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "skameyka_10_1_0.wav",
+  "text": "Сказала она тише",
+  "dur": 2.32,
+  "price": 0.1
+ },
+ "skameyka_10_2": {
+  "sha": "4ad74a81114cf982",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "skameyka_10_2_0.wav",
+  "text": "Кто тогда будет считать эту мелочь?",
+  "dur": 2.68,
+  "price": 0.2
+ },
+ "skameyka_11_0": {
+  "sha": "08a9f81d250849eb",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "skameyka_11_0_0.wav",
+  "text": "У меня нет даже своего жилья. И не предвидится",
+  "dur": 4.05,
+  "price": 0.27
+ },
+ "skameyka_11_1": {
+  "sha": "d8be46b567acd441",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "skameyka_11_1_0.wav",
+  "text": "Ну и что?",
+  "dur": 1.27,
+  "price": 0.06
+ },
+ "skameyka_11_2": {
+  "sha": "0cbbf862a5de93ea",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "skameyka_11_2_0.wav",
+  "text": "А то, Костя. Ничего хорошего",
+  "dur": 3.02,
+  "price": 0.16
+ },
+ "skameyka_12_0": {
+  "sha": "a7965192b32937b3",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "skameyka_12_0_0.wav",
+  "text": "Я на истфаке. Историей сейчас много не заработаешь. Увы",
+  "dur": 5.17,
+  "price": 0.32
+ },
+ "skameyka_12_1": {
+  "sha": "b1fe0463b1160bae",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "skameyka_12_1_0.wav",
+  "text": "Она сказала это почти весело, и от этого стало совсем плохо",
+  "dur": 6.03,
+  "price": 0.34
+ },
+ "skameyka_13_0": {
+  "sha": "ded8359cf8399976",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "skameyka_13_0_0.wav",
+  "text": "Он смотрел на свои руки и молчал так долго, что стало слышно, как где-то на пятом этаже включили чайник",
+  "dur": 9.02,
+  "price": 0.59
+ },
+ "skameyka_14_0": {
+  "sha": "d2a8051d9e52a6ba",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "skameyka_14_0_0.wav",
+  "text": "Никто не выбирает, где родиться",
+  "dur": 3.29,
+  "price": 0.18
+ },
+ "skameyka_14_1": {
+  "sha": "9c9f696ca6a617ab",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "skameyka_14_1_0.wav",
+  "text": "Сказал он наконец",
+  "dur": 1.87,
+  "price": 0.1
+ },
+ "skameyka_14_2": {
+  "sha": "58933702996a0a6a",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "skameyka_14_2_0.wav",
+  "text": "Дальше каждый сам",
+  "dur": 2.03,
+  "price": 0.1
+ },
+ "skameyka_15_0": {
+  "sha": "617a97a0e0c2215b",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "skameyka_15_0_0.wav",
+  "text": "Она не ответила. Он встал, сунул руки в карманы и пошёл к своему подъезду, не прощаясь, но и не так, как уходят насовсем",
+  "dur": 11.16,
+  "price": 0.68
+ },
+ "sreda_00_0": {
+  "sha": "07abbbb1eee282ca",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "sreda_00_0_0.wav",
+  "text": "В среду утром она шла на пары и думала, что ничего не решила. За окнами жгли листву, в троллейбусе пахло мокрым пальто. Денег на метро хватало",
+  "dur": 12.48,
+  "price": 0.81
+ },
+ "sreda_01_0": {
+  "sha": "49e0e7da101c678a",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "sreda_01_0_0.wav",
+  "text": "Вечером он позвонил. Она взяла трубку. Оба говорили о пустяках, и оба знали, о чём они на самом деле молчат",
+  "dur": 10.79,
+  "price": 0.61
+ }
+}

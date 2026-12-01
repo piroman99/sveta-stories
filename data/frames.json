@@ -49,5 +49,59 @@
   "ru": "Переиспользуется без пересъёмки из «Обычного дня Светы»: чёрное купе у бордюра, открыта правая передняя дверь, тёплый свет из салона. Файл берётся готовым (vn/img/f06_club_merc.webp), 0 ₽.",
   "aspect_ratio": "16:9",
   "resolution": "1K"
+ },
+ "f06_club_door": {
+  "ru": "Переиспользован из «Обычного дня Светы» (кадр принят 2026-11-29), генерация не нужна, 0 ₽.",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "reuse": "novella/sveta/_frames/f06_club_door_0.png"
+ },
+ "f06_club_back": {
+  "ru": "Переиспользован из «Обычного дня Светы» (кадр принят 2026-11-29), генерация не нужна, 0 ₽.",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "reuse": "novella/sveta/_frames/f06_club_back_0.png"
+ },
+ "f06_club_hall": {
+  "ru": "Переиспользован из «Обычного дня Светы» (кадр принят 2026-11-29), генерация не нужна, 0 ₽.",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "reuse": "novella/sveta/_frames/f06_club_hall_0.png"
+ },
+ "f06_club_table": {
+  "ru": "Переиспользован из «Обычного дня Светы» (кадр принят 2026-11-29), генерация не нужна, 0 ₽.",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "reuse": "novella/sveta/_frames/f06_club_table_0.png"
+ },
+ "f06_club_table_leave": {
+  "ru": "Переиспользован из «Обычного дня Светы» (кадр принят 2026-11-29), генерация не нужна, 0 ₽.",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "reuse": "novella/sveta/_frames/f06_club_table_leave_0.png"
+ },
+ "f06_car_night": {
+  "ru": "Переиспользован из «Обычного дня Светы» (кадр принят 2026-11-29), генерация не нужна, 0 ₽.",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "reuse": "novella/sveta/_frames/f06_car_night_0.png"
+ },
+ "f06_flat_door": {
+  "ru": "Переиспользован из «Обычного дня Светы» (кадр принят 2026-11-29), генерация не нужна, 0 ₽.",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "reuse": "novella/sveta/_frames/f06_flat_door_0.png"
+ },
+ "f06_flat_dark": {
+  "ru": "Переиспользован из «Обычного дня Светы» (кадр принят 2026-11-29), генерация не нужна, 0 ₽.",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "reuse": "novella/sveta/_frames/f06_flat_dark_0.png"
+ },
+ "f06_flat_bed": {
+  "ru": "Переиспользован из «Обычного дня Светы» (кадр принят 2026-11-29), генерация не нужна, 0 ₽.",
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "reuse": "novella/sveta/_frames/f06_flat_bed_0.png"
  }
 }
