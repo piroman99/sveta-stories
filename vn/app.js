@@ -60,7 +60,20 @@
     return isFinite(v) && v >= 0.3 && v <= 2 ? v : 1.0;
   })();
   const AUTO_BASE = 700 * PACE, AUTO_PER_CHAR = 38 * PACE, AUTO_GAP = 800 * PACE;
-  const TYPE_MS = Math.max(6, Math.round(18 * PACE));
+
+  // ---------- скорость чтения (просьба Ивана, 2026-12-01) ----------
+  // Кнопка 1× / 1.5× / 2×: ускоряет ПЕЧАТЬ, АВТО-ПАУЗУ и ГОЛОС (playbackRate),
+  // музыку не трогает. Запоминается в localStorage; можно задать адресом ?rate=1.5
+  const RATE_KEY = "stories.rate.v1";
+  const RATES = [1, 1.5, 2];
+  let rate = (function () {
+    const v = parseFloat(qp.get("rate"));
+    if (isFinite(v) && v >= 1 && v <= 2) return v;
+    const s = parseFloat(localStorage.getItem(RATE_KEY));
+    return RATES.indexOf(s) >= 0 ? s : 1;
+  })();
+  function rateLabel(r) { return (r === 1 ? "1" : String(r)) + "×"; }
+  function typeMs() { return Math.max(4, Math.round(18 * PACE / rate)); }
 
   const NODES = D.nodes;
   // плоский список страниц всех сцен → единая навигация вперёд/назад
@@ -803,6 +816,7 @@
     const src = voQ.shift();
     voice.src = plAud.get(src) || src;    // предзагруженный blob — без сетевой паузы
     voice.volume = 1.0;
+    voice.playbackRate = rate;            // новая дорожка сбрасывает скорость — ставим заново
     voice.play().catch(() => {});
   }
 
@@ -818,7 +832,7 @@
     tyPaused = false;
     textEl.textContent = "";
     if (INSTANT) { textEl.textContent = s; ty.i = s.length; typing = null; ovlSync(); if (cb) cb(); return; }
-    typing = setInterval(typeTick, TYPE_MS);
+    typing = setInterval(typeTick, typeMs());
   }
   function typeTick() {
     if (tyPaused || !ty) return;
@@ -1125,7 +1139,7 @@
         && isFinite(voice.duration) && voice.currentTime < voice.duration - 0.08);
       if (speaking) { scheduleAuto(); return; }
       next();
-    }, delay);
+    }, Math.round(delay / rate));
   }
 
   // ---------- навигация ----------
@@ -1319,6 +1333,8 @@
     $("t-pause").hidden = !autoOn;
     $("t-pause").textContent = paused ? "▶" : "⏸";
     $("t-pause").classList.toggle("on", paused);
+    const tr = $("t-rate");
+    if (tr) { tr.textContent = rateLabel(rate); tr.classList.toggle("on", rate > 1); }
     document.getElementById("stage").classList.toggle("notext", !textOn);
     document.getElementById("stage").classList.toggle("paused", paused);
   }
@@ -1344,6 +1360,21 @@
     if (autoOn && started && !paused && typingDone()) scheduleAuto();
   };
   $("t-pause").onclick = (e) => { e.stopPropagation(); togglePause(); };
+  // скорость: 1× → 1.5× → 2× → 1×. Печать и авто-таймер меняются на ходу.
+  function applyRate() {
+    try { voice.defaultPlaybackRate = rate; voice.playbackRate = rate; } catch (e) {}
+    try { localStorage.setItem(RATE_KEY, String(rate)); } catch (e) {}
+    const tr = $("t-rate");
+    if (tr) { tr.textContent = rateLabel(rate); tr.classList.toggle("on", rate > 1); }
+  }
+  const tRateBtn = $("t-rate");
+  if (tRateBtn) tRateBtn.onclick = (e) => {
+    e.stopPropagation();
+    rate = RATES[(RATES.indexOf(rate) + 1) % RATES.length] || 1;
+    applyRate();
+    if (autoOn && typingDone()) scheduleAuto();
+    toast("Скорость: " + rateLabel(rate));
+  };
 
   // ---------- сворачиваемый тулбар (только портрет) ----------
   // В портрете ряд из шести кнопок наезжал на кадр, поэтому он прячется за ☰.
@@ -1710,6 +1741,7 @@
     const nd = NODES[s.n], pg = nd.pages[s.p];
     if (curVo && voList(pg, nd).join("|") === curVo) scheduleAuto();
   });
+  applyRate();                     // кнопка скорости: показать сохранённое значение
   syncToggles();
   updateStartBtn();                // «Продолжить» вместо «Начать», если прогресс сохранён
   // Значок перехода берётся с версией (D.emblemVer = хеш файла): иначе Pages отдаёт
