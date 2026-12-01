@@ -1,7 +1,7 @@
 # Света. Истории. История 1 — «Жизнь такая». Москва, октябрь 1996.
 # Формат тот же, что в sveta-vn: "# node: id | Название | имя кадра",
 # пустая строка = новая страница, "@bg имя" — свой кадр на страницу.
-# music: vyhodnoy | stories_vyhodnoy.mp3
+# music: vyhodnoy | stories_vyhodnoy5b.mp3
 # music: buden | stories_buden.mp3
 
 # node: utro | Суббота | k00_utro_room

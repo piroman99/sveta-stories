@@ -15,6 +15,13 @@ _vo/mp3/
 _vo/_tmp/
 _vo/.gen.lock
 
+# черновые тейки музыки — только локально (в репо едет принятый трек)
+assets/music/stories_vyhodnoy2*
+assets/music/stories_vyhodnoy3*
+assets/music/stories_vyhodnoy4*
+assets/music/stories_vyhodnoy5_*
+assets/music/stories_vyhodnoy5a*
+
 # временные файлы сборки
 *.tmp
 .commitmsg.tmp

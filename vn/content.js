@@ -46,7 +46,7 @@ window.VN = {
  "voVer": 0,
  "avm": "",
  "music": {
-  "vyhodnoy": "audio/stories_vyhodnoy.mp3",
+  "vyhodnoy": "audio/stories_vyhodnoy5b.mp3",
   "buden": "audio/stories_buden.mp3"
  },
  "chars": {},
