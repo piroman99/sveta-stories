@@ -36,6 +36,10 @@ VO_PLAN = os.path.join(ROOT, 'data', 'vo_plan.json')
 VO_MAN = os.path.join(ROOT, '_vo', 'manifest.json')
 VO_MP3 = os.path.join(ROOT, '_vo', 'mp3')
 VOAUD = os.path.join(AUD, 'vo')
+# Тизер сборника: принят Иваном 2026-12-03 («Да, норм, цепляет, вставляй»).
+# В репо едет готовый файл (out/ в .gitignore), кнопка «Тизер» живёт по D.avm.
+TEASER = os.path.join(ROOT, 'out', 'stories_teaser_buden_v3.mp4')
+MEDIA = os.path.join(VN, 'media')
 
 # Название истории 1 — формулировка Ивана 2026-12-01. Две половины: первая в <h1>,
 # вторая строкой ниже; на обложке и в титрах читается одним названием.
@@ -139,6 +143,25 @@ def ensure_music(key, fname):
     return 'audio/%s' % fname
 
 
+def ensure_teaser():
+    """out/stories_teaser_buden_v3.mp4 -> vn/media/teaser_v3.mp4.
+
+    Возвращает путь для content.js (D.avm) или None, если файла нет — тогда
+    кнопки «▶ Тизер» скрыты (движок сам прячет их по пустому avm).
+    """
+    if not os.path.exists(TEASER):
+        print('  тизер — нет файла out/%s, кнопки скрыты' % os.path.basename(TEASER))
+        return None
+    os.makedirs(MEDIA, exist_ok=True)
+    dst = os.path.join(MEDIA, 'teaser_v3.mp4')
+    if not os.path.exists(dst) or os.path.getmtime(TEASER) > os.path.getmtime(dst):
+        with open(TEASER, 'rb') as fi, open(dst, 'wb') as fo:
+            fo.write(fi.read())
+        print('  тизер %-26s -> %.2f МБ' % (os.path.basename(TEASER),
+                                          os.path.getsize(dst) / 1048576.0))
+    return 'media/teaser_v3.mp4'
+
+
 def ensure_frame(name, frames):
     """_frames/<name>_0.png -> vn/img/<name>.webp.
 
@@ -232,6 +255,7 @@ def main():
             music_map[key] = rel
     music_key = list(music_map)[0] if music_map else None
     vo, vo_ver = ensure_vo()
+    teaser = ensure_teaser()
 
     out_nodes = []
     total = 0
@@ -270,7 +294,7 @@ def main():
         'byline': BYLINE,
         'credits': CREDITS,
         'voVer': vo_ver,
-        'avm': '',
+        'avm': teaser or '',
         'music': music_map,
         'chars': {},
         'chapters': chapters,
