@@ -53,15 +53,18 @@ def wanted():
         for rel in cand:
             if rel not in rels:
                 rels.append(rel)
-    for sub in ('audio', os.path.join('audio', 'vo')):
+    for sub in ('audio', os.path.join('audio', 'vo'), 'media'):
         adir = os.path.join(ROOT, 'vn', sub)
         if not os.path.isdir(adir):
             continue
         for nm in sorted(os.listdir(adir)):
-            if nm.endswith(('.mp3', '.ogg', '.m4a')):
+            if nm.endswith(('.mp3', '.ogg', '.m4a', '.mp4', '.webm')):
                 rel = 'vn/' + sub.replace(os.sep, '/') + '/' + nm
                 if rel not in rels:
                     rels.append(rel)
+    avm = data.get('avm')
+    if avm and ('vn/' + avm) not in rels:
+        rels.append('vn/' + avm)          # тизер по D.avm — сверяем и его байты
     return rels
 
 
