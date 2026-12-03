@@ -2,7 +2,7 @@
  "out": "novella/sveta_stories/out/stories_teaser_v1.mp4",
  "seconds": 30.0,
  "music": "stories_vyhodnoy5b.mp3",
- "music_in": 104.0,
+ "music_in": 120.0,
  "shots": [
   {
    "frame": "_card",

@@ -26,3 +26,7 @@ assets/music/stories_vyhodnoy5a*
 *.tmp
 .commitmsg.tmp
 @.commitmsg.tmp
+
+# выходы сборщиков (тизер и пр.) — в репо едет только то, что вкручено в движок
+# (в «Свете» это vn/media/teaser_v2.mp4); пока тизер не принят, держим локально
+out/
