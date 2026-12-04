@@ -1,6 +1,7 @@
 // Сгенерировано tools/_build.py — не править вручную.
 window.VN = {
  "title": "Как Света провела выходной",
+ "story": "stories",
  "episode": "и что из этого вышло",
  "byline": "Москва, 1996",
  "credits": [

@@ -89,7 +89,14 @@
   // Иван 2026-11-09: третья кнопка на заставке — оглавление «как в книге»:
   // главы с подпунктами, счёт страниц, первая фраза, метка «пройдено».
   // Пройденное помнит localStorage (раньше движок вообще не помнил, где ты).
-  const PROG_KEY = "sveta.progress.v1";
+  // Иван 2026-12-04: две истории живут на ОДНОМ origin (piroman99.github.io),
+  // а ключ прогресса был один — дочитал одну, вторая считает себя пройденной.
+  // Теперь ключ на историю: сборка кладёт D.story, адрес ?story= перекрывает.
+  const STORY_ID = (function () {
+    const q = String(qp.get("story") || "").replace(/[^A-Za-z0-9_.-]/g, "").slice(0, 32);
+    return q || String(D.story || "sveta");
+  })();
+  const PROG_KEY = "sveta.progress.v2." + STORY_ID;
   function progLoad() {
     try {
       const v = JSON.parse(localStorage.getItem(PROG_KEY) || "null");
