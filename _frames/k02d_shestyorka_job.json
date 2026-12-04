@@ -1,0 +1,31 @@
+{
+ "model": "gpt-image-2",
+ "provider": "white",
+ "requestedModel": "gpt-image-2",
+ "effectiveModel": "gpt-image-2:white",
+ "addressAs": "gpt-image-2:white",
+ "providerAlias": "white",
+ "status": "success",
+ "resultUrls": [
+  "https://plusvibeapi.ru/api/media/file/cmx9ghrt700qwzy01j4h55vaf/0?sig=1797022158.7bb9069ab0d15a7a25e9d411a8ad00f6"
+ ],
+ "resultsExpireAt": "2026-12-09T20:49:18.313Z",
+ "resultText": null,
+ "resultMeta": null,
+ "priceRub": 2.7,
+ "failMsg": null,
+ "errorCode": null,
+ "failReason": null,
+ "failReasonMessage": null,
+ "retryGuidance": null,
+ "stage": "completed",
+ "failure": null,
+ "effectiveOpts": {
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "mode": "image-to-image",
+  "image_url": "https://plusvibeapi.ru/api/studio/upload/e9e138f55ef02ab087a288961881f024/upload.png"
+ },
+ "jobId": "cmx9ghrt700qwzy01j4h55vaf",
+ "name": "k02d_shestyorka"
+}

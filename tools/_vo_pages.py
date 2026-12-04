@@ -45,7 +45,7 @@ def iter_quotes(tx):
 
 
 def main():
-    nodes, _music = _build.parse_script(_build.SCRIPT)
+    nodes, _music, _forks = _build.parse_script(_build.SCRIPT)
     pages = []
     for nd in nodes:
         for i, pg in enumerate(nd['pages']):

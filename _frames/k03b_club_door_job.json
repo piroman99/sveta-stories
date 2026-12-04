@@ -1,0 +1,31 @@
+{
+ "model": "gpt-image-2",
+ "provider": "white",
+ "requestedModel": "gpt-image-2",
+ "effectiveModel": "gpt-image-2:white",
+ "addressAs": "gpt-image-2:white",
+ "providerAlias": "white",
+ "status": "success",
+ "resultUrls": [
+  "https://plusvibeapi.ru/api/media/file/cmx9gq22r012izy0137wqxy3w/0?sig=1797022564.4e23ae89b20bff781d29f56422897459"
+ ],
+ "resultsExpireAt": "2026-12-09T20:56:04.773Z",
+ "resultText": null,
+ "resultMeta": null,
+ "priceRub": 2.7,
+ "failMsg": null,
+ "errorCode": null,
+ "failReason": null,
+ "failReasonMessage": null,
+ "retryGuidance": null,
+ "stage": "completed",
+ "failure": null,
+ "effectiveOpts": {
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "mode": "image-to-image",
+  "image_url": "https://plusvibeapi.ru/api/studio/upload/145a789257278f48aef9a100cf3e923b/upload.png"
+ },
+ "jobId": "cmx9gq22r012izy0137wqxy3w",
+ "name": "k03b_club_door"
+}

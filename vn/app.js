@@ -83,6 +83,10 @@
   });
   const scriptStart = {};
   SCENES.forEach((s, i) => { if (!(s.n in scriptStart)) scriptStart[s.n] = i; });
+  // Узлы-финалы развилки (история 2): после последней страницы такого узла
+  // серия кончается, в соседний финал читатель не проваливается.
+  const FORK_END = new Set();
+  NODES.forEach((nd) => (nd.fork || []).forEach((o) => FORK_END.add(o.node)));
   let pos = 0;
 
   // ---------- ПРОГРЕСС И ОГЛАВЛЕНИЕ ----------
@@ -371,7 +375,15 @@
   // «Начать» превращается в «Продолжить», если уже что-то пройдено.
   // Если серия дойдена до конца — снова «Начать» (продолжать с последней
   // страницы бессмысленно), а галочки в оглавлении остаются.
-  function progDone() { return progMax >= SCENES.length - 1; }
+  function progDone() {
+    if (progMax < 0) return false;
+    if (progMax >= SCENES.length - 1) return true;
+    const s = SCENES[progMax];
+    if (!s) return false;
+    const nd = NODES[s.n];
+    // дошли до конца финала развилки — серия пройдена, даже если в списке есть второй финал
+    return !!nd && FORK_END.has(nd.id) && s.p === nd.pages.length - 1;
+  }
   function updateStartBtn() {
     const btn = $("start");
     if (!btn || started || starting) return;
@@ -872,6 +884,7 @@
   }
   function hideScreens() {
     title.classList.remove("show"); endScr.classList.remove("show"); vlayer.hidden = true;
+    forkReset();
   }
 
   // ---------- перебивка между сценами ----------
@@ -1100,6 +1113,7 @@
     inBreak = false;
     playToken++;
     pos = i;
+    if (forkShown) forkReset();      // на новой странице кнопок выбора быть не должно
     progMark(i);                     // помним, докуда дошли — для «Продолжить» и замков в оглавлении
     const s = SCENES[i], nd = NODES[s.n], pg = nd.pages[s.p];
     clearTimeout(autoTimer);
@@ -1121,7 +1135,11 @@
     if (pg.name) { nameEl.style.visibility = "visible"; nameEl.textContent = pg.name; }
     else nameEl.style.visibility = "hidden";
     playVoice(pg, nd);
-    typeText(pg.tx, scheduleAuto);
+    const lastOfNode = (s.p === nd.pages.length - 1);
+    typeText(pg.tx, function () {
+      scheduleAuto();
+      if (lastOfNode && nd.fork) forkOpen(nd);   // текст дописан — показываем выбор
+    });
     prevBtn.disabled = (pos === 0);
   }
 
@@ -1149,6 +1167,38 @@
     }, Math.round(delay / rate));
   }
 
+  // ---------- развилка: выбор в конце узла (история 2, вариант 1A Ивана) ----------
+  // На последней странице узла с nd.fork появляются кнопки («Остаться» / «Уйти»).
+  // Что за ними — видно только после нажатия; в оглавлении финалов нет.
+  const forkEl = $("fork"), forkList = $("forklist");
+  let forkShown = false;
+  function forkReset() {
+    if (!forkEl) return;
+    forkShown = false;
+    forkEl.classList.remove("show");
+    forkEl.setAttribute("aria-hidden", "true");
+  }
+  function forkOpen(nd) {
+    if (!forkEl || !nd || !nd.fork || forkShown) return;
+    forkShown = true;
+    forkList.innerHTML = "";
+    nd.fork.forEach((o) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "fork-b";
+      b.textContent = o.t;
+      b.onclick = (e) => { e.stopPropagation(); forkPick(o.node); };
+      forkList.appendChild(b);
+    });
+    forkEl.classList.add("show");
+    forkEl.setAttribute("aria-hidden", "false");
+  }
+  function forkPick(id) {
+    const i = nodeStart(id);
+    forkReset();
+    if (i >= 0) tocJump(i);
+  }
+
   // ---------- навигация ----------
   function next() {
     clearTimeout(autoTimer);
@@ -1162,6 +1212,10 @@
       if (autoOn) scheduleAuto();
       return;
     }
+    const s0 = SCENES[pos], nd0 = NODES[s0.n];
+    const lastOfNode = nd0 && s0.p === nd0.pages.length - 1;
+    if (lastOfNode && nd0.fork) { forkOpen(nd0); return; }      // ждём выбора
+    if (lastOfNode && FORK_END.has(nd0.id)) return enterEnd();  // финал кончился
     enterPos(pos + 1);
   }
   function prev() {
@@ -1170,6 +1224,7 @@
     if (inBreak) { finishBreak(); return; }
     if (cinemaOpen) return;
     if (!vlayer.hidden) return;
+    if (forkShown) forkReset();                // выбор закрывается, листаем назад
     if (paused) { paused = false; tyPaused = false; syncToggles(); }
     if (pos > 0) enterPos(pos - 1);
   }
@@ -1177,6 +1232,8 @@
   function enterEnd() {
     clearTimeout(autoTimer);
     playToken++;
+    const kick = $("e-kicker");
+    if (kick && D.endKicker) kick.textContent = D.endKicker;
     curNode = -1;
     clearCast();
     applyProp(null);        // предмет сцены не должен висеть над финальным экраном

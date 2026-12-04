@@ -1,0 +1,31 @@
+{
+ "model": "gpt-image-2",
+ "provider": "white",
+ "requestedModel": "gpt-image-2",
+ "effectiveModel": "gpt-image-2:white",
+ "addressAs": "gpt-image-2:white",
+ "providerAlias": "white",
+ "status": "success",
+ "resultUrls": [
+  "https://plusvibeapi.ru/api/media/file/cmx9gxkyl0166zy01e7x1nal7/0?sig=1797022915.f01098f96cf80d70d633e015811b0542"
+ ],
+ "resultsExpireAt": "2026-12-09T21:01:55.919Z",
+ "resultText": null,
+ "resultMeta": null,
+ "priceRub": 2.7,
+ "failMsg": null,
+ "errorCode": null,
+ "failReason": null,
+ "failReasonMessage": null,
+ "retryGuidance": null,
+ "stage": "completed",
+ "failure": null,
+ "effectiveOpts": {
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "mode": "image-to-image",
+  "image_url": "https://plusvibeapi.ru/api/studio/upload/4ddb4b72bd80f5056974028d6256a706/upload.png"
+ },
+ "jobId": "cmx9gxkyl0166zy01e7x1nal7",
+ "name": "k03d_club_door_crowd"
+}

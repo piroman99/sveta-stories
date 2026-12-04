@@ -64,8 +64,9 @@ QUOTERS = {
     'utro:2': ['narr', 'narr'],                                  # названия кассет
     'utro:3': ['narr'],                                          # «шестёрка»
     'utro:4': ['narr', 'mama', 'sveta', 'mama', 'narr'],          # «Маяк», мама, Света…
-    'vyhodnoy:0': ['narr'],                                      # «Макдональдс»
-    'vyhodnoy:1': ['sveta', 'kostya'],                            # «Давай я» — «У меня есть»
+    'vyhodnoy:0': ['narr'],                                      # «Макдональдс» (шестёрка)
+    'vyhodnoy:1': ['narr'],                                      # «Макдональдс» (кинотеатр)
+    'vyhodnoy:2': ['sveta', 'kostya'],                            # «Давай я» — «У меня есть»
     'vtornik:3': ['narr'],                                        # марка «мерседес»
     'vtornik:7': ['narr'],                                        # «мерседес» второй раз
     'skameyka:1': ['sveta', 'kostya'],                            # «Ты чего?» — «Ничего. Просто»

@@ -1,0 +1,31 @@
+{
+ "model": "gpt-image-2",
+ "provider": "white",
+ "requestedModel": "gpt-image-2",
+ "effectiveModel": "gpt-image-2:white",
+ "addressAs": "gpt-image-2:white",
+ "providerAlias": "white",
+ "status": "success",
+ "resultUrls": [
+  "https://plusvibeapi.ru/api/media/file/cmx9huhje024gzy010hebc4f7/0?sig=1797024450.111ac6b8f7e74c97eba4c91489ae703d"
+ ],
+ "resultsExpireAt": "2026-12-09T21:27:30.696Z",
+ "resultText": null,
+ "resultMeta": null,
+ "priceRub": 2.7,
+ "failMsg": null,
+ "errorCode": null,
+ "failReason": null,
+ "failReasonMessage": null,
+ "retryGuidance": null,
+ "stage": "completed",
+ "failure": null,
+ "effectiveOpts": {
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "mode": "image-to-image",
+  "image_url": "https://plusvibeapi.ru/api/studio/upload/a7f27fcaa6d15518273f6001b291179e/upload.png"
+ },
+ "jobId": "cmx9huhje024gzy010hebc4f7",
+ "name": "k05h_bench_leaf_far"
+}

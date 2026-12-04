@@ -1,0 +1,30 @@
+{
+ "model": "gpt-image-2",
+ "provider": "white",
+ "requestedModel": "gpt-image-2",
+ "effectiveModel": "gpt-image-2:white",
+ "addressAs": "gpt-image-2:white",
+ "providerAlias": "white",
+ "status": "success",
+ "resultUrls": [
+  "https://plusvibeapi.ru/api/media/file/cmx9hpeea01xrzy01pi18ra0k/0?sig=1797024190.300ce95a2996091f6e85d9a8cc7a01dd"
+ ],
+ "resultsExpireAt": "2026-12-09T21:23:10.838Z",
+ "resultText": null,
+ "resultMeta": null,
+ "priceRub": 2.7,
+ "failMsg": null,
+ "errorCode": null,
+ "failReason": null,
+ "failReasonMessage": null,
+ "retryGuidance": null,
+ "stage": "completed",
+ "failure": null,
+ "effectiveOpts": {
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "mode": "text-to-image"
+ },
+ "jobId": "cmx9hpeea01xrzy01pi18ra0k",
+ "name": "k05d_bench_leaf2"
+}

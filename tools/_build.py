@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Сборка vn/content.js для сборника «Света. Истории» из assets/script.txt.
 
-    python3 tools/_build.py
+    python3 tools/_build.py                                 # история 1 -> vn/
+    python3 tools/_build.py assets/script2.txt --out vn2    # история 2 -> vn2/
 
 Читает:
   assets/script.txt   — узлы (# node: id | Название | кадр) и страницы (пустая строка = новая)
@@ -13,8 +14,14 @@
 Движок (app.js/style.css/index.html) скопирован из novella/sveta (а тот — из
 novella/zaryanka/vn2). Правки движка — только по слову Ивана.
 
+Папка сборки (--out) своя на историю: у каждой истории свой content.js, свои
+кадры, своя озвучка и свой ключ прогресса (`story` в content.js), поэтому
+пересборка второй истории не может затронуть первую. В новую папку движок
+(js/css/html/шрифты/лого/qr) копируется из vn/ — правки движка в одном месте.
+
 Кадр, у которого нет исходника `_frames/<имя>_0.png`, но уже лежит готовый
-`vn/img/<имя>.webp`, считается ПЕРЕИСПОЛЬЗОВАННЫМ (0 ₽) и не отбрасывается.
+webp в папке сборки (или в vn/ — переиспользование из другой истории),
+считается ПЕРЕИСПОЛЬЗОВАННЫМ (0 ₽) и не отбрасывается.
 """
 import json
 import hashlib
@@ -29,7 +36,11 @@ SCRIPT = os.path.join(ROOT, 'assets', 'script.txt')
 FRAMES = os.path.join(ROOT, 'data', 'frames.json')
 SRC = os.path.join(ROOT, '_frames')
 MUSDIR = os.path.join(ROOT, 'assets', 'music')
-VN = os.path.join(ROOT, 'vn')
+VN_HOME = os.path.join(ROOT, 'vn')                    # папка истории 1 (и движка)
+OUT = 'vn'                                            # текущая папка сборки
+PREVIEW = False                                       # --preview: кадры-заглушки для читки текста
+PREVIEW_NAMES = []                                    # какие кадры заменены заглушками
+VN = VN_HOME
 IMG = os.path.join(VN, 'img')
 AUD = os.path.join(VN, 'audio')
 VO_PLAN = os.path.join(ROOT, 'data', 'vo_plan.json')
@@ -38,7 +49,10 @@ VO_MP3 = os.path.join(ROOT, '_vo', 'mp3')
 VOAUD = os.path.join(AUD, 'vo')
 # Тизер сборника: принят Иваном 2026-12-03 («Да, норм, цепляет, вставляй»).
 # В репо едет готовый файл (out/ в .gitignore), кнопка «Тизер» живёт по D.avm.
-TEASER = os.path.join(ROOT, 'out', 'stories_teaser_buden_v3.mp4')
+# У каждой папки сборки свой тизер: нет файла — кнопки скрыты (движок прячет их по пустому avm).
+TEASERS = {'vn': os.path.join(ROOT, 'out', 'stories_teaser_buden_v3.mp4'),
+           'vn2': os.path.join(ROOT, 'out', 'stories2_teaser.mp4')}
+TEASER = TEASERS['vn']
 MEDIA = os.path.join(VN, 'media')
 
 # Название истории 1 — формулировка Ивана 2026-12-01. Две половины: первая в <h1>,
@@ -50,6 +64,9 @@ CREDITS = [
     {'h': 'Над рассказом работали',
      'rows': ['Иван Карпухин · piroman99', 'nanobot 🐈'],
      'notes': ['Сюжет, правки и отбор кадров — Иван; текст, кадры и сборка — nanobot']},
+    {'h': 'Помощь',
+     'rows': ['Екатерина Сенина · Пётр Паламарчук'],
+     'notes': ['Смотрели и давали полезные советы']},
     {'h': 'Кадры и музыка',
      'rows': ['Иллюстрации|gpt-image-2', 'Тема|lyria-3-5'],
      'notes': ['Кадры 16:9 по промптам из data/frames.json; две темы — выходной и будень']},
@@ -80,6 +97,8 @@ def parse_script(path):
     cur = None
     buf = []
     music = []          # [(ключ, файл)] из строк "# music: ключ | файл.mp3"
+    forks = {}          # узел -> [{'t': подпись, 'node': куда}] из строк "# fork: ..."
+    meta = {}           # "# end: Конец второй серии" и подобное
     state = {'bg': None, 'music': None}
 
     def flush():
@@ -108,6 +127,17 @@ def parse_script(path):
                     if len(parts) != 2:
                         sys.exit('битая строка музыки: %r' % line)
                     music.append((parts[0], parts[1]))
+                elif body.startswith('fork:'):
+                    # # fork: узел | подпись A | узел A | подпись B | узел B
+                    parts = [p.strip() for p in body[len('fork:'):].split('|')]
+                    if len(parts) != 5:
+                        sys.exit('битая строка развилки: %r' % line)
+                    forks[parts[0]] = [{'t': parts[1], 'node': parts[2]},
+                                       {'t': parts[3], 'node': parts[4]}]
+                elif ':' in body:
+                    k, _, v = body.partition(':')
+                    if k.strip() in ('end', 'title', 'episode'):
+                        meta[k.strip()] = v.strip()
                 continue
             if line.strip().startswith('@music '):
                 flush()
@@ -125,7 +155,67 @@ def parse_script(path):
                 continue
             buf.append(line)
     flush()
-    return nodes, music
+    ids = set(nd['id'] for nd in nodes)
+    for src, opts in forks.items():
+        if src not in ids:
+            sys.exit('развилка из узла %r, а такого узла нет' % src)
+        for o in opts:
+            if o['node'] not in ids:
+                sys.exit('развилка ведёт в узел %r, а его нет' % o['node'])
+    for nd in nodes:
+        if nd['id'] in forks:
+            nd['fork'] = forks[nd['id']]
+    return nodes, music, meta
+
+
+def set_out(folder):
+    """Переключить папку сборки: 'vn' (история 1) или 'vn2' (история 2).
+
+    У каждой папки свои картинки, своя музыка и СВОЙ план озвучки: ключи
+    сегментов — «узел_страница_индекс», а узлы в историях совпадают (`vtornik`),
+    поэтому общий data/vo_plan.json озвучку двух историй перепутал бы.
+    """
+    global OUT, VN, IMG, AUD, VOAUD, MEDIA, TEASER, VO_PLAN, VO_MAN, VO_MP3
+    OUT = folder
+    VN = os.path.join(ROOT, folder)
+    IMG = os.path.join(VN, 'img')
+    AUD = os.path.join(VN, 'audio')
+    VOAUD = os.path.join(AUD, 'vo')
+    MEDIA = os.path.join(VN, 'media')
+    TEASER = TEASERS.get(folder)
+    if folder == 'vn':
+        VO_PLAN = os.path.join(ROOT, 'data', 'vo_plan.json')
+        VO_MAN = os.path.join(ROOT, '_vo', 'manifest.json')
+        VO_MP3 = os.path.join(ROOT, '_vo', 'mp3')
+    else:
+        VO_PLAN = os.path.join(ROOT, 'data', 'vo_plan_%s.json' % folder)
+        VO_MAN = os.path.join(ROOT, '_vo', 'manifest_%s.json' % folder)
+        VO_MP3 = os.path.join(ROOT, '_vo', 'mp3_%s' % folder)
+
+
+def ensure_engine():
+    """В папку не-истории-1 скопировать движок из vn/ (правки живут в одном месте)."""
+    if os.path.abspath(VN) == os.path.abspath(VN_HOME):
+        return
+    files = ['app.js', 'style.css', 'index.html', 'sw.js',
+             os.path.join('img', 'logo.png'), os.path.join('img', 'qr_repo.png')]
+    fonts = os.path.join(VN_HOME, 'fonts')
+    if os.path.isdir(fonts):
+        files += [os.path.join('fonts', n) for n in sorted(os.listdir(fonts))]
+    copied = 0
+    for rel in files:
+        src = os.path.join(VN_HOME, rel)
+        if not os.path.exists(src):
+            continue
+        dst = os.path.join(VN, rel)
+        if os.path.exists(dst) and os.path.getmtime(dst) >= os.path.getmtime(src):
+            continue
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        with open(src, 'rb') as fi, open(dst, 'wb') as fo:
+            fo.write(fi.read())
+        copied += 1
+    print('  движок %-19s %s' % ('', ('обновлён, файлов: %d' % copied) if copied
+                                 else 'уже свежий'))
 
 
 def ensure_music(key, fname):
@@ -149,8 +239,9 @@ def ensure_teaser():
     Возвращает путь для content.js (D.avm) или None, если файла нет — тогда
     кнопки «▶ Тизер» скрыты (движок сам прячет их по пустому avm).
     """
-    if not os.path.exists(TEASER):
-        print('  тизер — нет файла out/%s, кнопки скрыты' % os.path.basename(TEASER))
+    if not TEASER or not os.path.exists(TEASER):
+        print('  тизер — нет файла out/%s, кнопки скрыты'
+              % (os.path.basename(TEASER) if TEASER else '—'))
         return None
     os.makedirs(MEDIA, exist_ok=True)
     dst = os.path.join(MEDIA, 'teaser_v3.mp4')
@@ -162,6 +253,23 @@ def ensure_teaser():
     return 'media/teaser_v3.mp4'
 
 
+def placeholder_frame(name):
+    """Тёмная карточка вместо неснятого кадра (только --preview, 0 ₽)."""
+    from PIL import ImageDraw, ImageFont
+    im = Image.new('RGB', (1536, 864), (26, 26, 30))
+    d = ImageDraw.Draw(im)
+    d.rectangle([24, 24, 1511, 839], outline=(70, 70, 78), width=2)
+    try:
+        big = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 64)
+        small = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 34)
+    except Exception:
+        big = small = None
+    d.text((80, 380), name, fill=(210, 210, 220), font=big)
+    d.text((80, 470), 'кадр ещё не снят', fill=(150, 150, 160), font=small)
+    d.text((80, 516), '— предпросмотр текста, не кадр —', fill=(110, 110, 120), font=small)
+    return im
+
+
 def ensure_frame(name, frames):
     """_frames/<name>_0.png -> vn/img/<name>.webp.
 
@@ -169,13 +277,26 @@ def ensure_frame(name, frames):
     виде (узел тогда не попадает в сборку). Готовый webp без исходника —
     переиспользованный кадр из «Обычного дня Светы», он остаётся как есть.
     """
-    if name not in frames:
+    if name not in frames and not PREVIEW:
         sys.exit('кадра %s нет в data/frames.json' % name)
     src = os.path.join(SRC, '%s_0.png' % name)
     dst = os.path.join(IMG, name + '.webp')
+    home = os.path.join(VN_HOME, 'img', name + '.webp')
     if not os.path.exists(src):
         if os.path.exists(dst):
             print('  кадр %-24s переиспользован (готовый webp, 0 ₽)' % name)
+            return name
+        if (os.path.abspath(dst) != os.path.abspath(home) and os.path.exists(home)):
+            os.makedirs(IMG, exist_ok=True)
+            with open(home, 'rb') as fi, open(dst, 'wb') as fo:
+                fo.write(fi.read())
+            print('  кадр %-24s переиспользован из vn/ (0 ₽)' % name)
+            return name
+        if PREVIEW:
+            os.makedirs(IMG, exist_ok=True)
+            placeholder_frame(name).save(dst, 'WEBP', quality=88, method=4)
+            PREVIEW_NAMES.append(name)
+            print('  кадр %-24s ЗАГЛУШКА (предпросмотр текста)' % name)
             return name
         return None
     if not os.path.exists(dst) or os.path.getmtime(src) > os.path.getmtime(dst):
@@ -242,8 +363,28 @@ def ensure_vo():
 
 
 def main():
+    # Первый позиционный аргумент — другой текст (история 2: assets/script2.txt),
+    # --out vn2 — другая папка сборки (свой content.js, кадры, озвучка, прогресс).
+    script = SCRIPT
+    args = list(sys.argv[1:])
+    out = None
+    global PREVIEW
+    if '--preview' in args:
+        args.remove('--preview')
+        PREVIEW = True
+    if '--out' in args:
+        i = args.index('--out')
+        if i + 1 >= len(args):
+            sys.exit('--out без имени папки')
+        out = args[i + 1].strip('/')
+        del args[i:i + 2]
+    if args:
+        script = args[0] if os.path.isabs(args[0]) else os.path.join(ROOT, args[0])
+    if out and out != OUT:
+        set_out(out)
+    ensure_engine()
     os.makedirs(IMG, exist_ok=True)
-    nodes, music = parse_script(SCRIPT)
+    nodes, music, meta = parse_script(script)
     if not nodes:
         sys.exit('в script.txt нет ни одного узла')
     frames = json.load(open(FRAMES, encoding='utf-8'))
@@ -261,6 +402,8 @@ def main():
     total = 0
     skipped = []
     chapters = []
+    # финалы развилки в оглавление НЕ идут: выбор делает читатель, а не список глав
+    targets = set(o['node'] for nd in nodes for o in nd.get('fork', []))
     for nd in nodes:
         bg = ensure_frame(nd['bg'], frames)
         if bg is None:
@@ -283,15 +426,22 @@ def main():
         if nd_key and nd_key not in music_map:
             sys.exit('узел %s: темы %r нет среди # music: (%s)'
                      % (nd['id'], nd_key, ', '.join(music_map) or 'нет'))
-        out_nodes.append({'id': nd['id'], 't': 'scene', 'label': nd['label'],
-                          'music': nd_key,
-                          'bg': 'img/%s.webp' % bg, 'pages': pages})
-        chapters.append({'t': nd['label'], 'items': [[nd['id'], '']]})
+        rec = {'id': nd['id'], 't': 'scene', 'label': nd['label'],
+               'music': nd_key,
+               'bg': 'img/%s.webp' % bg, 'pages': pages}
+        if nd.get('fork'):
+            rec['fork'] = nd['fork']
+            print('  развилка    %-20s %s' % (nd['id'], ' / '.join(
+                '%s -> %s' % (o['t'], o['node']) for o in nd['fork'])))
+        out_nodes.append(rec)
+        if nd['id'] not in targets:
+            chapters.append({'t': nd['label'], 'items': [[nd['id'], '']]})
 
     data = {
-        'title': TITLE,
-        'story': 'stories',
-        'episode': EPISODE,
+        'title': meta.get('title') or TITLE,
+        'story': 'stories' if OUT == 'vn' else 'stories_' + OUT,
+        'episode': meta.get('episode', EPISODE),
+        'endKicker': meta.get('end', ''),
         'byline': BYLINE,
         'credits': CREDITS,
         'voVer': vo_ver,
@@ -321,6 +471,9 @@ def main():
     if skipped:
         print('отложено (кадр не снят): %s' % ', '.join(
             '%s (%d стр.)' % (s['id'], len(s['pages'])) for s in skipped))
+    if PREVIEW_NAMES:
+        print('ЗАГЛУШКИ вместо кадров (это НЕ сборка, только читка текста): %s'
+              % ', '.join(sorted(set(PREVIEW_NAMES))))
 
 
 if __name__ == '__main__':

@@ -128,6 +128,14 @@
       </div>
     </section>
 
+    <!-- Развилка (история 2): выбор в конце сцены, кнопки появляются
+         на последней странице узла с fork в content.js. -->
+    <section id="fork" class="screen" aria-hidden="true">
+      <div class="fork-inner">
+        <div class="fork-list" id="forklist"></div>
+      </div>
+    </section>
+
     <!-- Навигация: назад / далее -->
     <div id="nav">
       <button id="prev" title="Назад (←)">‹</button>
@@ -147,7 +155,7 @@
     <!-- Конец серии -->
     <section id="end" class="screen">
       <div class="title-inner">
-        <p class="endkicker">Конец первой серии</p>
+        <p class="endkicker" id="e-kicker">Конец первой серии</p>
         <h2 class="endttl">Ждите следующих серий</h2>
         <div class="endbtns">
           <button id="e-menu">В меню</button>

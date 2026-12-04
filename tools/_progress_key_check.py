@@ -27,7 +27,8 @@ sys.path.insert(0, ZTOOLS)
 from _cdp import Browser                            # noqa: E402
 
 MOUNTS = {'/sveta/': os.path.join(NOVELLA, 'sveta', 'vn'),
-          '/stories/': os.path.join(ROOT, 'vn')}
+          '/stories/': os.path.join(ROOT, 'vn'),
+          '/stories2/': os.path.join(ROOT, 'vn2')}
 
 ok_n, bad_n = 0, 0
 
@@ -135,6 +136,24 @@ def main():
             st_max = b.js('window.__TOC.max')
             print('       stories max = %r' % st_max)
 
+        # 1b) история 2 (/stories2/ -> vn2) — свой ключ, прогресс истории 1 не тронут
+        if read(b, base + '/stories2/' + q, 'stories2') is not None:
+            pos = advance(b, 5, 'stories2')
+            ks = keys(b)
+            if pos >= 4:
+                ok('stories2: дошли до позиции %d' % pos)
+            else:
+                bad('stories2: позиция %r, клики «далее» не листают' % pos)
+            if 'sveta.progress.v2.stories_vn2' in ks:
+                ok('stories2: пишет в свой ключ sveta.progress.v2.stories_vn2')
+            else:
+                bad('stories2: ключа sveta.progress.v2.stories_vn2 нет, есть %r' % ks)
+            st2 = b.js('JSON.parse(localStorage.getItem("sveta.progress.v2.stories")||"null")')
+            if st2 and st2.get('max') == st_max:
+                ok('stories2: прогресс истории 1 не тронут (max %r)' % st_max)
+            else:
+                bad('stories2: прогресс истории 1 изменился: %r -> %r' % (st_max, st2))
+
         # 2) «Обычный день Светы» на том же origin — прогресс обязан быть пустым
         if check_sveta_empty(b, base + '/sveta/' + q):
             pos2 = advance(b, 3, 'sveta')
@@ -170,10 +189,14 @@ def main():
         b.navigate(base + '/stories/' + q, wait=0.4)
         b.wait_js('window.VN && window.VN.story', timeout=20)
         st2 = b.js('String(window.VN.story||"")')
-        if st1 == 'sveta' and st2 == 'stories':
-            ok('content.js: story = %r / %r' % (st1, st2))
+        b.navigate(base + '/stories2/' + q, wait=0.4)
+        b.wait_js('window.VN && window.VN.story', timeout=20)
+        st3 = b.js('String(window.VN.story||"")')
+        if st1 == 'sveta' and st2 == 'stories' and st3 == 'stories_vn2':
+            ok('content.js: story = %r / %r / %r' % (st1, st2, st3))
         else:
-            bad('content.js: story = %r / %r, ждали sveta / stories' % (st1, st2))
+            bad('content.js: story = %r / %r / %r, ждали sveta / stories / stories_vn2'
+                % (st1, st2, st3))
 
         errs = [e for e in b.logs if e.get('method') == 'Runtime.exceptionThrown']
         if errs:

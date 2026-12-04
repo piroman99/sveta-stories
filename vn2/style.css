@@ -1,0 +1,568 @@
+:root{
+  --red:#dc2626; --red2:#ff5a4d; --ink:#eef0f4; --dim:#9aa3b2;
+  --box:rgba(12,14,20,.80); --dark:#0d1117;
+}
+*{box-sizing:border-box; margin:0; padding:0}
+html,body{height:100%}
+body{
+  background:#05070b; color:var(--ink); overflow:hidden;
+  font-family:Georgia,"Times New Roman",serif;
+  -webkit-tap-highlight-color:transparent;
+}
+
+#stage{
+  position:fixed; inset:0; margin:auto;
+  width:min(100vw, calc(100vh * 16 / 9));
+  height:min(100vh, calc(100vw * 9 / 16));
+  overflow:hidden; background:#05070b; cursor:pointer;
+}
+/* на мобильных 100vh = высота БЕЗ адресной строки → низ уезжал под неё.
+   dvh считает по реально видимой области. */
+@supports (height: 1dvh){
+  #stage{
+    width:min(100vw, calc(100dvh * 16 / 9));
+    height:min(100dvh, calc(100vw * 9 / 16));
+  }
+}
+
+/* фоны (кроссфейд) */
+.bg{
+  position:absolute; inset:0; background-position:center; background-size:cover;
+  transition:opacity .6s ease; opacity:0;
+  will-change:transform;
+}
+.bg.on{opacity:1}
+
+/* спрайты: ДВА слота. Смена персонажа = кроссфейд (старый тает, новый проявляется),
+   говорящий ярко, слушающий притемнён, у говорящего лёгкое «дыхание». */
+/* ПРЕДМЕТЫ СЦЕНЫ (проп): статичный слой под спрайтами. z-index 1 — выше фона,
+   ниже персонажей. Никакой анимации: предмет не должен дрожать со спрайтом. */
+#props{position:absolute; inset:0; z-index:1; pointer-events:none}
+#props .prop{
+  position:absolute; bottom:-3%; left:50%; height:40%; width:auto; opacity:0;
+  transform:translateX(-50%); transition:opacity .45s ease;
+  filter:drop-shadow(0 10px 18px rgba(0,0,0,.35));
+}
+#props .prop.on{opacity:1}
+
+#cast{position:absolute; inset:0; z-index:2; pointer-events:none}
+.sprite{
+  position:absolute; bottom:-3%; height:99%; width:auto; object-fit:contain; opacity:0;
+  transition:opacity .42s ease, filter .3s ease, left .45s ease, transform 3.2s ease-in-out;
+  filter:drop-shadow(0 26px 30px rgba(0,0,0,.6));
+  transform-origin:50% 100%;
+}
+.sprite[data-slot="0"]{left:27%; transform:translateX(-50%)}
+.sprite[data-slot="1"]{left:73%; transform:translateX(-50%)}
+.sprite.solo[data-slot="0"]{left:50%}
+.sprite.solo[data-slot="1"]{left:50%}
+.sprite.on{opacity:1}
+.sprite.dim{filter:drop-shadow(0 26px 30px rgba(0,0,0,.6)) brightness(.62) saturate(.82)}
+.sprite.on.breathe[data-slot="0"]{animation:breathe0 3.2s ease-in-out infinite}
+.sprite.on.breathe[data-slot="1"]{animation:breathe1 3.6s ease-in-out infinite}
+@keyframes breathe0{0%,100%{transform:translateX(-50%) translateY(0) scale(1)}
+  50%{transform:translateX(-50%) translateY(-4px) scale(1.004)}}
+@keyframes breathe1{0%,100%{transform:translateX(-50%) translateY(0) scale(1)}
+  50%{transform:translateX(-50%) translateY(-4px) scale(1.004)}}
+.sprite.solo.breathe[data-slot="0"]{animation:breatheS0 3.2s ease-in-out infinite}
+.sprite.solo.breathe[data-slot="1"]{animation:breatheS1 3.6s ease-in-out infinite}
+/* СИДЯЩИЕ спрайты — ОСОБОЕ дыхание (правка Ивана 2026-11-05):
+   обычный ключ подскакивает на 4 px, и сидящий на скамейке «вибрирует» вместе с мебелью.
+   Здесь только масштаб от НИЖНЕЙ кромки: верх тела живёт, точка опоры не едет.
+   Сама скамейка — в #props, без анимации вообще. */
+/* 2026-11-23: посадка поэта пересчитана под новый фон (alley_b_nobench) и 3D-скамейку.
+   Числа сняты с принятого кадра C (`tools/alley/_alley_final2.py`, H_MULT=1.50) на
+   сетке 1920x1080: верх спрайта 261, высота 777 (= 71.944%), низ 1038 (= 3.889% от
+   низа), центр 421 (= 21.927%). Сидит только поэт в сцене «аллея» — класс .seated
+   ставит движок по манифесту персонажей (chars[…].seated). */
+.sprite.seated{height:71.944%; bottom:3.889%}
+.sprite.seated[data-slot="0"]{left:21.927%}
+.sprite.seated.on.breathe{animation:breatheSeated 4.6s ease-in-out infinite}
+@keyframes breatheSeated{0%,100%{transform:translateX(-50%) scale(1)}
+  50%{transform:translateX(-50%) scale(1.004)}}
+@keyframes breatheS0{0%,100%{transform:translateX(-50%) translateY(0) scale(1)}
+  50%{transform:translateX(-50%) translateY(-4px) scale(1.004)}}
+@keyframes breatheS1{0%,100%{transform:translateX(-50%) translateY(0) scale(1)}
+  50%{transform:translateX(-50%) translateY(-4px) scale(1.004)}}
+
+#vignette{
+  position:absolute; inset:0; pointer-events:none; z-index:3;
+  background:
+    radial-gradient(120% 90% at 50% 30%, transparent 55%, rgba(0,0,0,.5) 100%),
+    linear-gradient(to top, rgba(0,0,0,.55), transparent 35%);
+}
+
+/* ---------- ТИТР-СЛОЙ КАДРА (pg.ovl) ----------
+   Надписи кадров пролога раньше вжигались в PNG. Теперь это отдельный слой поверх
+   кадра, живёт ПО СТРАНИЦАМ: страница = фраза. Координаты и кегли в content.js —
+   в пространстве 2400x1350 (как в _prolog_finals.py), 1em слоя = ширина кадра,
+   поэтому всё масштабируется вместе со сценой на любом экране.
+   Шрифты — те же, которыми надписи были вожжены (подмножества в vn2/fonts/). */
+@font-face{
+  font-family:URWGothicDemi; src:url("fonts/gothic-demi.woff2") format("woff2");
+  font-weight:400; font-style:normal; font-display:swap;
+}
+@font-face{
+  font-family:LatoBold; src:url("fonts/lato-bold.woff2") format("woff2");
+  font-weight:400; font-style:normal; font-display:swap;
+}
+#ovl{position:absolute; inset:0; z-index:4; pointer-events:none; opacity:0;
+  transition:opacity .3s ease}
+#ovl.on{opacity:1}
+#ovl i{position:absolute; display:block}
+#ovl b{position:absolute; display:block; white-space:pre; font-weight:400;
+  letter-spacing:0; text-shadow:0 .045em .16em rgba(0,0,0,.62), 0 0 .45em rgba(0,0,0,.38)}
+/* буквы надписи: стоят на своих местах сразу (ширина строки не пляшет), но проявляются
+   по одной — тем же ключевым кадром chIn, что и подстрочник */
+#ovl b span{display:inline-block; white-space:pre; opacity:0; will-change:opacity,transform,filter}
+#ovl b span.in{animation:chIn .38s cubic-bezier(.2,.7,.3,1) both}
+#ovl b span.plain{opacity:1}
+#stage.paused #ovl b span.in{animation-play-state:paused}
+@media (prefers-reduced-motion: reduce){ #ovl b span.in{animation:none; opacity:1} }
+
+/* экраны */
+.screen{
+  position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
+  background:radial-gradient(60% 60% at 50% 40%, #12161f 0%, #05070b 100%);
+  opacity:0; pointer-events:none; transition:opacity .5s ease; z-index:20; text-align:center;
+}
+.screen.show{opacity:1; pointer-events:auto}
+/* экраны (титул / конец серии) живут во ВСЁМ вьюпорте, а не в 16:9-полосе сцены:
+   в портрете полоса всего ~56vw высотой, и кнопки (тизер) обрезались. */
+#title,#end,#credits{position:fixed}
+.title-inner{padding:5%}
+/* «Титры» на стартовом экране выключены по умолчанию (Иван 2026-10-21):
+   при запуске остаются только логотип, кнопка «Начать» и полоска загрузки.
+   Вернуть надписи: ?titles=1 в адресе. */
+body.notitles #tt, body.notitles #title .sub,
+body.notitles #title .ep, body.notitles #title .by{display:none}
+body.notitles .logo{width:min(30vmin,196px)}
+/* Логотип — БЛОК по центру. Иначе, когда титры скрыты, <img> и <button> стоят
+   в одной строке (оба inline-уровня) и «Начать» уезжает вправо от логотипа
+   (баг, пойман Иваном 2026-10-21). */
+.logo{display:block; margin:0 auto; width:min(26vmin,168px); border-radius:50%;
+  filter:drop-shadow(0 10px 30px rgba(220,38,38,.35))}
+h1{font-size:clamp(38px,7.2vmin,92px); letter-spacing:.14em; margin:.25em 0 .1em;
+  font-weight:700; text-shadow:0 4px 24px rgba(0,0,0,.6)}
+.sub{color:var(--red2); letter-spacing:.32em; text-transform:uppercase;
+  font-size:clamp(11px,1.7vmin,17px)}
+.ep{color:var(--dim); margin-top:1.4em; font-size:clamp(13px,2vmin,20px)}
+.by{color:#5d6577; margin-top:2.2em; font-size:clamp(11px,1.6vmin,15px); font-style:italic}
+
+/* предзагрузка: тонкая полоска под кнопкой «Начать» + счётчик */
+.pl{width:min(220px,40vmin); height:3px; margin:14px auto 0; border-radius:2px;
+  background:rgba(255,255,255,.13); overflow:hidden; transition:opacity .5s ease}
+.pl #plbar{height:100%; width:0; border-radius:2px;
+  background:linear-gradient(90deg,#c8a45c,#e8d3a0); transition:width .25s ease}
+.pl.done{opacity:0}
+.pltext{margin:8px 0 0; min-height:14px; font-size:clamp(10px,1.5vmin,13px);
+  letter-spacing:.06em; color:rgba(230,220,200,.62)}
+.pltext.done{opacity:0}
+button{
+  margin-top:1.6em; font-family:inherit; font-size:clamp(15px,2.2vmin,22px);
+  color:#fff; background:linear-gradient(180deg,var(--red2),var(--red));
+  border:0; border-radius:999px; padding:.7em 2.4em; cursor:pointer;
+  box-shadow:0 10px 26px rgba(220,38,38,.35); letter-spacing:.04em;
+}
+button:hover{filter:brightness(1.08)}
+button:active{transform:translateY(1px)}
+.ghost{background:transparent; border:2px solid rgba(255,90,77,.72);
+  color:#ffd9d4; box-shadow:none; margin-top:.9em}
+
+/* ---- ОГЛАВЛЕНИЕ (как в книге, запрос Ивана 2026-11-09) ----
+   Открывается с заставки рядом с «Начать»/«Тизер». Недойденные главы
+   помечены замком и не нажимаются; пройденные — с галочкой. */
+#toc{position:fixed; z-index:24; text-align:left; overflow:hidden;
+  background:radial-gradient(72% 66% at 50% 26%, #101520 0%, #04060a 100%)}
+.toc-inner{width:100%; max-width:min(760px,92vw); height:100%; margin:0 auto;
+  display:flex; flex-direction:column; padding:4vh 0 3vh; box-sizing:border-box}
+.toc-head{display:flex; align-items:center; justify-content:space-between;
+  padding:0 4px 10px; border-bottom:1px solid rgba(255,255,255,.10)}
+.toc-ttl{margin:0; font-size:clamp(17px,2.8vmin,25px); letter-spacing:.22em;
+  text-transform:uppercase; color:#e9eef7; font-weight:700}
+.toc-x{margin:0; padding:0; width:clamp(30px,4.4vmin,38px); height:clamp(30px,4.4vmin,38px);
+  border-radius:50%; font-size:clamp(13px,2vmin,17px); line-height:1;
+  background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.16); box-shadow:none}
+.toc-list{flex:1 1 auto; overflow-y:auto; overscroll-behavior:contain;
+  padding:8px 4px 6px; -webkit-overflow-scrolling:touch}
+.toc-chap{margin:0 0 10px}
+.toc-chap + .toc-chap{margin-top:14px}
+.toc-row{display:flex; align-items:baseline; gap:.6em; width:100%; margin:0;
+  padding:.45em .7em; border:0; border-radius:9px; background:transparent; box-shadow:none;
+  color:#dfe6f2; font-family:inherit; font-size:clamp(14px,2.1vmin,18px); line-height:1.3;
+  text-align:left; cursor:pointer}
+.toc-row:hover{background:rgba(255,255,255,.07)}
+.toc-row .n{flex:1 1 auto; min-width:0}
+.toc-row .pg{flex:0 0 auto; color:#7f8aa0; font-size:.8em; white-space:nowrap}
+.toc-row .sn{display:block; color:#6f7a8e; font-size:.78em; margin-top:.18em;
+  overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+/* глава = отдельная строка, чуть выше и с золотым цветом */
+.toc-chaprow{font-size:clamp(15px,2.3vmin,20px); letter-spacing:.04em; color:#f0e6d2}
+.toc-chaprow .pg{color:#c8a45c}
+.toc-sub .toc-row{padding-left:1.9em; font-size:clamp(13px,1.95vmin,16.5px)}
+.toc-row.done .n::after{content:" ✓"; color:#6fbf73}
+.toc-row.locked{color:#5c6577; cursor:default}
+.toc-row.locked:hover{background:transparent}
+.toc-row.locked .pg::before{content:"🔒 "; font-size:.9em}
+.toc-row.here{background:rgba(220,38,38,.16); box-shadow:inset 0 0 0 1px rgba(220,38,38,.5)}
+.toc-foot{display:flex; align-items:center; justify-content:space-between; gap:1em;
+  padding:10px 4px 0; border-top:1px solid rgba(255,255,255,.10)}
+.toc-note{color:#6f7a8e; font-size:clamp(11px,1.6vmin,13px); letter-spacing:.04em}
+.toc-reset{margin:0; padding:.4em 1.1em; border-radius:999px; white-space:nowrap;
+  font-size:clamp(11px,1.6vmin,13px); background:transparent;
+  border:1px solid rgba(255,255,255,.18); color:#93a0b6; box-shadow:none}
+.toc-reset:hover{color:#fff; border-color:rgba(255,255,255,.35)}
+.toc-reset.arm{color:#ffd9d4; border-color:rgba(255,90,77,.72)}
+
+/* видео-узел (значок) */
+#vlayer{position:fixed; inset:0; z-index:25; background:#000;
+  display:flex; align-items:center; justify-content:center}
+#vlayer[hidden]{display:none}
+#vlayer video{width:100%; height:100%; object-fit:contain; background:#000}
+#vskip{position:absolute; bottom:4%; right:4%; z-index:26; margin:0;
+  padding:.5em 1.4em; font-size:clamp(12px,1.8vmin,16px)}
+
+/* HUD */
+#hud{position:absolute; inset:0; opacity:0; pointer-events:none; transition:opacity .4s; z-index:10}
+#hud.on{opacity:1}
+#chapter{
+  position:absolute; top:3%; left:4%; color:var(--dim); letter-spacing:.28em;
+  text-transform:uppercase; font-size:clamp(10px,1.5vmin,14px);
+  text-shadow:0 2px 10px #000;
+}
+#box{
+  position:absolute; left:5%; right:5%; bottom:4.5%;
+  background:var(--box); backdrop-filter:blur(3px);
+  border:2px solid rgba(220,60,60,.85); border-radius:16px;
+  padding:clamp(16px,3.2vmin,30px) clamp(20px,3.6vmin,40px) clamp(20px,3.6vmin,36px);
+  box-shadow:0 18px 50px rgba(0,0,0,.5); transition:opacity .3s ease;
+}
+#stage.notext #box{opacity:0}
+#stage.nofx *{transition:none !important; animation:none !important}
+#name{
+  position:absolute; top:calc(-1 * clamp(14px,2.2vmin,22px)); left:clamp(14px,2.4vmin,26px);
+  background:linear-gradient(180deg,var(--red2),var(--red)); color:#fff;
+  border-radius:11px; padding:.28em .9em; font-size:clamp(13px,2vmin,20px);
+  font-family:"Trebuchet MS",Verdana,sans-serif; letter-spacing:.02em;
+  box-shadow:0 6px 18px rgba(220,38,38,.35); visibility:hidden;
+}
+#text{font-size:clamp(15px,2.35vmin,25px); line-height:1.5}
+/* Буквы: каждая <span class="ch"> проявляется из размытия и оседает на место.
+   Вставка идёт по одной в тик печати — поэтому стаггер получается сам, без задержек. */
+#text .ch{
+  display:inline-block; white-space:pre;
+  animation:chIn .38s cubic-bezier(.2,.7,.3,1) both;
+  will-change:opacity, transform, filter;
+}
+@keyframes chIn{
+  from{opacity:0; transform:translateY(.16em) scale(1.06); filter:blur(3px)}
+  to{opacity:1; transform:none; filter:none}
+}
+/* пауза (P) замораживает и буквы, а не только таймер */
+#stage.paused #text .ch{animation-play-state:paused}
+@media (prefers-reduced-motion: reduce){
+  #text .ch{animation:none}
+}
+#hint{
+  position:absolute; right:clamp(14px,2.2vmin,22px); bottom:clamp(6px,1.2vmin,12px);
+  color:#79839a; font-size:clamp(10px,1.4vmin,13px);
+  font-family:"Trebuchet MS",Verdana,sans-serif; animation:blink 1.6s infinite;
+}
+@keyframes blink{0%,60%{opacity:.35}80%{opacity:1}100%{opacity:.35}}
+
+/* перебивка между сценами: акварельная «промокашка».
+   Нужна, чтобы смена фона/каста не выглядела рывком. Титр/подстрочник не трогает. */
+#brk{
+  position:absolute; inset:0; z-index:12; pointer-events:none; opacity:0;
+  transition:opacity .52s ease;
+  background:
+    radial-gradient(120% 92% at 18% 8%,  rgba(247,242,232,.97), rgba(247,242,232,0) 62%),
+    radial-gradient(110% 86% at 84% 92%, rgba(221,230,240,.96), rgba(221,230,240,0) 64%),
+    radial-gradient(90% 70% at 62% 22%,  rgba(236,229,214,.9),  rgba(236,229,214,0) 60%),
+    #efe9dd;
+}
+#brk.on{opacity:1; transition-duration:.2s}
+
+/* Долгий переход (узел trans:"fade"): затемнение → лого → осветление.
+   Темп задаёт JS (sceneTrans), CSS держит только длительность заливки. */
+#trans{
+  position:absolute; inset:0; z-index:13; pointer-events:none;
+  background:#07080c; opacity:0; transition:opacity .55s ease;
+  display:grid; place-items:center;
+}
+#trans.on{opacity:1}
+#trans .tlogo{
+  width:clamp(104px,21vmin,240px); height:auto; opacity:0;
+  transform:scale(.94);
+  transition:opacity .45s ease, transform 1.5s ease;
+  filter:drop-shadow(0 0 26px rgba(255,214,150,.20));
+}
+#trans .tlogo.on{opacity:.92; transform:scale(1)}
+body.nofx #trans, body.nofx #trans .tlogo{transition:none}
+
+/* тулбар тумблеров */
+#tools{position:absolute; top:2.6%; right:3.4%; z-index:40; display:flex; gap:.5em}
+.tg{
+  margin:0; padding:0; width:clamp(34px,6vmin,46px); height:clamp(34px,6vmin,46px);
+  border-radius:50%; font-size:clamp(14px,2.4vmin,20px); line-height:1; box-shadow:none;
+  background:rgba(12,14,20,.62); border:1px solid rgba(255,255,255,.16);
+  font-family:"Trebuchet MS",Verdana,sans-serif;
+}
+.tg:hover{filter:brightness(1.15)}
+.tg.off{opacity:.42; text-decoration:line-through}
+.tg.wide{width:auto; padding:0 1em; border-radius:999px; font-size:clamp(11px,1.7vmin,15px);
+  letter-spacing:.02em}
+.tg.on{background:linear-gradient(180deg,var(--red2),var(--red));
+  border-color:rgba(255,90,77,.9); box-shadow:0 6px 18px rgba(220,38,38,.4)}
+.tg.pause{background:linear-gradient(180deg,#f59e0b,#d97706);
+  border-color:rgba(245,158,11,.9); box-shadow:0 6px 18px rgba(217,119,6,.45)}
+.tg[hidden]{display:none}
+/* тумблер «спрятать/показать ряд» — нужен только в портрете */
+#t-menu{display:none}
+
+/* навигация: назад / далее */
+#nav{position:absolute; inset:0; pointer-events:none; z-index:9}
+#nav button{
+  position:absolute; top:50%; transform:translateY(-50%); pointer-events:auto;
+  margin:0; padding:0; width:clamp(38px,6vmin,56px); height:clamp(58px,9vmin,86px);
+  border-radius:14px; background:rgba(12,14,20,.44);
+  border:1px solid rgba(255,255,255,.13); color:#fff;
+  font-size:clamp(20px,3.6vmin,32px); line-height:1;
+  font-family:"Trebuchet MS",Verdana,sans-serif; box-shadow:none; opacity:.55;
+}
+#prev{left:1.4%}
+#next{right:1.4%}
+#nav button:hover{opacity:1}
+#nav button:disabled{opacity:.13}
+#stage.notext #nav button{opacity:.35}
+
+/* экран конца серии */
+.endkicker{color:var(--dim); letter-spacing:.3em; text-transform:uppercase;
+  font-size:clamp(10px,1.6vmin,15px)}
+.endttl{font-size:clamp(26px,5vmin,60px); letter-spacing:.06em; margin:.35em 0 .2em;
+  font-weight:700; text-shadow:0 4px 24px rgba(0,0,0,.6)}
+.endbtns{display:flex; gap:.6em; justify-content:center; flex-wrap:wrap}
+
+/* ---- титры: кинематографический ролл (переделано 2026-10-24) ----
+   Раньше это был прокручиваемый блок с таблицей «роль ⇄ имя» и бесконечным
+   скроллом мышью. Теперь — как в кино: тёмный кадр, вертикальные титры сами
+   ползут снизу вверх (ключ crUp), края растворены маской, внизу кнопка
+   «Пропустить». В конце — экран конца серии. */
+#credits{z-index:25; overflow:hidden; display:block;
+  background:radial-gradient(72% 62% at 50% 44%, #0b0f16 0%, #03050a 100%)}
+/* STARS:BEGIN — сгенерировано _credits_stars.py, руками не править */
+.cr-stars{position:absolute; inset:0; pointer-events:none; z-index:0; opacity:.9}
+.cr-stars i{position:absolute; inset:0; display:block; will-change:opacity}
+.cr-stars .l0{background-image:radial-gradient(1.1px 1.1px at 5.99% 92.98%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 31.25% 82.67%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 9.95% 36.55%, rgba(255,240,214,0.55) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.1px 1.1px at 98.85% 45.24%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 20.13% 48.72%, rgba(255,240,214,0.55) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.1px 1.1px at 58.48% 2.36%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 72.83% 24.94%, rgba(255,240,214,0.55) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.1px 1.1px at 58.11% 10.74%, rgba(255,240,214,0.55) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.1px 1.1px at 71.84% 35.51%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 48.28% 15.01%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 29.1% 11.54%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 79.13% 54.93%, rgba(255,240,214,0.55) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.1px 1.1px at 2.93% 77.01%, rgba(255,240,214,0.55) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.1px 1.1px at 33.19% 76.48%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 85.49% 61.48%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 86.72% 18.26%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 70.03% 9.75%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 84.71% 26.85%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 26.8% 37.98%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 32.52% 65.16%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 78.81% 88.32%, rgba(255,240,214,0.55) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.1px 1.1px at 43.41% 43.06%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 28.99% 49.9%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 86.57% 41.32%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 67.8% 96.98%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 38.82% 80.64%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 88.36% 31.49%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 25.38% 71.92%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 49.57% 23.93%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 31.12% 87.97%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 68.61% 12.13%, rgba(255,240,214,0.55) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.1px 1.1px at 55.14% 56.51%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 25.51% 23.0%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 31.3% 30.89%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 46.05% 92.26%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 29.8% 93.93%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 17.4% 36.15%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 59.51% 32.67%, rgba(255,240,214,0.55) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.1px 1.1px at 9.38% 33.13%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 86.66% 92.26%, rgba(255,240,214,0.55) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.1px 1.1px at 93.35% 80.0%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 46.32% 59.99%, rgba(255,240,214,0.55) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.1px 1.1px at 89.08% 92.3%, rgba(255,240,214,0.55) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.1px 1.1px at 26.67% 11.48%, rgba(255,240,214,0.55) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.1px 1.1px at 22.89% 78.06%, rgba(255,240,214,0.55) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.1px 1.1px at 86.0% 60.94%, rgba(255,240,214,0.55) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.1px 1.1px at 38.38% 31.17%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 32.76% 18.23%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 53.23% 49.88%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 81.18% 58.52%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 25.73% 8.6%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 76.3% 24.2%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 88.41% 38.03%, rgba(255,240,214,0.55) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.1px 1.1px at 89.33% 49.69%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 23.44% 97.66%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 39.56% 66.92%, rgba(255,240,214,0.55) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.1px 1.1px at 94.57% 47.9%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 77.53% 98.49%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 50.05% 95.81%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 39.1% 44.37%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 61.24% 2.61%, rgba(255,240,214,0.55) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.1px 1.1px at 11.96% 73.6%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 42.21% 54.71%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 5.82% 79.71%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 10.43% 65.11%, rgba(255,240,214,0.55) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.1px 1.1px at 14.29% 4.29%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 84.69% 72.03%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 58.96% 22.09%, rgba(255,240,214,0.55) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.1px 1.1px at 52.26% 56.95%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 19.94% 98.99%, rgba(255,240,214,0.55) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.1px 1.1px at 79.05% 23.87%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 84.71% 98.65%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 56.87% 66.46%, rgba(255,240,214,0.55) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.1px 1.1px at 86.84% 47.3%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 8.37% 30.25%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 75.54% 82.57%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 67.04% 63.51%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 23.56% 60.82%, rgba(214,226,255,0.55) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.1px 1.1px at 43.75% 28.22%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 38.47% 33.4%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 40.32% 29.01%, rgba(255,240,214,0.55) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.1px 1.1px at 62.12% 45.32%, rgba(255,240,214,0.55) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.1px 1.1px at 22.79% 2.44%, rgba(255,255,255,0.55) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.1px 1.1px at 18.0% 33.99%, rgba(255,240,214,0.55) 0 55%, rgba(255,240,214,0) 56%);
+  animation:crTwinkle 9.5s ease-in-out 0.0s infinite alternate}
+.cr-stars .l1{background-image:radial-gradient(1.5px 1.5px at 18.01% 86.16%, rgba(255,240,214,0.72) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.5px 1.5px at 94.07% 53.83%, rgba(255,240,214,0.72) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.5px 1.5px at 26.52% 16.65%, rgba(214,226,255,0.72) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.5px 1.5px at 72.25% 98.87%, rgba(255,255,255,0.72) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.5px 1.5px at 96.1% 18.3%, rgba(255,240,214,0.72) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.5px 1.5px at 65.81% 83.38%, rgba(255,255,255,0.72) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.5px 1.5px at 1.66% 94.05%, rgba(255,255,255,0.72) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.5px 1.5px at 13.64% 3.93%, rgba(255,240,214,0.72) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.5px 1.5px at 95.83% 80.04%, rgba(255,240,214,0.72) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.5px 1.5px at 13.85% 19.86%, rgba(255,240,214,0.72) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.5px 1.5px at 34.27% 21.0%, rgba(255,240,214,0.72) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.5px 1.5px at 44.3% 72.16%, rgba(214,226,255,0.72) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.5px 1.5px at 19.04% 81.82%, rgba(255,255,255,0.72) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.5px 1.5px at 5.74% 66.85%, rgba(255,255,255,0.72) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.5px 1.5px at 42.49% 21.45%, rgba(255,240,214,0.72) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.5px 1.5px at 86.89% 22.63%, rgba(214,226,255,0.72) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.5px 1.5px at 73.36% 69.13%, rgba(255,255,255,0.72) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.5px 1.5px at 87.55% 98.09%, rgba(214,226,255,0.72) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.5px 1.5px at 48.37% 59.46%, rgba(255,255,255,0.72) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.5px 1.5px at 15.08% 98.98%, rgba(255,255,255,0.72) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.5px 1.5px at 50.25% 87.71%, rgba(214,226,255,0.72) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.5px 1.5px at 67.84% 61.11%, rgba(255,240,214,0.72) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.5px 1.5px at 78.18% 23.31%, rgba(214,226,255,0.72) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.5px 1.5px at 10.8% 33.64%, rgba(214,226,255,0.72) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.5px 1.5px at 59.12% 41.85%, rgba(255,255,255,0.72) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.5px 1.5px at 51.85% 59.79%, rgba(214,226,255,0.72) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.5px 1.5px at 2.62% 38.35%, rgba(255,255,255,0.72) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.5px 1.5px at 85.75% 17.29%, rgba(255,255,255,0.72) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.5px 1.5px at 30.66% 26.41%, rgba(255,255,255,0.72) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.5px 1.5px at 47.15% 44.01%, rgba(255,240,214,0.72) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.5px 1.5px at 80.75% 36.05%, rgba(255,240,214,0.72) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.5px 1.5px at 54.82% 56.98%, rgba(255,240,214,0.72) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.5px 1.5px at 46.37% 27.61%, rgba(214,226,255,0.72) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.5px 1.5px at 32.85% 95.99%, rgba(255,255,255,0.72) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.5px 1.5px at 49.73% 62.71%, rgba(255,240,214,0.72) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.5px 1.5px at 85.76% 17.25%, rgba(214,226,255,0.72) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.5px 1.5px at 33.35% 95.28%, rgba(214,226,255,0.72) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.5px 1.5px at 37.3% 69.36%, rgba(214,226,255,0.72) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.5px 1.5px at 78.49% 77.87%, rgba(255,255,255,0.72) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.5px 1.5px at 77.66% 63.66%, rgba(214,226,255,0.72) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.5px 1.5px at 2.39% 6.63%, rgba(255,255,255,0.72) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.5px 1.5px at 55.59% 61.78%, rgba(255,240,214,0.72) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(1.5px 1.5px at 98.79% 27.49%, rgba(255,255,255,0.72) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(1.5px 1.5px at 33.4% 2.03%, rgba(214,226,255,0.72) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.5px 1.5px at 14.89% 5.62%, rgba(214,226,255,0.72) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(1.5px 1.5px at 62.0% 12.44%, rgba(214,226,255,0.72) 0 55%, rgba(214,226,255,0) 56%);
+  animation:crTwinkle 6.4s ease-in-out 1.7s infinite alternate}
+.cr-stars .l2{background-image:radial-gradient(2.1px 2.1px at 93.83% 54.64%, rgba(255,255,255,0.90) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(2.1px 2.1px at 95.33% 89.49%, rgba(214,226,255,0.90) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(2.1px 2.1px at 12.13% 66.8%, rgba(255,240,214,0.90) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(2.1px 2.1px at 70.43% 53.05%, rgba(255,255,255,0.90) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(2.1px 2.1px at 79.55% 72.7%, rgba(255,240,214,0.90) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(2.1px 2.1px at 52.36% 59.31%, rgba(255,240,214,0.90) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(2.1px 2.1px at 37.23% 8.44%, rgba(214,226,255,0.90) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(2.1px 2.1px at 30.12% 61.9%, rgba(214,226,255,0.90) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(2.1px 2.1px at 54.14% 68.78%, rgba(255,255,255,0.90) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(2.1px 2.1px at 86.06% 46.09%, rgba(214,226,255,0.90) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(2.1px 2.1px at 69.15% 72.42%, rgba(214,226,255,0.90) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(2.1px 2.1px at 18.29% 33.42%, rgba(255,240,214,0.90) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(2.1px 2.1px at 16.72% 46.22%, rgba(214,226,255,0.90) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(2.1px 2.1px at 76.36% 15.65%, rgba(214,226,255,0.90) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(2.1px 2.1px at 61.65% 34.17%, rgba(255,240,214,0.90) 0 55%, rgba(255,240,214,0) 56%), radial-gradient(2.1px 2.1px at 44.64% 31.78%, rgba(214,226,255,0.90) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(2.1px 2.1px at 85.18% 83.68%, rgba(214,226,255,0.90) 0 55%, rgba(214,226,255,0) 56%), radial-gradient(2.1px 2.1px at 23.93% 55.07%, rgba(255,255,255,0.90) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(2.1px 2.1px at 81.5% 73.48%, rgba(255,255,255,0.90) 0 55%, rgba(255,255,255,0) 56%), radial-gradient(2.1px 2.1px at 75.74% 48.14%, rgba(255,240,214,0.90) 0 55%, rgba(255,240,214,0) 56%);
+  animation:crTwinkle 4.6s ease-in-out 0.8s infinite alternate}
+@keyframes crTwinkle{
+  from{opacity:.35}
+  to{opacity:1}
+}
+@media (prefers-reduced-motion: reduce){
+  .cr-stars i{animation:none!important}
+}
+/* STARS:END */
+
+.cr-view{position:absolute; inset:0; overflow:hidden;
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 13%,#000 87%,transparent 100%);
+          mask-image:linear-gradient(to bottom,transparent 0,#000 13%,#000 87%,transparent 100%)}
+.cr-roll{position:absolute; top:0; left:50%; width:min(90vw,760px);
+  transform:translate(-50%,100vh); padding-bottom:12vh; text-align:center;
+  will-change:transform}
+.cr-roll.run{animation:crUp var(--cr-dur,30s) linear both}
+@keyframes crUp{
+  from{transform:translate(-50%,100vh)}
+  to{transform:translate(-50%,-100%)}
+}
+.cr-hero{margin-bottom:3.4em}
+.cr-emb{width:clamp(60px,10vmin,104px); margin:0 auto 1.1em; display:block; opacity:.92;
+  filter:drop-shadow(0 10px 26px rgba(220,38,38,.3))}
+.cr-title{margin:0; font-size:clamp(24px,5vmin,52px); letter-spacing:.3em; font-weight:700;
+  color:#fff; text-shadow:0 4px 26px rgba(0,0,0,.7)}
+.cr-ep{margin:.95em 0 0; color:var(--red2); letter-spacing:.24em; text-transform:uppercase;
+  font-size:clamp(9px,1.5vmin,14px)}
+.cr-by{margin:.75em 0 0; color:#6f778a; font-style:italic; font-size:clamp(11px,1.6vmin,15px)}
+.crgrp{margin:0 0 2.7em}
+.crh{margin:0 0 1.05em; color:var(--red2); letter-spacing:.28em; text-transform:uppercase;
+  font-size:clamp(9px,1.35vmin,12px)}
+.crh::after{content:""; display:block; height:1px; width:44px; margin:.9em auto 0;
+  background:linear-gradient(90deg,transparent,rgba(232,211,160,.6),transparent)}
+.crrow{margin:0 0 .95em}
+.crrole{display:block; margin-bottom:.32em; color:#8b94a8; letter-spacing:.2em;
+  text-transform:uppercase; font-size:clamp(8px,1.2vmin,11px)}
+.crname{display:block; color:#eef2f9; font-size:clamp(14px,2.4vmin,23px); line-height:1.32}
+.crnote{margin:1em 0 0; color:#6d7689; font-style:italic; font-size:clamp(10px,1.5vmin,13px)}
+.crfin{margin-top:2em}
+.crqr{margin:2.6em 0 0}
+.crqr img{width:clamp(96px,15vmin,150px); height:auto; display:block; margin:0 auto;
+  background:#fff; padding:7px; border-radius:4px; image-rendering:pixelated}
+.crqr-note{margin:.9em 0 0; color:#8b94a8; font-style:italic;
+  font-size:clamp(9px,1.4vmin,12px); letter-spacing:.02em}
+.crfin-ttl{margin:0; font-size:clamp(18px,3.4vmin,34px); letter-spacing:.28em; color:#c9d2e2}
+.crfin-line{margin:.9em 0 0; color:#8b94a8; letter-spacing:.18em; text-transform:uppercase;
+  font-size:clamp(9px,1.4vmin,13px)}
+.crskip{position:absolute; right:max(14px,3vw); bottom:max(12px,3vh); margin:0; z-index:2;
+  font-size:clamp(12px,1.7vmin,16px); padding:.5em 1.4em; opacity:.7}
+.crskip:hover{opacity:1}
+
+/* ---- посвящение (после лого-значка, перед прологом) ---- */
+#ded{z-index:22}
+.ded-inner{padding:6%; max-width:min(88vw,760px)}
+.ded-l1{margin:0; color:#efe9dc; font-size:clamp(16px,2.9vmin,30px); letter-spacing:.06em;
+  line-height:1.45; text-shadow:0 4px 26px rgba(0,0,0,.7)}
+.ded-l2{margin:1.1em 0 0; color:#9aa2b4; font-style:italic;
+  font-size:clamp(12px,1.9vmin,18px); line-height:1.5}
+#ded.show .ded-inner{animation:dedIn 1.6s ease both}
+@keyframes dedIn{from{opacity:0; transform:translateY(10px)}to{opacity:1; transform:none}}
+
+/* кинозал */
+#cinema{position:fixed; inset:0; z-index:30; background:#000;
+  display:flex; align-items:center; justify-content:center;
+  opacity:0; transition:opacity .4s ease}
+#cinema[hidden]{display:none}
+#cinema.on{opacity:1}
+#cinema video{width:100%; height:100%; object-fit:contain; background:#000}
+#skip{position:absolute; bottom:4%; right:4%; z-index:31; margin:0;
+  padding:.5em 1.4em; font-size:clamp(12px,1.8vmin,16px)}
+/* подсказка в кинозале: в портрете 16:9-кадр — узкая полоса */
+#chint{position:absolute; left:50%; transform:translateX(-50%);
+  bottom:calc(4% + 3.2em); z-index:31; display:none;
+  color:#c8cfdc; font-size:clamp(12px,3.6vw,16px); letter-spacing:.04em;
+  background:rgba(12,14,20,.7); border:1px solid rgba(255,255,255,.14);
+  border-radius:999px; padding:.45em 1.1em; white-space:nowrap}
+@media (max-aspect-ratio:1/1){ #chint{display:block} }
+
+/* выноски под «чёлку»/скруглённые углы телефонов */
+#tools{top:max(2.6%, env(safe-area-inset-top)); right:max(3.4%, env(safe-area-inset-right))}
+#vskip,#skip{bottom:max(4%, env(safe-area-inset-bottom)); right:max(4%, env(safe-area-inset-right))}
+#prev{left:max(1.4%, env(safe-area-inset-left))}
+#next{right:max(1.4%, env(safe-area-inset-right))}
+
+/* всплывающая подсказка (напр. «на iPhone полный экран — только с экрана Домой») */
+#toast{position:fixed; left:50%; z-index:60; max-width:min(92vw,540px);
+  bottom:calc(16px + env(safe-area-inset-bottom));
+  transform:translate(-50%,10px); opacity:0; pointer-events:none;
+  padding:.7em 1.1em; border-radius:12px; text-align:center;
+  background:rgba(12,14,20,.94); border:1px solid rgba(255,255,255,.16);
+  color:#e8ecf5; font-size:clamp(12px,3.5vw,15px); line-height:1.35;
+  box-shadow:0 10px 30px rgba(0,0,0,.5);
+  transition:opacity .25s ease, transform .25s ease}
+#toast.on{opacity:1; transform:translate(-50%,0)}
+
+/* ---- короткий экран (телефон в альбомной): титул жмётся по вертикали ----
+   иначе блок 458 px выше вьюпорта 390 px и его приходится уменьшать целиком;
+   с поджатыми отступами кегль кнопок остаётся читаемым. */
+@media (max-height:520px){
+  .title-inner{padding:2.5%}
+  .logo{width:min(18vmin,120px)}
+  h1{margin:.12em 0 .04em}
+  .ep{margin-top:.7em}
+  button{margin-top:.9em; padding:.5em 1.9em}
+  .ghost{margin-top:.6em; padding:.45em 1.7em}
+  .pl{margin-top:8px}
+  .pltext{margin-top:4px; min-height:11px}
+  .by{margin-top:.9em}
+}
+
+/* ---- ПOРТРЕТ: арт 16:9 сверху, подстрочник — во всю ширину ниже ----
+   Без этого в портрете сцена = полоска ~56vw и текст в ней нечитаем. */
+@media (max-aspect-ratio:1/1){
+  #stage{
+    top:0; right:0; bottom:auto; left:0; margin:0;
+    width:100vw; height:calc(100vw * 9 / 16);
+  }
+  #hud{position:fixed; inset:0}
+  #box{
+    top:calc(100vw * 9 / 16); bottom:0; left:0; right:0;
+    display:flex; align-items:center; pointer-events:auto;
+    border:0; border-top:2px solid rgba(220,60,60,.85); border-radius:0;
+    background:linear-gradient(180deg, rgba(10,12,18,.97), rgba(5,7,11,1));
+    padding:0 5vw;
+  }
+  #text{font-size:clamp(16px,4.6vw,26px); line-height:1.5}
+  #name{top:-1.1em; left:5vw; font-size:clamp(14px,3.9vw,20px)}
+  #hint{display:none}
+
+  /* тулбар в портрете сворачивается в одну кнопку: ряд из шести кнопок
+     на телефоне наезжал на кадр и закрывал арт. Пауза остаётся снаружи —
+     иначе в авто-режиме её нечем нажать. */
+  #tools{gap:.4em}
+  #t-menu{display:block}
+  /* :not(#t-menu) — иначе это правило (специфичность выше) гасит и сам тумблер */
+  #tools:not(.open) .tg:not(#t-menu){display:none}
+  #tools:not(.open) #t-pause:not([hidden]){display:block}
+}
+
+/* Совсем узкие экраны (320–380 px): ряд из восьми кнопок с книжкой не влезает
+   и «Авто» уезжает за левый край. Сжимаем сами кнопки и зазоры. */
+@media (max-aspect-ratio:1/1) and (max-width:380px){
+  #tools{gap:.22em; right:2.4%}
+  .tg{width:30px; height:30px; font-size:13px}
+  .tg.wide{padding:0 .55em; font-size:11px}
+}
+
+/* ---- ПАСХАЛКА «iddqd»: переход на страницу (для просмотра кадров) ----
+   Открывается набором iddqd на клавиатуре или пятью тапами по названию
+   главы / логотипу. Прогресс при переходе не пишется: «Продолжить» остаётся
+   там, где было. Панель живёт ПОВЕРХ всего (титры, оглавление, тулбар). */
+#jump{position:fixed; z-index:26;
+  background:radial-gradient(60% 60% at 50% 40%, rgba(16,20,28,.94) 0%, rgba(4,6,10,.97) 100%)}
+.jump-inner{margin:auto; width:min(430px,90vw); box-sizing:border-box;
+  padding:22px 20px 18px; border-radius:16px; background:rgba(18,23,33,.94);
+  border:1px solid rgba(255,255,255,.12); box-shadow:0 24px 60px rgba(0,0,0,.55)}
+.jump-head{display:flex; align-items:center; justify-content:space-between; gap:12px;
+  margin-bottom:14px}
+.jump-ttl{margin:0; font-size:clamp(14px,2.2vmin,18px); letter-spacing:.12em;
+  text-transform:uppercase; color:#e9eef7; font-weight:700; text-align:left}
+.jump-x{margin:0; padding:0; width:30px; height:30px; flex:0 0 auto; border-radius:50%;
+  font-size:14px; line-height:1; background:rgba(255,255,255,.07);
+  border:1px solid rgba(255,255,255,.16); box-shadow:none}
+.jump-form{display:flex; gap:8px; margin:0}
+.jump-in{flex:1 1 auto; min-width:0; box-sizing:border-box; margin:0;
+  padding:.6em .8em; border-radius:10px; font-family:inherit; letter-spacing:.04em;
+  font-size:clamp(16px,2.4vmin,20px); color:#fff; background:rgba(255,255,255,.07);
+  border:1px solid rgba(255,255,255,.18); outline:none}
+.jump-in:focus{border-color:rgba(255,90,77,.72); background:rgba(255,255,255,.10)}
+.jump-go{margin:0; padding:.6em 1.2em; flex:0 0 auto;
+  font-size:clamp(14px,2.1vmin,18px)}
+.jump-hint{margin:12px 0 0; min-height:1.2em; font-size:clamp(11px,1.7vmin,14px);
+  line-height:1.45; color:#8e9ab0; text-align:left}
+.jump-hint.bad{color:#ff9a8f}
+
+/* ---- СБОРНИК «СВЕТА. ИСТОРИИ»: обложка рассказа (2026-12-01) ----
+   Полное название истории 1 — «Как Света провела выходной и что из этого вышло»:
+   в один кегль новеллы оно не влезает ни на телефоне, ни на 16:9 (h1 был 7.2vmin
+   с трекингом .14em и уезжал за экран). Поэтому: серия — кикером сверху,
+   название в две-три строки с балансировкой, вторая половина названия — .ep. */
+#title .kicker{margin:0 0 .7em; letter-spacing:.34em; font-size:clamp(10px,1.5vmin,14px)}
+#tt{font-size:clamp(24px,6vmin,68px); letter-spacing:.08em; line-height:1.16;
+  max-width:20em; margin:0 auto .3em; text-wrap:balance}
+#title .ep{margin-top:0; font-size:clamp(13px,2.1vmin,23px); font-style:italic;
+  letter-spacing:.02em}
+@media (max-height:520px){
+  /* телефон лёжа: по высоте vmin режет всё втрое — название меряем от ШИРИНЫ */
+  #tt{font-size:clamp(20px,4.4vw,38px); margin-bottom:.15em}
+  #title .kicker{margin-bottom:.35em}
+}
+
+/* ---- РАЗВИЛКА (история 2, вариант 1A Ивана): кнопки выбора в конце сцены ----
+   Экран не тёмный, а растворяется книзу: кадр под ним остаётся виден,
+   и выбор читается как часть сцены, а не как меню. */
+#fork{align-items:flex-end; z-index:23; background:
+  linear-gradient(180deg, rgba(3,5,9,0) 0%, rgba(3,5,9,.50) 52%, rgba(3,5,9,.88) 100%)}
+.fork-inner{width:100%; padding:0 4vw 11vh; box-sizing:border-box}
+.fork-list{display:flex; gap:clamp(10px,2vmin,18px); justify-content:center; flex-wrap:wrap}
+#fork .fork-b{margin:0; min-width:clamp(140px,24vmin,230px); padding:.8em 1.7em;
+  font-size:clamp(15px,2.4vmin,21px); letter-spacing:.06em;
+  background:rgba(12,15,22,.74); border:1px solid rgba(255,90,77,.55); color:#ffe6e1;
+  box-shadow:0 8px 24px rgba(0,0,0,.45)}
+#fork .fork-b:hover{background:rgba(255,90,77,.20); border-color:rgba(255,90,77,.92)}
+@media (max-width:560px){ .fork-inner{padding-bottom:15vh} }
+/* портрет: полоса кадра низкая, 11vh поднимало кнопки на лицо героини —
+   прижимаем к нижнему краю полосы. */
+@media (orientation:portrait){ .fork-inner{padding:0 4vw 3vh} }

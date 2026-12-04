@@ -1,0 +1,31 @@
+{
+ "model": "gpt-image-2",
+ "provider": "white",
+ "requestedModel": "gpt-image-2",
+ "effectiveModel": "gpt-image-2:white",
+ "addressAs": "gpt-image-2:white",
+ "providerAlias": "white",
+ "status": "success",
+ "resultUrls": [
+  "https://plusvibeapi.ru/api/media/file/cmx9gtkkf012czy01l2h836s0/0?sig=1797022728.6dd44a6ac04992120e46d0d4ec6f8b34"
+ ],
+ "resultsExpireAt": "2026-12-09T20:58:48.796Z",
+ "resultText": null,
+ "resultMeta": null,
+ "priceRub": 2.7,
+ "failMsg": null,
+ "errorCode": null,
+ "failReason": null,
+ "failReasonMessage": null,
+ "retryGuidance": null,
+ "stage": "completed",
+ "failure": null,
+ "effectiveOpts": {
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "mode": "image-to-image",
+  "image_url": "https://plusvibeapi.ru/api/studio/upload/933047b986e11f84caf75920b1afe7ab/upload.png"
+ },
+ "jobId": "cmx9gtkkf012czy01l2h836s0",
+ "name": "k03c_yard_merc_skirt"
+}

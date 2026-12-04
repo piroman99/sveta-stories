@@ -9,6 +9,9 @@
 
 **[Читать: piroman99.github.io/sveta-stories/vn](https://piroman99.github.io/sveta-stories/vn/)**
 
+История 2 — в работе, живёт в том же репо рядом: `/vn2/` (пока без кадров, вместо них
+подписано «кадр ещё не снят»).
+
 ![Обложка](docs/live-cover.png)
 
 ![Страница](docs/live-page.png)
@@ -41,12 +44,15 @@
 - `assets/music/` — две темы: выходной и будень.
 - `vn/` — собранная игра (то, что открывается в браузере): один `index.html`,
   данные в `content.js`, кадры в `img/`, музыка в `audio/`.
+- `vn2/` — вторая история тем же движком: `tools/_build.py assets/script2.txt --out vn2`.
+  Свои кадры, своя озвучка, свой ключ прогресса; движок копируется из `vn/` сборщиком.
 - `STATUS.md` — канон, журнал решений и цены. Это рабочий журнал, не документация.
 
 ## Сборка
 
 ```sh
 python3 tools/_build.py          # assets/script.txt -> vn/content.js (+ кадры, музыка)
+python3 tools/_build.py assets/script2.txt --out vn2   # вторая история -> vn2/
 python3 tools/_music_check.py    # проверка тем: смена только по @music, без пауз
 ```
 
