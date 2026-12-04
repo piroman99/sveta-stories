@@ -1,0 +1,31 @@
+{
+ "model": "gpt-image-2",
+ "provider": "white",
+ "requestedModel": "gpt-image-2",
+ "effectiveModel": "gpt-image-2:white",
+ "addressAs": "gpt-image-2:white",
+ "providerAlias": "white",
+ "status": "success",
+ "resultUrls": [
+  "https://plusvibeapi.ru/api/media/file/cmx9i8rzm02i9zy01j1lxam0l/0?sig=1797025097.58372d1d8fccc7b4850ab301dcec0113"
+ ],
+ "resultsExpireAt": "2026-12-09T21:38:17.819Z",
+ "resultText": null,
+ "resultMeta": null,
+ "priceRub": 2.7,
+ "failMsg": null,
+ "errorCode": null,
+ "failReason": null,
+ "failReasonMessage": null,
+ "retryGuidance": null,
+ "stage": "completed",
+ "failure": null,
+ "effectiveOpts": {
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "mode": "image-to-image",
+  "image_url": "https://plusvibeapi.ru/api/studio/upload/1aabb4a5ad08290fd6fb72e07efedf2f/upload.png"
+ },
+ "jobId": "cmx9i8rzm02i9zy01j1lxam0l",
+ "name": "k05k_bench_leaf_grip"
+}
