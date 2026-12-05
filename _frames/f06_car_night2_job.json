@@ -7,9 +7,9 @@
  "providerAlias": "white",
  "status": "success",
  "resultUrls": [
-  "https://plusvibeapi.ru/api/media/file/cmx9hkz1001tazy01lhvinu92/0?sig=1797024068.6e6bb1d3f81f6f7b7f71087a85538bbb"
+  "https://plusvibeapi.ru/api/media/file/cmx9ycd9502o6zy01btl3eqdo/0?sig=1797052139.749de970cc719e675ef7bbecdc7ae1e0"
  ],
- "resultsExpireAt": "2026-12-09T21:21:08.015Z",
+ "resultsExpireAt": "2026-12-10T05:08:59.414Z",
  "resultText": null,
  "resultMeta": null,
  "priceRub": 2.7,
@@ -24,8 +24,8 @@
   "aspect_ratio": "16:9",
   "resolution": "1K",
   "mode": "image-to-image",
-  "image_url": "https://plusvibeapi.ru/api/studio/upload/d68331f5ba3809de2d16b1ffcfa3c4bf/upload.png"
+  "image_url": "https://plusvibeapi.ru/api/studio/upload/eef9c679fb760c6c0d5e07a3e7e7e979/upload.png"
  },
- "jobId": "cmx9hkz1001tazy01lhvinu92",
+ "jobId": "cmx9ycd9502o6zy01btl3eqdo",
  "name": "f06_car_night2"
 }
