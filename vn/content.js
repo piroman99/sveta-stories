@@ -54,7 +54,7 @@ window.VN = {
    ]
   }
  ],
- "voVer": 1798661244,
+ "voVer": 353914605,
  "avm": "media/teaser_v3.mp4",
  "music": {
   "vyhodnoy": "audio/stories_vyhodnoy5b.mp3",
@@ -247,7 +247,7 @@ window.VN = {
      "vwho": "narr"
     },
     {
-     "tx": "В начале восьмого она села в чёрный «мерседес», и машина поехала не домой.",
+     "tx": "В начале седьмого она села в чёрный «мерседес», и машина поехала не домой.",
      "bg": "img/f06_club_merc.webp",
      "vo": "audio/vo/vtornik_03_0.mp3",
      "vwho": "narr"
