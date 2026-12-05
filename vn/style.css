@@ -92,6 +92,34 @@ body{
     linear-gradient(to top, rgba(0,0,0,.55), transparent 35%);
 }
 
+/* ---------- ЭФФЕКТЫ КАДРА КОДОМ (@fx ключ → pg.fx) ----------
+   Лежат над кадром и виньеткой (z 3), но под титр-слоем (z 4): надписи всегда читаются.
+   Ничего не генерируем и не вжигаем в PNG — это CSS поверх готового кадра. */
+#fx{position:absolute; inset:0; z-index:3; pointer-events:none; opacity:0;
+    transition:opacity .5s ease}
+#fx.on{opacity:1}
+/* мигалки милиции: синий и красный отсвет с двух сторон двора, фаза ~1.1 с */
+#fx.fx-migalki{background:
+  radial-gradient(58% 62% at 16% 76%, rgba(46,104,255,.62), rgba(46,104,255,0) 72%),
+  radial-gradient(58% 62% at 84% 72%, rgba(255,42,42,.55), rgba(255,42,42,0) 72%);
+  mix-blend-mode:screen; animation:fxmig 1.15s steps(1,end) infinite}
+@keyframes fxmig{
+  0%,44%{opacity:.95; filter:hue-rotate(0deg)}
+  45%,55%{opacity:.30}
+  56%,100%{opacity:.95; filter:hue-rotate(175deg)}
+}
+/* свет в конце коридора: небольшое тёплое пятно у точки схода, тьма по краям */
+#fx.fx-svet{background:
+  radial-gradient(15% 21% at 50% 45%, rgba(255,247,232,.92), rgba(255,241,214,.38) 42%, rgba(255,236,206,0) 78%),
+  radial-gradient(46% 62% at 50% 45%, rgba(255,238,206,.26), rgba(255,238,206,0) 74%),
+  radial-gradient(125% 125% at 50% 50%, rgba(255,250,240,0) 30%, rgba(4,6,10,.55) 100%);
+  animation:fxsvet 3.4s ease-in-out both}
+@keyframes fxsvet{from{opacity:0; transform:scale(.84)} to{opacity:1; transform:scale(1)}}
+@media (prefers-reduced-motion: reduce){
+  #fx.fx-migalki{animation:none}
+  #fx.fx-svet{animation:none; opacity:1; transform:none}
+}
+
 /* ---------- ТИТР-СЛОЙ КАДРА (pg.ovl) ----------
    Надписи кадров пролога раньше вжигались в PNG. Теперь это отдельный слой поверх
    кадра, живёт ПО СТРАНИЦАМ: страница = фраза. Координаты и кегли в content.js —

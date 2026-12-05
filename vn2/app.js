@@ -17,6 +17,7 @@
   const crView = $("crview"), dedEl = $("ded");           // вьюпорт титров / посвящение
   const brk = $("brk");                     // акварельная перебивка между сценами
   const ovlEl = $("ovl");                    // титр-слой кадра (pg.ovl)
+  const fxEl = $("fx");                      // эффекты КОДОМ поверх кадра (pg.fx): мигалки, свет
   const transEl = $("trans"), transLogo = $("translogo");  // долгий переход + лого
   // тизер: файл и его наличие задаёт content.js (D.avm). Кнопки «▶ Тизер»
   // прячутся, пока тизера нет — никаких чужих роликов и битых ссылок.
@@ -1037,6 +1038,21 @@
     }
   }
 
+  // ---------- эффекты кадра КОДОМ (pg.fx) ----------
+  // Мигалки милиции по снегу и тёплый свет в конце коридора генерацией не рисуем —
+  // это CSS-анимация поверх кадра (Иван 2026-12-05: «мигалки и свет — кодом»).
+  // Ключ живёт на странице (pg.fx из строки «@fx ключ») и снимается на странице без него.
+  function applyFx(pg) {
+    if (!fxEl) return;
+    const k = (pg && pg.fx) || "";
+    if (fxEl.dataset.k === k) return;        // тот же эффект — не перезапускаем анимацию
+    fxEl.dataset.k = k;
+    fxEl.className = "";
+    if (!k) return;
+    void fxEl.offsetWidth;                   // reflow: анимация начинается с начала
+    fxEl.className = "on fx-" + k;
+  }
+
   // ---------- набор букв титр-слоя ----------
   // Одна буква — один span. Строка ждёт свою фразу (`at`), затем пишется очередью LINE_MS.
   // Часы слоя (ovlRun) стоят на паузе/при скрытом тексте — буквы тоже стоят.
@@ -1131,6 +1147,7 @@
     renderCast(pg.cast);
     applyCam(pg);
     applyOvl(pg);                    // надписи кадра — по страницам (было вожжено в PNG)
+    applyFx(pg);                     // эффекты кодом: мигалки милиции, свет в конце
     plWarm(i);                       // заранее тянем следующие страницы
     if (pg.name) { nameEl.style.visibility = "visible"; nameEl.textContent = pg.name; }
     else nameEl.style.visibility = "hidden";
@@ -1138,7 +1155,7 @@
     const lastOfNode = (s.p === nd.pages.length - 1);
     typeText(pg.tx, function () {
       scheduleAuto();
-      if (lastOfNode && nd.fork) forkOpen(nd);   // текст дописан — показываем выбор
+      if (lastOfNode && nd.fork) forkSchedule(nd);   // текст дописан — пауза, потом выбор
     });
     prevBtn.disabled = (pos === 0);
   }
@@ -1171,12 +1188,21 @@
   // На последней странице узла с nd.fork появляются кнопки («Остаться» / «Уйти»).
   // Что за ними — видно только после нажатия; в оглавлении финалов нет.
   const forkEl = $("fork"), forkList = $("forklist");
-  let forkShown = false;
+  // Пауза перед выбором (Иван 2026-12-05: «выбор появляется не сразу»): после последней
+  // страницы «Света в конце» проходит почти две секунды тишины, и только потом кнопки.
+  const FORK_DELAY = INSTANT ? 0 : 1800;
+  let forkShown = false, forkTimer = 0;
   function forkReset() {
     if (!forkEl) return;
+    clearTimeout(forkTimer); forkTimer = 0;
     forkShown = false;
     forkEl.classList.remove("show");
     forkEl.setAttribute("aria-hidden", "true");
+  }
+  function forkSchedule(nd) {                 // тишина, потом кнопки
+    if (!forkEl || !nd || !nd.fork || forkShown) return;
+    clearTimeout(forkTimer);
+    forkTimer = setTimeout(function () { forkOpen(nd); }, FORK_DELAY);
   }
   function forkOpen(nd) {
     if (!forkEl || !nd || !nd.fork || forkShown) return;

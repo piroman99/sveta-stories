@@ -78,16 +78,38 @@ def main():
     nodes = data['nodes']
     ids = [n['id'] for n in nodes]
     pages = [len(n['pages']) for n in nodes]
-    print('узлы:', list(zip(ids, pages)))
-    last_dvor = sum(pages[:ids.index('dvor') + 1]) - 1        # индекс последней стр. «Двора»
+    # узел с развилкой ищем в САМОМ content.js, а не помним по имени: с 2026-12-05
+    # выбор стоит не в «Дворе», а в «Свете в конце» (коридор) — и может переехать снова.
+    fork_node = next(n['id'] for n in nodes if n.get('fork'))
+    print('узлы:', list(zip(ids, pages)), 'развилка в', fork_node)
+    last_fork = sum(pages[:ids.index(fork_node) + 1]) - 1      # последняя стр. узла с выбором
     first_uiti = sum(pages[:ids.index('uiti')])
     first_ost = sum(pages[:ids.index('ostatsya')])
     end_ost = first_ost + pages[ids.index('ostatsya')] - 1
-    print('двор кончается на %d, «Остаться» с %d, «Уйти» с %d' % (last_dvor, first_ost, first_uiti))
+    print('выбор на стр. %d, «Остаться» с %d, «Уйти» с %d' % (last_fork, first_ost, first_uiti))
 
     url = 'http://127.0.0.1:%d/vn/index.html?credits=0' % PORT
     b = Browser(1600, 900)
     try:
+        # 0) ПАУЗА перед выбором: на страницу встаём сразу (?node=&page=), кнопки не кликаем.
+        #    Кнопка «next» открывает выбор мгновенно (это ручной клик), поэтому паузу
+        #    проверяем только автопутём — печать дописалась, а выбор ещё не вышел.
+        ki = ids.index(fork_node)
+        shot_url = ('http://127.0.0.1:%d/vn/index.html?credits=0&node=%d&page=%d'
+                    % (PORT, ki, pages[ki] - 1))
+        b.navigate(shot_url, wait=0.3)
+        t0 = time.time()
+        shown_at = None
+        for _ in range(70):                      # ждём до 7 с
+            if b.js("document.getElementById('fork').classList.contains('show')"):
+                shown_at = time.time() - t0
+                break
+            time.sleep(0.1)
+        check('выбор появился', shown_at is not None,
+              'через %.1f с' % (shown_at or -1))
+        check('и не сразу, а с паузой > 1.6 с', bool(shown_at) and shown_at > 1.6,
+              '%.1f с' % (shown_at or -1))
+
         b.navigate(url, wait=2.5)
         # 1) оглавление: финалов в нём нет
         b.js("document.getElementById('toc-open').click()")
@@ -96,13 +118,14 @@ def main():
         check('в оглавлении нет «Остаться»', 'Остаться' not in toc)
         check('в оглавлении нет «Уйти»', 'Уйти' not in toc)
         check('в оглавлении есть «Двор»', 'Двор' in toc)
+        check('в оглавлении есть «Свет в конце»', 'Свет в конце' in toc)
         b.js("document.getElementById('toc-x').click()")
         time.sleep(0.3)
 
         # 2) листаем до последней страницы «Двора»
         b.js("document.getElementById('start').click()")
         time.sleep(1.0)
-        for _ in range(2 * (last_dvor + 1) + 4):
+        for _ in range(2 * (last_fork + 1) + 4):
             b.js("document.getElementById('next').click()")
             time.sleep(0.03)
         time.sleep(0.8)
@@ -110,8 +133,8 @@ def main():
         shown = b.js("document.getElementById('fork').classList.contains('show')")
         labels = b.js("Array.from(document.querySelectorAll('#forklist .fork-b'))"
                       ".map(function(b){return b.textContent;}).join('|')")
-        check('дошли до последней страницы «Двора»', pos == last_dvor, 'pos=%s' % pos)
-        check('кнопки выбора показаны', shown is True)
+        check('дошли до последней страницы узла с выбором', pos == last_fork, 'pos=%s' % pos)
+        check('кнопки выбора показаны (после паузы)', shown is True)
         check('подписи кнопок', labels == 'Остаться|Уйти', 'labels=%r' % labels)
 
         # 3) «Уйти» -> второй финал
@@ -133,7 +156,7 @@ def main():
         b.navigate(url, wait=2.5)
         b.js("document.getElementById('start').click()")
         time.sleep(1.0)
-        for _ in range(2 * (last_dvor + 1) + 4):
+        for _ in range(2 * (last_fork + 1) + 4):
             b.js("document.getElementById('next').click()")
             time.sleep(0.03)
         time.sleep(0.8)

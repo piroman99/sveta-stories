@@ -54,6 +54,9 @@ VOAUD = os.path.join(AUD, 'vo')
 TEASERS = {'vn': os.path.join(ROOT, 'out', 'stories_teaser_buden_v3.mp4'),
            'vn2': os.path.join(ROOT, 'out', 'stories2_teaser.mp4')}
 TEASER = TEASERS['vn']
+# Эффекты КОДОМ поверх кадра (без генерации, 0 ₽): строка «@fx ключ» в тексте.
+# migalki — синий/красный отсвет мигалок по снегу; svet — тёплый свет в конце коридора.
+FX_KEYS = ('migalki', 'svet')
 MEDIA = os.path.join(VN, 'media')
 
 # Название истории 1 — формулировка Ивана 2026-12-01. Две половины: первая в <h1>,
@@ -103,13 +106,13 @@ def parse_script(path):
     music = []          # [(ключ, файл)] из строк "# music: ключ | файл.mp3"
     forks = {}          # узел -> [{'t': подпись, 'node': куда}] из строк "# fork: ..."
     meta = {}           # "# end: Конец второй серии" и подобное
-    state = {'bg': None, 'music': None}
+    state = {'bg': None, 'music': None, 'fx': None}
 
     def flush():
         nonlocal buf
         text = '\n'.join(buf).strip()
         if cur is not None and text:
-            cur['pages'].append({'tx': text, 'bg': state['bg']})
+            cur['pages'].append({'tx': text, 'bg': state['bg'], 'fx': state['fx']})
         buf = []
 
     with open(path, encoding='utf-8') as fh:
@@ -126,6 +129,7 @@ def parse_script(path):
                            'music': None, 'pages': []}
                     nodes.append(cur)
                     state['bg'] = None      # @bg живёт до следующего @bg, но не через узел
+                    state['fx'] = None      # эффект кодом — только на своих страницах
                 elif body.startswith('music:'):
                     parts = [p.strip() for p in body[len('music:'):].split('|')]
                     if len(parts) != 2:
@@ -153,6 +157,16 @@ def parse_script(path):
             if line.strip().startswith('@bg '):
                 flush()
                 state['bg'] = line.strip()[4:].strip()
+                continue
+            if line.strip().startswith('@fx '):
+                # эффект КОДОМ поверх кадра (мигалки милиции, свет в конце):
+                # @fx migalki | @fx svet. Держится до следующего @fx или до нового узла.
+                flush()
+                key = line.strip()[4:].strip()
+                if key not in FX_KEYS:
+                    sys.exit('неизвестный эффект @fx %r (есть: %s)'
+                             % (key, ', '.join(FX_KEYS)))
+                state['fx'] = key
                 continue
             if not line.strip():
                 flush()
@@ -427,6 +441,8 @@ def main():
         pages = []
         for pi, page in enumerate(nd['pages']):
             out = {'tx': page['tx']}
+            if page.get('fx'):
+                out['fx'] = page['fx']
             if page['bg']:
                 pbg = ensure_frame(page['bg'], frames)
                 if pbg is None:
