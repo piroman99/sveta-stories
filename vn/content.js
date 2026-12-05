@@ -54,7 +54,7 @@ window.VN = {
    ]
   }
  ],
- "voVer": 1786652053,
+ "voVer": 1798661244,
  "avm": "media/teaser_v3.mp4",
  "music": {
   "vyhodnoy": "audio/stories_vyhodnoy5b.mp3",

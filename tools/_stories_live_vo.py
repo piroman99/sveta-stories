@@ -52,6 +52,16 @@ def main():
                 if len(data) < 2000:
                     print('ПУСТОЕ АУДИО %-26s %d Б' % (n, len(data)))
                     bad += 1
+                    continue
+                # Содержимое, а не только HTTP 200: в 2026-12-05 «Кино» отдавало
+                # живой файл, в котором лежала озвучка другой страницы.
+                loc = os.path.join(ROOT, folder, n.replace('/', os.sep))
+                if os.path.exists(loc):
+                    lp = open(loc, 'rb').read()
+                    if hashlib.md5(lp).hexdigest() != hashlib.md5(data).hexdigest():
+                        print('ДРУГОЕ АУДИО %-25s живой %d Б / локальный %d Б'
+                              % (n, len(data), len(lp)))
+                        bad += 1
     print('битых аудиоссылок: %d' % bad)
     return 1 if bad else 0
 
