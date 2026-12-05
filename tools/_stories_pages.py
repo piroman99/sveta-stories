@@ -23,7 +23,7 @@ BASE = 'https://piroman99.github.io/sveta-stories/'
 UA = ('Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) '
       'Chrome/141.0.0.0 Safari/537.36')
 
-FILES = ['content.js', 'index.html', 'app.js', 'style.css']
+FILES = ['content.js', 'index.html', 'app.js', 'style.css', 'age.js', 'age.css']
 DIR = 'vn'          # папка сборки, переопределяется первым аргументом
 
 
