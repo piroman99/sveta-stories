@@ -26,6 +26,7 @@ webp в папке сборки (или в vn/ — переиспользова�
 import json
 import hashlib
 import os
+import re
 import sys
 
 from PIL import Image
@@ -58,6 +59,9 @@ MEDIA = os.path.join(VN, 'media')
 # Название истории 1 — формулировка Ивана 2026-12-01. Две половины: первая в <h1>,
 # вторая строкой ниже; на обложке и в титрах читается одним названием.
 TITLE = 'Как Света провела выходной'
+# <title> вкладки для каждой папки сборки (у историй он свой, см. ensure_engine).
+TITLE_TAB = {'vn': 'Как Света провела выходной и что из этого вышло — истории про Свету',
+             'vn2': 'Как Света осталась — истории про Свету'}
 EPISODE = 'и что из этого вышло'
 BYLINE = 'Москва, 1996'
 CREDITS = [
@@ -197,7 +201,7 @@ def ensure_engine():
     """В папку не-истории-1 скопировать движок из vn/ (правки живут в одном месте)."""
     if os.path.abspath(VN) == os.path.abspath(VN_HOME):
         return
-    files = ['app.js', 'style.css', 'index.html', 'sw.js',
+    files = ['app.js', 'style.css', 'index.html', 'sw.js', 'age.js', 'age.css',
              os.path.join('img', 'logo.png'), os.path.join('img', 'qr_repo.png')]
     fonts = os.path.join(VN_HOME, 'fonts')
     if os.path.isdir(fonts):
@@ -216,6 +220,17 @@ def ensure_engine():
         copied += 1
     print('  движок %-19s %s' % ('', ('обновлён, файлов: %d' % copied) if copied
                                  else 'уже свежий'))
+    # <title> у каждой истории свой: копия index.html из vn/ принесла бы
+    # название первой истории. Возвращаем своё.
+    idx = os.path.join(VN, 'index.html')
+    want = TITLE_TAB.get(os.path.basename(VN))
+    if want and os.path.exists(idx):
+        html = open(idx, encoding='utf-8').read()
+        fixed = re.sub(r'<title>.*?</title>', '<title>%s</title>' % want, html,
+                       count=1, flags=re.S)
+        if fixed != html:
+            open(idx, 'w', encoding='utf-8').write(fixed)
+            print('  движок %-19s <title> возвращён: %s' % ('', want))
 
 
 def ensure_music(key, fname):

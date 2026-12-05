@@ -1366,6 +1366,45 @@
   }
 
   // ---------- кинозал ----------
+  // Плашка 18+ перед тизером (ФЗ-436): заявляем 18+ — значит и сам ролик идёт
+  // со знаком и описанием, а не только экран входа. Живёт в кинозале, поверх
+  // кадра; «Смотреть» играет, «Уйти» закрывает зал. Текст берётся из age.js
+  // (window.AGE_NOTE — своё описание на каждую историю).
+  let cageEl = null;
+  function cinemaAge(start, exit) {
+    if (!cageEl) {
+      cageEl = document.createElement("div");
+      cageEl.id = "cage";
+      cageEl.innerHTML =
+        '<div class="cage-box">' +
+          '<div class="cage-badge">18+</div>' +
+          '<p class="cage-note"></p>' +
+          '<p class="cage-note2">Не предназначено для лиц, не достигших 18 лет.</p>' +
+          '<div class="cage-btns">' +
+            '<button class="cage-go">Смотреть ▸</button>' +
+            '<button class="cage-no">Уйти</button>' +
+          '</div>' +
+        '</div>';
+      cinema.appendChild(cageEl);
+      cageEl.addEventListener("click", (e) => e.stopPropagation());
+    }
+    cageEl.querySelector(".cage-note").textContent = window.AGE_NOTE ||
+      "Сцены курения табака и употребления алкоголя, упоминания интимных отношений.";
+    cageEl.querySelector(".cage-go").onclick = (e) => {
+      e.stopPropagation(); cinema.classList.remove("cage-on");
+      document.body.classList.remove("cage-on");
+      cageEl.classList.remove("on"); start();
+    };
+    cageEl.querySelector(".cage-no").onclick = (e) => {
+      e.stopPropagation(); cinema.classList.remove("cage-on");
+      document.body.classList.remove("cage-on");
+      cageEl.classList.remove("on"); exit();
+    };
+    cinema.classList.add("cage-on");
+    document.body.classList.add("cage-on");   // тумблеры прячутся, пока идёт маркировка
+    requestAnimationFrame(() => cageEl.classList.add("on"));
+  }
+
   function playCinema(src) {
     clearTimeout(autoTimer);
     cinemaOpen = true;
@@ -1374,6 +1413,9 @@
     music.pause();
     const done = () => {
       cinemaOpen = false; cinema.classList.remove("on");
+      cinema.classList.remove("cage-on");
+      document.body.classList.remove("cage-on");
+      if (cageEl) cageEl.classList.remove("on");
       avm.pause(); avm.removeAttribute("src"); avm.load();
       setTimeout(() => { cinema.hidden = true; }, 400);
       if (started && musicOn && !endScr.classList.contains("show")) music.play().catch(() => {});
@@ -1382,7 +1424,8 @@
     avm.onended = done;
     skip.onclick = (e) => { e.stopPropagation(); done(); };
     cinema.onclick = done;
-    avm.play().catch(() => {});
+    // сначала знак 18+, потом ролик: тизер идёт отдельной витриной
+    cinemaAge(() => { avm.play().catch(() => {}); }, done);
   }
 
   // ---------- тумблеры ----------

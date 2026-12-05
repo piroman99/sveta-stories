@@ -16,6 +16,8 @@ SVETA = os.path.join(os.path.dirname(ROOT), 'sveta')  # novella/sveta
 FILES = [('vn/app.js', 'vn/app.js'),
          ('vn/style.css', 'vn/style.css'),
          ('vn/index.html', 'vn/index.html'),
+         ('vn/age.js', 'vn/age.js'),
+         ('vn/age.css', 'vn/age.css'),
          ('vn/sw.js', 'vn/sw.js'),
          ('vn/img/logo.png', 'vn/img/logo.png'),
          ('vn/img/f06_club_merc.webp', 'vn/img/f06_club_merc.webp'),

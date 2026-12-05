@@ -1,0 +1,158 @@
+/* Стили шлюза 18+ (age.js). Один файл на все сборки «Светы»:
+   novella/sveta/vn → novella/sveta_stories/vn и vn2 (см. _age_copy.py).
+   Подключается в index.html строкой после style.css. */
+/* ---- ШЛЮЗ 18+ (age.js) ----------------------------------------------------
+   Маркировка по ФЗ-436: знак «18+», описание содержания, механизм ограничения.
+   Живёт ПОВЕРХ всего (z-index 900) и снимается только кнопкой «Мне исполнилось
+   18». Пока шлюз открыт, сцена скрыта целиком — заставка не мигает сквозь.
+   Заглушка «мне ещё нет 18» — в мире истории: скамейка, карты таро. */
+#agegate{position:fixed; inset:0; z-index:900;
+  background:radial-gradient(120% 90% at 50% 0%, #141a26 0%, #080a10 55%, #04060a 100%);
+  color:var(--ink); font-family:Georgia,"Times New Roman",serif;
+  opacity:1; transition:opacity .4s ease}
+#agegate.ag-off{opacity:0; pointer-events:none}
+/* мягкие полосы «плёночного» фона: тот же приём, что у титров */
+#agegate::after{content:""; position:absolute; inset:0; pointer-events:none; opacity:.5;
+  background-image:repeating-linear-gradient(0deg,
+    rgba(255,255,255,.022) 0 1px, transparent 1px 3px)}
+html.age-lock,html.age-lock body{overflow:hidden}
+html.age-lock #stage{visibility:hidden}
+
+/* Общие стили движка дают кнопкам красную тень, margin-top и градиент — на
+   экране маркировки это лишнее (тень расползалась красным пятном вокруг карт).
+   Сбрасываем базовое состояние кнопок внутри шлюза. */
+#agegate button{margin:0; padding:0; border:0; border-radius:0; background:none;
+  color:inherit; box-shadow:none; letter-spacing:normal;
+  font-size:inherit; font-family:inherit}
+
+.ag-scroll{position:absolute; inset:0; overflow:auto; display:flex;
+  -webkit-overflow-scrolling:touch; z-index:1}
+.ag-hide{display:none}
+.ag-box{margin:auto; width:min(620px,92vw); text-align:center;
+  padding:clamp(16px,4vmin,40px) clamp(14px,4vmin,34px)}
+
+.ag-badge{display:inline-block; font-weight:700; line-height:1;
+  font-size:clamp(26px,6vmin,44px); letter-spacing:.04em; color:#fff;
+  border:2px solid rgba(255,90,77,.85); border-radius:10px; padding:.18em .42em;
+  background:rgba(220,38,38,.14); box-shadow:0 10px 30px rgba(220,38,38,.22)}
+.ag-ttl{margin:clamp(12px,2.6vmin,20px) 0 0; font-weight:600; color:#f2f4f8;
+  font-size:clamp(17px,3.4vmin,28px); letter-spacing:.14em; text-transform:uppercase;
+  line-height:1.18; text-wrap:balance}
+.ag-ep{margin:.55em 0 0; color:#cfd6e2; font-style:italic;
+  font-size:clamp(13px,2.4vmin,20px); line-height:1.3}
+.ag-sub{margin:.55em 0 0; font-size:clamp(11px,1.9vmin,14px);
+  letter-spacing:.16em; text-transform:uppercase; color:#8e9ab0}
+.ag-line{width:min(240px,50%); height:1px; margin:clamp(14px,3vmin,22px) auto;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.26),transparent)}
+.ag-warn{margin:0 auto; max-width:46ch; color:#cfd6e2;
+  font-size:clamp(13px,2.2vmin,17px); line-height:1.5}
+.ag-warn2{margin:.6em auto 0; max-width:46ch; color:#9aa3b2;
+  font-size:clamp(12px,2vmin,15px); line-height:1.5}
+.ag-btns{display:flex; flex-wrap:wrap; justify-content:center;
+  gap:clamp(8px,1.8vmin,14px); margin:clamp(18px,3.6vmin,28px) 0 0}
+#agegate .ag-yes,#agegate .ag-no{font-family:inherit; cursor:pointer; border-radius:999px;
+  font-size:clamp(13px,2.1vmin,17px); padding:.85em 1.5em;
+  border:1px solid transparent; transition:background .2s ease, border-color .2s ease,
+    transform .15s ease}
+#agegate .ag-yes{background:#dc2626; color:#fff; border-color:#ff5a4d;
+  box-shadow:0 6px 16px rgba(220,38,38,.22)}
+#agegate .ag-yes:hover{background:#e63a30; filter:none}
+#agegate .ag-no{background:rgba(255,255,255,.05); color:#c3cbd8;
+  border-color:rgba(255,255,255,.2)}
+#agegate .ag-no:hover{background:rgba(255,255,255,.10); filter:none}
+.ag-yes:active,.ag-no:active{transform:scale(.985)}
+.ag-yes:focus-visible,.ag-no:focus-visible,.agc:focus-visible,.ag-back:focus-visible{
+  outline:2px solid #ff9a8f; outline-offset:3px}
+.ag-foot{margin:clamp(16px,3vmin,24px) 0 0; color:#69748a;
+  font-size:clamp(10px,1.6vmin,12px); letter-spacing:.08em}
+
+/* заглушка «мне ещё нет 18» + карты таро */
+.ag-kicker{margin:0; color:#8e9ab0; text-transform:uppercase;
+  font-size:clamp(11px,1.8vmin,13px); letter-spacing:.3em}
+.ag-ttl2{margin:.7em 0 0; font-weight:600; color:#f2f4f8; line-height:1.25;
+  font-size:clamp(17px,3.2vmin,26px)}
+.ag-kidp{margin:.8em 0 0; color:#b9c2d1; line-height:1.5;
+  font-size:clamp(12px,2vmin,15px)}
+.ag-cards{display:grid; grid-template-columns:repeat(3,1fr); margin:0 auto;
+  gap:clamp(8px,2vmin,16px); width:min(460px,100%);
+  margin-top:clamp(16px,3.4vmin,26px)}
+#agegate .agc{position:relative; aspect-ratio:2/3; border:0; padding:0; background:none;
+  cursor:pointer; perspective:800px; -webkit-tap-highlight-color:transparent;
+  box-shadow:none; border-radius:9px}
+.agc-in{position:absolute; inset:0; border-radius:9px;
+  transform-style:preserve-3d;
+  transition:transform .75s cubic-bezier(.2,.75,.25,1)}
+.agc.flip .agc-in{transform:rotateY(180deg)}
+.agc-back,.agc-front{position:absolute; inset:0; border-radius:9px;
+  display:flex; align-items:center; justify-content:center;
+  backface-visibility:hidden; -webkit-backface-visibility:hidden}
+.agc-back{background:repeating-linear-gradient(45deg,#1b2231 0 6px,#141a27 6px 12px);
+  border:1px solid rgba(255,255,255,.16); color:#cbb27c;
+  font-size:clamp(18px,3.6vmin,28px); transition:border-color .2s ease}
+.agc:hover .agc-back{border-color:rgba(255,90,77,.6)}
+.agc-front{transform:rotateY(180deg); flex-direction:column; text-align:center;
+  padding:10% 8%; color:#241d12;
+  background:linear-gradient(160deg,#f4ecd9,#dfd1b6);
+  box-shadow:0 14px 30px rgba(0,0,0,.45)}
+.agc-front b{font-size:clamp(9px,1.6vmin,12px); letter-spacing:.1em;
+  text-transform:uppercase; line-height:1.2}
+.agc-front i{margin-top:.55em; font-style:normal;
+  font-size:clamp(9px,1.7vmin,12px); line-height:1.35}
+.ag-verdict{margin:0; color:#cfd6e2; min-height:1.3em;
+  font-size:clamp(12px,2vmin,15px); margin-top:clamp(14px,2.8vmin,20px)}
+#agegate .ag-back{margin-top:clamp(14px,2.8vmin,20px); font-family:inherit; cursor:pointer;
+  font-size:clamp(11px,1.8vmin,13px); padding:.6em 1.1em; border-radius:999px;
+  background:transparent; color:#8e9ab0; border:1px dashed rgba(255,255,255,.24);
+  box-shadow:none}
+#agegate .ag-back:hover{color:#dfe5ee; border-color:rgba(255,255,255,.45); filter:none}
+
+/* низкий экран (телефон боком, 844×390): ужимаем, чтобы карты влезли целиком */@media (max-height:460px){
+  .ag-box{padding:10px 14px}
+  .ag-badge{font-size:22px}
+  .ag-ttl{font-size:15px; margin-top:8px}
+  .ag-sub{font-size:10px}
+  .ag-ep{font-size:11px; margin-top:2px}
+  .ag-line{margin:8px auto}
+  .ag-warn,.ag-warn2{font-size:11px; line-height:1.35}
+  .ag-btns{margin-top:10px}
+  .ag-yes,.ag-no{font-size:12px; padding:.6em 1.1em}
+  .ag-foot{margin-top:8px; font-size:9px}
+  .ag-cards{width:min(300px,100%); margin-top:8px}
+  .ag-ttl2{font-size:15px}
+  .ag-kidp{font-size:11px}
+  .ag-verdict{font-size:11px; margin-top:8px}
+  #agegate .ag-back{margin-top:8px; font-size:10px}
+}
+
+/* ---- ПЛАШКА 18+ В КИНОЗАЛЕ (тизер) ----------------------------------------
+   Строится в app.js (cinemaAge), показывается поверх кадра перед ▶. Не даёт
+   ролику играть без знака и описания; «Смотреть» пускает, «Уйти» закрывает зал. */
+#cage{position:absolute; inset:0; z-index:46; display:flex; opacity:0;
+  pointer-events:none; transition:opacity .3s ease;
+  background:radial-gradient(90% 90% at 50% 45%, #0a0d13 0%, #020306 100%);
+  font-family:Georgia,"Times New Roman",serif}
+/* пока идёт маркировка, «Пропустить» и тумблеры под ней не нужны */
+#cinema.cage-on #skip,#cinema.cage-on #chint{visibility:hidden}
+body.cage-on #tools{visibility:hidden}
+#cage.on{opacity:1; pointer-events:auto}
+#cage .cage-box{margin:auto; width:min(560px,88vw); text-align:center;
+  padding:0 4vw}
+#cage .cage-badge{display:inline-block; font-weight:700; line-height:1;
+  font-size:clamp(22px,5vmin,38px); color:#fff; border:2px solid rgba(255,90,77,.85);
+  border-radius:9px; padding:.16em .4em; background:rgba(220,38,38,.14)}
+#cage .cage-note{margin:clamp(12px,2.4vmin,18px) auto 0; max-width:42ch;
+  color:#cfd6e2; font-size:clamp(12px,2.1vmin,17px); line-height:1.5}
+#cage .cage-note2{margin:.55em auto 0; max-width:42ch; color:#9aa3b2;
+  font-size:clamp(11px,1.9vmin,14px); line-height:1.5}
+#cage .cage-btns{display:flex; flex-wrap:wrap; justify-content:center;
+  gap:clamp(8px,1.6vmin,12px); margin:clamp(14px,2.8vmin,22px) 0 0}
+#cage button{margin:0; cursor:pointer; border-radius:999px; font-family:inherit;
+  font-size:clamp(12px,2vmin,16px); padding:.75em 1.4em; border:1px solid transparent;
+  box-shadow:none}
+#cage .cage-go{background:#dc2626; color:#fff; border-color:#ff5a4d}
+#cage .cage-go:hover{background:#e63a30; filter:none}
+#cage .cage-no{background:rgba(255,255,255,.05); color:#c3cbd8;
+  border-color:rgba(255,255,255,.2)}
+#cage .cage-no:hover{background:rgba(255,255,255,.10); filter:none}
+#cage .cage-go:focus-visible,#cage .cage-no:focus-visible{
+  outline:2px solid #ff9a8f; outline-offset:3px}
