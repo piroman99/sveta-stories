@@ -15,7 +15,9 @@ FILES = ['vn2/content.js', 'vn2/media/teaser_v3.mp4'] + [
         'n01_november', 'n03_snow_tuesday', 'n04_yard_shots', 'n04b_pov_vystrel',
         'n05_above', 'n06_police', 'n07_hospital_parents', 'n07_koridor',
         'n08_hospital_mandarins', 'n09_year_later', 'n10_funeral', 'n11_daughter',
-        'n12_grave',
+        'n12_grave', 'n11_svetina_room', 'n13_coma_voda', 'n14_coma_swadba',
+        'n14_coma_karnaval', 'n14_coma_sakura', 'n15_coma_potolok',
+        'n16_rehab_vertical', 'n17_computer',
     )
 ]
 
