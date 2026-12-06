@@ -80,6 +80,9 @@ QUOTERS = {
     'skameyka:10': ['sveta'],                                      # «А вдруг я заболею?…»
     'skameyka:11': ['sveta', 'kostya', 'sveta'],                   # жилья нет — «Ну и что?»
     'skameyka:12': ['sveta'],                                      # истфак, «историей не заработаешь»
+    'vecher:2': ['sveta', 'kostya'],                              # «Алло» — «Это я»
+    'vecher:4': ['mama', 'sveta', 'mama'],                        # «Кто это?» — «Костя» — «А»
+    'vecher:5': ['kostya', 'sveta'],                              # «Ну, пока» — «Пока»
 }
 
 TAGVERB = re.compile(r'^(сказал|сказала|сказали|спросил|спросила|ответил|ответила|'

@@ -754,5 +754,140 @@
   "text": "В воскресенье ему дали отцовскую Шестёрку И он вёл осторожно, обеими руками на руле, будто ему доверили что-то очень дорогое. За всю дорогу он сказал три слова, и все три, про машину",
   "dur": 15.75,
   "price": 1.03
+ },
+ "vecher_00_0": {
+  "sha": "c3e0422ec9e5dab4",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vecher_00_0_0.wav",
+  "text": "Домой она пришла в начале девятого, и в прихожей уже пахло жареной картошкой. Мама сидела на кухне с газетой; за окном было темно, и в стекле отражалась лампа",
+  "dur": 11.98,
+  "price": 0.9
+ },
+ "vecher_01_0": {
+  "sha": "226113ac57e16b3f",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vecher_01_0_0.wav",
+  "text": "Телефон зазвонил, когда она осталась в носках и ещё не решила, куда себя деть. Мама не встала: в этом доме к телефону шёл тот, кто ближе",
+  "dur": 10.83,
+  "price": 0.77
+ },
+ "vecher_02_0": {
+  "sha": "5649ab28aed3be8c",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "vecher_02_0_0.wav",
+  "text": "Алло",
+  "dur": 1.03,
+  "price": 0.03
+ },
+ "vecher_02_1": {
+  "sha": "ea3f40c7e0aa21f8",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "vecher_02_1_0.wav",
+  "text": "Это я",
+  "dur": 0.9,
+  "price": 0.03
+ },
+ "vecher_02_2": {
+  "sha": "befc862971cf0491",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vecher_02_2_0.wav",
+  "text": "Он сказал это так, будто они виделись час назад, а не вчера вечером. Она прислонилась плечом к стене, прижала трубку и стала смотреть на своё отражение в зеркале",
+  "dur": 12.75,
+  "price": 0.92
+ },
+ "vecher_03_0": {
+  "sha": "747e916ae91d348f",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vecher_03_0_0.wav",
+  "text": "Говорили о пустяках: что на выходных в кино идёт новый фильм, что у него в гараже опять что-то стучит, что к утру обещали заморозки",
+  "dur": 10.12,
+  "price": 0.75
+ },
+ "vecher_04_0": {
+  "sha": "3136321f1695e13f",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vecher_04_0_0.wav",
+  "text": "Из кухни, не оборачиваясь",
+  "dur": 2.28,
+  "price": 0.15
+ },
+ "vecher_04_1": {
+  "sha": "239da67e7c905eec",
+  "role": "mama",
+  "voice": "Gacrux",
+  "file": "vecher_04_1_0.wav",
+  "text": "Кто это?",
+  "dur": 1.17,
+  "price": 0.05
+ },
+ "vecher_04_2": {
+  "sha": "b426886c8b041a18",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "vecher_04_2_0.wav",
+  "text": "Костя",
+  "dur": 0.95,
+  "price": 0.03
+ },
+ "vecher_04_3": {
+  "sha": "87a06b19f2c69c31",
+  "role": "mama",
+  "voice": "Gacrux",
+  "file": "vecher_04_3_0.wav",
+  "text": "А",
+  "dur": 1.49,
+  "price": 0.01
+ },
+ "vecher_04_4": {
+  "sha": "1b90b69f2b02a9ef",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vecher_04_4_0.wav",
+  "text": "И перевернула страницу",
+  "dur": 1.92,
+  "price": 0.13
+ },
+ "vecher_05_0": {
+  "sha": "eb666b77f3f6f505",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vecher_05_0_0.wav",
+  "text": "Он не спросил про вторник. Она не сказала",
+  "dur": 4.46,
+  "price": 0.24
+ },
+ "vecher_05_1": {
+  "sha": "751095f81d74fb47",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "vecher_05_1_0.wav",
+  "text": "Ну, пока",
+  "dur": 1.61,
+  "price": 0.05
+ },
+ "vecher_05_2": {
+  "sha": "5d089de07c1c2733",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "vecher_05_2_0.wav",
+  "text": "Пока",
+  "dur": 0.86,
+  "price": 0.03
+ },
+ "vecher_05_3": {
+  "sha": "f61e90e48b028a87",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vecher_05_3_0.wav",
+  "text": "Оба говорили о пустяках, и оба знали, о чём они на самом деле молчат",
+  "dur": 6.15,
+  "price": 0.39
  }
 }

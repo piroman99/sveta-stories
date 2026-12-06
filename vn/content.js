@@ -54,7 +54,7 @@ window.VN = {
    ]
   }
  ],
- "voVer": 353914605,
+ "voVer": 3349395341,
  "avm": "media/teaser_v3.mp4",
  "music": {
   "vyhodnoy": "audio/stories_vyhodnoy5b.mp3",
@@ -538,27 +538,69 @@ window.VN = {
    "pages": [
     {
      "tx": "Домой она пришла в начале девятого, и в прихожей уже пахло жареной картошкой. Мама сидела на кухне с газетой; за окном было темно, и в стекле отражалась лампа.",
-     "bg": "img/k01_vecher_phone.webp"
+     "bg": "img/k01_vecher_phone.webp",
+     "vo": "audio/vo/vecher_00_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Телефон зазвонил, когда она осталась в носках и ещё не решила, куда себя деть. Мама не встала: в этом доме к телефону шёл тот, кто ближе.",
-     "bg": "img/k01_vecher_phone.webp"
+     "bg": "img/k01_vecher_phone.webp",
+     "vo": "audio/vo/vecher_01_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "«Алло». — «Это я». Он сказал это так, будто они виделись час назад, а не вчера вечером. Она прислонилась плечом к стене, прижала трубку и стала смотреть на своё отражение в зеркале.",
-     "bg": "img/k01_vecher_phone.webp"
+     "bg": "img/k01_vecher_phone.webp",
+     "vo": [
+      "audio/vo/vecher_02_0.mp3",
+      "audio/vo/vecher_02_1.mp3",
+      "audio/vo/vecher_02_2.mp3"
+     ],
+     "vwho": [
+      "sveta",
+      "kostya",
+      "narr"
+     ]
     },
     {
      "tx": "Говорили о пустяках: что на выходных в кино идёт новый фильм, что у него в гараже опять что-то стучит, что к утру обещали заморозки.",
-     "bg": "img/k01_vecher_phone.webp"
+     "bg": "img/k01_vecher_phone.webp",
+     "vo": "audio/vo/vecher_03_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Из кухни, не оборачиваясь: «Кто это?» — «Костя». — «А». И перевернула страницу.",
-     "bg": "img/k01_vecher_phone.webp"
+     "bg": "img/k01_vecher_phone.webp",
+     "vo": [
+      "audio/vo/vecher_04_0.mp3",
+      "audio/vo/vecher_04_1.mp3",
+      "audio/vo/vecher_04_2.mp3",
+      "audio/vo/vecher_04_3.mp3",
+      "audio/vo/vecher_04_4.mp3"
+     ],
+     "vwho": [
+      "narr",
+      "mama",
+      "sveta",
+      "mama",
+      "narr"
+     ]
     },
     {
      "tx": "Он не спросил про вторник. Она не сказала. «Ну, пока». — «Пока». Оба говорили о пустяках — и оба знали, о чём они на самом деле молчат.",
-     "bg": "img/k01_vecher_phone.webp"
+     "bg": "img/k01_vecher_phone.webp",
+     "vo": [
+      "audio/vo/vecher_05_0.mp3",
+      "audio/vo/vecher_05_1.mp3",
+      "audio/vo/vecher_05_2.mp3",
+      "audio/vo/vecher_05_3.mp3"
+     ],
+     "vwho": [
+      "narr",
+      "kostya",
+      "sveta",
+      "narr"
+     ]
     }
    ]
   }

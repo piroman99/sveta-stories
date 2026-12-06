@@ -7,9 +7,9 @@
  "providerAlias": "white",
  "status": "success",
  "resultUrls": [
-  "https://plusvibeapi.ru/api/media/file/cmxbfalqy032fzy0174mnck4i/0?sig=1797141100.bd7475e78f861f960f8e7050da095fe6"
+  "https://plusvibeapi.ru/api/media/file/cmxbhlw05008zzy011w08w8g8/0?sig=1797144983.2de89844354ca4937214890fb3706619"
  ],
- "resultsExpireAt": "2026-12-11T05:51:40.732Z",
+ "resultsExpireAt": "2026-12-11T06:56:23.675Z",
  "resultText": null,
  "resultMeta": null,
  "priceRub": 2.7,
@@ -24,8 +24,8 @@
   "aspect_ratio": "16:9",
   "resolution": "1K",
   "mode": "image-to-image",
-  "image_url": "https://plusvibeapi.ru/api/studio/upload/2eba8fb10089d642c7cf1f6cb1d5ab34/upload.png"
+  "image_url": "https://plusvibeapi.ru/api/studio/upload/329ce1d6291082c07e53b047fa25ad60/upload.png"
  },
- "jobId": "cmxbfalqy032fzy0174mnck4i",
+ "jobId": "cmxbhlw05008zzy011w08w8g8",
  "name": "k01_vecher_phone"
 }
