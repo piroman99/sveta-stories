@@ -1,0 +1,31 @@
+{
+ "model": "gpt-image-2",
+ "provider": "white",
+ "requestedModel": "gpt-image-2",
+ "effectiveModel": "gpt-image-2:white",
+ "addressAs": "gpt-image-2:white",
+ "providerAlias": "white",
+ "status": "success",
+ "resultUrls": [
+  "https://plusvibeapi.ru/api/media/file/cmxbfalqy032fzy0174mnck4i/0?sig=1797141100.bd7475e78f861f960f8e7050da095fe6"
+ ],
+ "resultsExpireAt": "2026-12-11T05:51:40.732Z",
+ "resultText": null,
+ "resultMeta": null,
+ "priceRub": 2.7,
+ "failMsg": null,
+ "errorCode": null,
+ "failReason": null,
+ "failReasonMessage": null,
+ "retryGuidance": null,
+ "stage": "completed",
+ "failure": null,
+ "effectiveOpts": {
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "mode": "image-to-image",
+  "image_url": "https://plusvibeapi.ru/api/studio/upload/2eba8fb10089d642c7cf1f6cb1d5ab34/upload.png"
+ },
+ "jobId": "cmxbfalqy032fzy0174mnck4i",
+ "name": "k01_vecher_phone"
+}
