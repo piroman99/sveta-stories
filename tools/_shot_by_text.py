@@ -27,7 +27,7 @@ def main(needles):
     b = Browser(1600, 900)
     try:
         base = ('http://127.0.0.1:%d/vn2/index.html?age=0&credits=0&instant=1'
-                '&voice=0&music=0' % PORT)
+                '&voice=0&music=0&auto=0' % PORT)
         b.navigate(base, wait=2.5)
         info = b.js("""(function(){
           var out = [];
