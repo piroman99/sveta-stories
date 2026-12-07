@@ -115,9 +115,17 @@ body{
   radial-gradient(125% 125% at 50% 50%, rgba(255,250,240,0) 30%, rgba(4,6,10,.55) 100%);
   animation:fxsvet 3.4s ease-in-out both}
 @keyframes fxsvet{from{opacity:0; transform:scale(.84)} to{opacity:1; transform:scale(1)}}
+/* зелёный монитор пульса (пасхалка Ивана): тонкая ЭКГ-линия бежит по низу кадра */
+#fx.fx-puls{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='420' height='90' viewBox='0 0 420 90'><polyline points='0,62 88,62 102,62 110,48 118,74 126,20 134,62 158,62 208,62 216,54 222,62 258,62 300,62 420,62' fill='none' stroke='%2337e07a' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/></svg>");
+  background-repeat:repeat-x; background-position:0 88%; background-size:420px 90px;
+  opacity:.42; mix-blend-mode:screen; filter:drop-shadow(0 0 6px rgba(55,224,122,.5));
+  animation:fxpulsmove 2.6s linear infinite}
+@keyframes fxpulsmove{from{background-position-x:0} to{background-position-x:-420px}}
+#fx.fx-off{opacity:0}
 @media (prefers-reduced-motion: reduce){
   #fx.fx-migalki{animation:none}
   #fx.fx-svet{animation:none; opacity:1; transform:none}
+  #fx.fx-puls{animation:none}
 }
 
 /* ---------- ТИТР-СЛОЙ КАДРА (pg.ovl) ----------
