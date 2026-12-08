@@ -23,6 +23,12 @@ assets/music/stories_vyhodnoy3*
 assets/music/stories_vyhodnoy4*
 assets/music/stories_vyhodnoy5_*
 assets/music/stories_vyhodnoy5a*
+# черновые тейки «после» (история 2) — в репо едут только принятые
+# stories_posle_pusto.mp3 и stories_posle_zhizn.mp3
+assets/music/stories_posle_pusto_0*
+assets/music/stories_posle_zhizn_0*
+assets/music/stories_posle_zhizn2*
+assets/music/stories_posle_zhizn3*
 
 # временные файлы сборки
 *.tmp

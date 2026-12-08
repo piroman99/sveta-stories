@@ -769,6 +769,16 @@
     duck = v;
     if (musicOn && started && !music.paused) fadeTo(v, ms);
   }
+  // тема для страницы s: последняя @music НАЗАД от неё в своём узле, иначе тема узла
+  function pageMusic(s) {
+    const nd = NODES[s.n];
+    if (!nd) return "";
+    for (let j = s.p; j >= 0; j--) {
+      const pg = nd.pages[j];
+      if (pg && pg.music) return pg.music;
+    }
+    return nd.music || "";
+  }
   function setMusic(key) {
     if (key === musicKey) return;
     musicKey = key;
@@ -1136,10 +1146,12 @@
     showHud(true);
     hideScreens();
     chapter.textContent = nd.label ? nd.label : D.episode;
-    if (s.n !== curNode) {
-      setMusic(nd.music || musicKey);
-      curNode = s.n;
-    }
+    curNode = s.n;
+    // Тема музыки: страница может переопределить тему узла (pg.music) — нужно там,
+    // где одна сцена делится на два настроения. Ищем последнюю @music НАЗАД от текущей
+    // страницы: иначе возврат «назад» через точку смены возвращал бы чужую тему.
+    const wantMusic = pageMusic(s) || musicKey;
+    if (wantMusic !== musicKey) setMusic(wantMusic);
     // страницу можно перекрыть своим кадром (CG): pg.bg важнее фона сцены
     const wantBg = pg.bg || nd.bg;
     if (wantBg !== curBg) setBg(wantBg);

@@ -58,7 +58,9 @@ window.VN = {
  "avm": "media/teaser_v3.mp4",
  "music": {
   "vyhodnoy": "audio/stories_vyhodnoy5b.mp3",
-  "buden": "audio/stories_buden.mp3"
+  "buden": "audio/stories_buden.mp3",
+  "pusto": "audio/stories_posle_pusto.mp3",
+  "zhizn": "audio/stories_posle_zhizn.mp3"
  },
  "chars": {},
  "chapters": [
@@ -830,7 +832,7 @@ window.VN = {
    "id": "koridor",
    "t": "scene",
    "label": "Свет в конце",
-   "music": "buden",
+   "music": "pusto",
    "bg": "img/n07_koridor.webp",
    "pages": [
     {
@@ -895,7 +897,7 @@ window.VN = {
    "id": "ostatsya",
    "t": "scene",
    "label": "Остаться",
-   "music": "buden",
+   "music": "pusto",
    "bg": "img/n07_koridor.webp",
    "pages": [
     {
@@ -1338,6 +1340,7 @@ window.VN = {
     {
      "tx": "На третьем месяце в больнице меня начало тошнуть по утрам. Медсестра посмотрела на меня долго и повезла на УЗИ.",
      "fx": "off",
+     "music": "zhizn",
      "bg": "img/n16_rehab_vertical.webp",
      "vo": "audio/vo/ostatsya_49_0.mp3",
      "vwho": "sveta_narr"
@@ -1595,7 +1598,7 @@ window.VN = {
    "id": "uiti",
    "t": "scene",
    "label": "Уйти",
-   "music": "buden",
+   "music": "pusto",
    "bg": "img/n10_funeral.webp",
    "pages": [
     {

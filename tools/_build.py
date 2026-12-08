@@ -112,7 +112,8 @@ def parse_script(path):
         nonlocal buf
         text = '\n'.join(buf).strip()
         if cur is not None and text:
-            cur['pages'].append({'tx': text, 'bg': state['bg'], 'fx': state['fx']})
+            cur['pages'].append({'tx': text, 'bg': state['bg'], 'fx': state['fx'],
+                                 'music': state['music']})
         buf = []
 
     with open(path, encoding='utf-8') as fh:
@@ -130,6 +131,7 @@ def parse_script(path):
                     nodes.append(cur)
                     state['bg'] = None      # @bg живёт до следующего @bg, но не через узел
                     state['fx'] = None      # эффект кодом — только на своих страницах
+                    state['music'] = None   # тема страницы — до следующего @music/узла
                 elif body.startswith('music:'):
                     parts = [p.strip() for p in body[len('music:'):].split('|')]
                     if len(parts) != 2:
@@ -152,7 +154,9 @@ def parse_script(path):
                 key = line.strip()[len('@music '):].strip()
                 if cur is None:
                     sys.exit('@music вне узла: %r' % line)
-                cur['music'] = key     # тема узла, действует до конца узла
+                state['music'] = key   # тема страницы, держится до следующего @music
+                if cur['music'] is None:
+                    cur['music'] = key  # тема узла = ПЕРВАЯ в узле (для лога и движка)
                 continue
             if line.strip().startswith('@bg '):
                 flush()
@@ -457,10 +461,21 @@ def main():
             skipped.append(nd)
             continue
         pages = []
+        prev_music = nd.get('music') or music_key   # тема, действующая на предыдущей стр.
         for pi, page in enumerate(nd['pages']):
             out = {'tx': page['tx']}
             if page.get('fx'):
                 out['fx'] = page['fx']
+            pm = page.get('music')
+            if pm:
+                if pm not in music_map:
+                    sys.exit('страница %s/%d: темы %r нет среди # music: (%s)'
+                             % (nd['id'], pi + 1, pm, ', '.join(music_map) or 'нет'))
+            else:
+                pm = prev_music
+            if pm != prev_music:
+                out['music'] = pm   # только точка СМЕНЫ темы внутри узла
+                prev_music = pm
             if page['bg']:
                 pbg = ensure_frame(page['bg'], frames)
                 if pbg is None:
