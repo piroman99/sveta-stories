@@ -12,6 +12,8 @@ _shots/
 # в репо едет mp3 (64k моно 24 кГц) + _vo/manifest.json
 _vo/raw/
 _vo/mp3/
+_vo/raw_vn2/
+_vo/mp3_vn2/
 _vo/_tmp/
 _vo/.gen.lock
 

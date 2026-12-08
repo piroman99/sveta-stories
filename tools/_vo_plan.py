@@ -85,10 +85,169 @@ QUOTERS = {
     'vecher:5': ['kostya', 'sveta'],                              # «Ну, пока» — «Пока»
 }
 
+# --------------------------------------------------------------- история 2
+# Каст тот же, что в «Обычном дне» и в истории 1 (решения Ивана), плюс новые
+# роли по мере разметки узлов (милиционер, врач, отец Аркадия).
+VOICES_VN2 = {
+    'narr': {
+        'voice': 'Iapetus',
+        'style': ('Мужской закадровый голос, аудиокнига: спокойно, не спеша, негромко, '
+                  'с лёгкой усмешкой, без пафоса, без дикторской торжественности, без '
+                  'театральности. Чёткая дикция, живые паузы между фразами, будто '
+                  'рассказывает своему.'),
+    },
+    'sveta': {
+        'voice': 'Despina',
+        'style': ('Молодой женский голос, девушка восемнадцати лет, первый курс. Говорит '
+                  'негромко, коротко, иногда будто не договаривая. Без кокетства, без '
+                  'капризов, без детскости.'),
+    },
+    'kostya': {
+        'voice': 'Charon',
+        'style': ('Мужской голос, парень девятнадцати лет из рабочей семьи. Говорит тихо, '
+                  'короткими фразами, с паузами, будто подбирает слова; в нём есть '
+                  'сдержанное достоинство и многое не сказано. Без нытья, без жалобы в '
+                  'голосе, без мальчишеской бойкости.'),
+    },
+    'olya': {
+        'voice': 'Leda',
+        'style': ('Молодой женский голос, девушка восемнадцати-двадцати лет, живая и '
+                  'быстрая. Говорит без пауз, будто продолжает разговор с прошлого '
+                  'раза, чуть насмешливо, по-дружески, без обиды. Не ребёнок.'),
+    },
+    'mama': {
+        'voice': 'Gacrux',
+        'style': ('Женский голос женщины лет сорока пяти. Говорит ровно, негромко, '
+                  'сухо и устало, без нежности и без злости. Спокойная уверенность '
+                  'человека, привыкшего, что его слушаются.'),
+    },
+    'ark': {
+        'voice': 'Alnilam',
+        'style': ('Мужской голос мужчины лет сорока, коммерсант девяностых. Говорит '
+                  'негромко, уверенно и веско, короткими фразами, без нажима и без '
+                  'ласки. Так говорят люди, привыкшие, что их слышат.'),
+    },
+    # закадр первых узлов — третье лицо (Iapetus), а дальше рассказ идёт от
+    # первого лица: «Остаться» — сама Света, «Уйти» — Костя.
+    'sveta_narr': {
+        'voice': 'Despina',
+        'style': ('Женский голос, женщина лет сорока вспоминает себя восемнадцатилетнюю: '
+                  'ровно, негромко, с длинными паузами, без надрыва, без жалобы и без '
+                  'актёрской слезы. Она уже всё пережила и говорит спокойно.'),
+    },
+    'kostya_narr': {
+        'voice': 'Charon',
+        'style': ('Мужской голос, мужчина лет сорока рассказывает вслух свою жизнь: '
+                  'спокойно, ровно, чуть глуше обычного, без эмоций и без морали. Так '
+                  'говорят о том, что давно решили не переживать.'),
+    },
+    'milic': {
+        'voice': 'Schedar',
+        'style': ('Мужской голос, милиционер на службе. Говорит негромко, коротко, '
+                  'служебно, без угрозы и без подобострастия.'),
+    },
+    'vrach': {
+        'voice': 'Orus',
+        'style': ('Мужской голос, врач лет пятидесяти. Говорит ровно, буднично, '
+                  'профессионально, без сочувствия в голосе и без холода.'),
+    },
+    'otec': {
+        'voice': 'Sadaltager',
+        'style': ('Мужской голос, мужчина лет пятидесяти пяти, в костюме, при деньгах. '
+                  'Говорит вежливо, коротко и веско, как человек, привыкший, что вопрос '
+                  'решается деньгами.'),
+    },
+    'mater': {
+        'voice': 'Gacrux',
+        'style': ('Женский голос, пожилая женщина шестидесяти лет, седая, в перчатках. '
+                  'Говорит тихо, отстранённо и вежливо, будто извиняется за то, что '
+                  'вообще говорит.'),
+    },
+    'rebenok': {
+        'voice': 'Leda',
+        'style': ('Очень тихий детский голос, шёпотом, медленно, с долгими паузами, '
+                  'будто зовёт издалека. Не взрослая женщина.'),
+    },
+}
+
+# Кто рассказывает: узел → роль закадра (по умолчанию narr).
+NARR_ROLE_VN2 = {
+    'ostatsya': 'sveta_narr',
+    'uiti': 'kostya_narr',
+}
+
+# Кто говорит: «узел:страница» → роли реплик ПО ПОРЯДКУ.
+QUOTERS_VN2 = {
+    # --- chetverg | Седьмое ноября
+    'chetverg:0': ['olya'],                                     # три билета — приходите вдвоём
+    'chetverg:4': ['sveta'],                                    # Пойдём, развеемся
+    'chetverg:5': ['kostya', 'narr'],                           # заеду в половине одиннадцатого
+    'chetverg:7': ['olya', 'kostya'],                           # «Оля» — «Костя»
+    'chetverg:10': ['narr'],                                    # название спектакля
+    'chetverg:23': ['narr'],                                    # «шестёрка»
+    'chetverg:26': ['olya'],                                    # мне он нравится
+    'chetverg:27': ['sveta', 'olya'],                            # «Ну и?» — «Ты не злишься?»
+    'chetverg:28': ['sveta'],                                    # «Не злюсь», — сказала Света
+    'chetverg:29': ['sveta', 'olya', 'sveta', 'olya'],           # он хороший … буду
+    # --- vtornik | Вторник
+    'vtornik:5': ['milic'],                                     # Аркадий Александрович…
+    'vtornik:6': ['ark'],                                       # Вернулся
+    'vtornik:7': ['milic'],                                     # Понял… ну, с приездом
+    'vtornik:9': ['sveta'],                                     # мне надо с вами поговорить
+    'vtornik:10': ['sveta'],                                    # я уйду из клуба
+    'vtornik:11': ['ark', 'sveta'],                             # Куда? — Никуда, я на истфаке
+    'vtornik:12': ['ark', 'sveta', 'ark', 'sveta', 'ark'],       # буду забирать … как будто имею
+    # --- noch | Квартира
+    'noch:2': ['ark'],                                          # я закончил дело
+    'noch:3': ['ark'],                                          # теперь я свободен
+    'noch:5': ['ark', 'sveta', 'ark', 'sveta', 'ark'],           # тебе не страшно? … успею устать
+    'noch:6': ['sveta'],                                        # тогда не считай
+    'noch:7': ['ark'],                                          # хорошо, не буду
+    'noch:8': ['sveta'],                                        # я ничего не умею
+    'noch:9': ['ark', 'sveta', 'ark'],                           # научишься … тогда научу
+    'noch:10': ['sveta'],                                       # да
+    'noch:12': ['ark'],                                         # поедем к твоей маме
+    'noch:13': ['sveta', 'ark', 'sveta', 'ark'],                 # сейчас? ночью? … разбудим
+    # --- dvor | Двор
+    'dvor:15': ['milic'],                                       # Аркадий Александрович…
+    'dvor:17': ['milic'],                                       # а это кто?
+    'dvor:18': ['milic'],                                       # тут труп, и девушка ещё дышит
+    # --- koridor | Свет в конце
+    'koridor:2': ['vrach', 'vrach', 'vrach'],                    # давление падает … раз, два, три
+    # --- ostatsya | Остаться
+    'ostatsya:10': ['ark'],                                     # я же обещал
+    'ostatsya:18': ['ark'],                                     # он всё слышит
+    'ostatsya:22': ['rebenok'],                                 # мама. пора. там холодно
+    'ostatsya:25': ['vrach'],                                   # тихо, тихо, всё, всё
+    'ostatsya:26': ['vrach'],                                   # она дышит!
+    'ostatsya:28': ['sveta'],                                   # Аркадий (сип, трубка в горле)
+    'ostatsya:30': ['mama'],                                    # Света, ты меня слышишь?
+    'ostatsya:31': ['rebenok'],                                 # мама (шёпот)
+    'ostatsya:32': ['sveta'],                                   # Аркадий…
+    'ostatsya:36': ['mama'],                                    # ты помнишь. прости, что не сказала
+    'ostatsya:38': ['rebenok'],                                 # мама
+    'ostatsya:40': ['vrach'],                                   # попробуем вертикализировать
+    'ostatsya:44': ['vrach'],                                   # завтра попробуем снова
+    'ostatsya:45': ['mama'],                                    # ты стояла, хоть десять секунд
+    'ostatsya:46': ['sveta'],                                   # я ничего не чувствую
+    'ostatsya:47': ['mama'],                                    # чувствуй вот это. ты здесь
+    'ostatsya:48': ['rebenok'],                                 # мама
+    'ostatsya:50': ['vrach'],                                   # мальчик, срок — середина июля
+    'ostatsya:53': ['otec'],                                    # мы родители Аркадия
+    'ostatsya:54': ['otec'],                                    # мы всё сделаем
+    'ostatsya:56': ['mater', 'sveta'],                           # как вы его назовёте? — Аркадием
+    'ostatsya:65': ['mama'],                                    # «до угла и обратно»
+    # --- uiti | Уйти
+    'uiti:11': ['olya'],                                        # Света вторая
+    'uiti:12': ['kostya'],                                      # в наше время
+    'uiti:17': ['narr', 'narr', 'narr', 'mama'],                 # эпитафии — закадр, потом мама
+}
+
 TAGVERB = re.compile(r'^(сказал|сказала|сказали|спросил|спросила|ответил|ответила|'
                      r'проговорил|проговорила|повторил|повторила|добавил|добавила)\b',
                      re.IGNORECASE)
 EDGE = ' .,;:'
+VN2_MODE = False
 
 
 def clean(s):
@@ -97,6 +256,11 @@ def clean(s):
     s = s.replace('„', '').replace('“', '').replace('”', '')
     s = s.replace('…', '...')
     s = re.sub(r'\s*—\s*', ', ', s)
+    if VN2_MODE:
+        s = re.sub(r',\s*,+', ',', s)
+        s = re.sub(r'\s+', ' ', s).strip()
+        s = s.lstrip(' .,;:—')
+        return s.strip(', ')
     s = re.sub(r'\s+', ' ', s).strip()
     s = s.strip(EDGE)
     if s and s[0].islower():
@@ -113,26 +277,52 @@ def split_quote(q, who):
         if not p:
             continue
         role = 'narr' if (k > 0 and TAGVERB.match(p)) else who
+        if VN2_MODE and role == who and out and out[-1][0] == who:
+            # тире внутри прямой речи — не смена говорящего, а пауза в ней
+            out[-1] = (who, out[-1][1] + ', ' + p)
+            continue
         out.append((role, p))
     return out
 
 
 def main():
-    pages = json.load(open(PAGES, encoding='utf-8'))
+    story = 'vn'
+    only = None
+    args = sys.argv[1:]
+    for i, a in enumerate(args):
+        if a in ('vn', 'vn2'):
+            story = a
+        elif a == '--only' and i + 1 < len(args):
+            only = args[i + 1]
+    if story == 'vn':
+        pages_path, out_path = PAGES, OUT
+        voices, quoters = VOICES, QUOTERS
+    else:
+        pages_path = os.path.join(ROOT, 'data', 'vo_pages_%s.json' % story)
+        out_path = os.path.join(ROOT, 'data', 'vo_plan_%s.json' % story)
+        voices, quoters = VOICES_VN2, QUOTERS_VN2
+    pages = json.load(open(pages_path, encoding='utf-8'))
+    global VN2_MODE
+    VN2_MODE = (story != 'vn')
     plan, segs_total, chars = [], 0, 0
+    unmapped = []
     for pg in pages:
         key = '%s:%d' % (pg['node'], pg['p'])
-        roles = QUOTERS.get(key)
+        if only and pg['node'] != only:
+            continue
+        roles = quoters.get(key)
         nq = len(pg['quotes'])
         if roles is None:
             roles = []
-        if nq and key not in QUOTERS:
-            sys.exit('%s: на странице %d реплик, а в QUOTERS их нет' % (key, nq))
+        if nq and key not in quoters:
+            unmapped.append('%s (%d реплик)' % (key, nq))
+            continue
         if len(roles) != nq:
             sys.exit('%s: в QUOTERS %d ролей, на странице %d реплик'
                      % (key, len(roles), nq))
 
         tx = pg['tx']
+        nrole = (NARR_ROLE_VN2.get(pg['node'], 'narr') if VN2_MODE else 'narr')
         runs, i = [], 0
         from_quotes = [q.get('start') for q in pg['quotes']]
         # заново находим границы: vo_pages.json хранит только текст реплик,
@@ -149,9 +339,13 @@ def main():
                 if depth == 0:
                     spans.append((start, pos + 1))
         for k, (a, b) in enumerate(spans):
+            role = roles[k] if k < len(roles) else 'narr'
+            if role == 'narr' and VN2_MODE:
+                # ёлочки-названия и цитаты остаются ВНУТРИ закадра:
+                # выдрать их отдельным куском значит сломать фразу
+                continue
             if a > i:
                 runs.append(('narr', tx[i:a]))
-            role = roles[k] if k < len(roles) else 'narr'
             inner = tx[a + 1:b - 1]
             if role == 'narr':
                 runs.append(('narr', inner))
@@ -163,25 +357,29 @@ def main():
 
         out = []
         for role, s in runs:
+            role = nrole if role == 'narr' else role
             s = clean(s)
             if not re.search(r'\w', s, re.UNICODE):
                 continue
             # соседние куски одной роли склеиваем ТОЛЬКО если между ними ничего
             # не было (роль та же и это не авторская вставка)
-            if out and out[-1]['role'] == role and role == 'narr':
+            if out and out[-1]['role'] == role and role == nrole:
                 out[-1]['text'] = (out[-1]['text'] + ' ' + s).strip()
                 continue
             out.append({'role': role, 'text': s})
         if not out:
-            out = [{'role': 'narr', 'text': clean(tx)}]
+            out = [{'role': nrole, 'text': clean(tx)}]
         plan.append({'node': pg['node'], 'p': pg['p'], 'segs': out})
         segs_total += len(out)
         chars += sum(len(s['text']) for s in out)
 
-    json.dump({'voices': VOICES, 'pages': plan}, open(OUT, 'w', encoding='utf-8'),
+    json.dump({'voices': voices, 'pages': plan}, open(out_path, 'w', encoding='utf-8'),
               ensure_ascii=False, indent=1)
     print('страниц %d, сегментов %d, знаков %d -> %s'
-          % (len(plan), segs_total, chars, os.path.relpath(OUT, ROOT)))
+          % (len(plan), segs_total, chars, os.path.relpath(out_path, ROOT)))
+    if unmapped:
+        print('БЕЗ КАСТА (пропущены): %d страниц' % len(unmapped))
+        print('   ' + ', '.join(unmapped))
     by = {}
     for rec in plan:
         for s in rec['segs']:
@@ -189,7 +387,7 @@ def main():
             a[0] += 1
             a[1] += len(s['text'])
     for r, (n, c) in sorted(by.items()):
-        print('  %-6s %2d сегм. %4d зн.  голос %s' % (r, n, c, VOICES[r]['voice']))
+        print('  %-6s %2d сегм. %4d зн.  голос %s' % (r, n, c, voices[r]['voice']))
     print()
     for rec in plan:
         if len(rec['segs']) > 1:

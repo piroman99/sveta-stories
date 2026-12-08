@@ -1,0 +1,2540 @@
+{
+ "chetverg_00_0": {
+  "sha": "42975bfefdaf0117",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_00_0_0.wav",
+  "text": "Седьмого ноября в университете не учились. В десять позвонила Оля:",
+  "dur": 5.41,
+  "price": 0.38
+ },
+ "chetverg_00_1": {
+  "sha": "9e4ae30b09d9bf09",
+  "role": "olya",
+  "voice": "Leda",
+  "file": "chetverg_00_1_0.wav",
+  "text": "В Студенческом театре МГУ дают Лопе де Вега. Я взяла три билета, приходите вдвоём",
+  "dur": 4.68,
+  "price": 0.46
+ },
+ "chetverg_01_0": {
+  "sha": "8bd818af6831c6cf",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_01_0_0.wav",
+  "text": "Билеты достала Оля. Оля была активистка: она умела говорить с кафедрой и с вахтёршей одинаково, и в кассе перед ней открывалось то, что перед другими закрыто.",
+  "dur": 11.91,
+  "price": 0.9
+ },
+ "chetverg_02_0": {
+  "sha": "e2cfb4c95f462d32",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_02_0_0.wav",
+  "text": "Достать три билета ей было проще, чем одному человеку один.",
+  "dur": 4.26,
+  "price": 0.34
+ },
+ "chetverg_03_0": {
+  "sha": "8fc51de30c445cbe",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_03_0_0.wav",
+  "text": "Света хотела позвать Аркадия и не позвала. Он был старше всех в её жизни сразу на тринадцать лет, и в театр с двумя восемнадцатилетними его было не пригласить, даже если бы он поехал.",
+  "dur": 13.87,
+  "price": 1.04
+ },
+ "chetverg_04_0": {
+  "sha": "67284f5a3a97c484",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_04_0_0.wav",
+  "text": "Поэтому она позвонила Косте.",
+  "dur": 2.49,
+  "price": 0.16
+ },
+ "chetverg_04_1": {
+  "sha": "5da387c98d8837f2",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "chetverg_04_1_0.wav",
+  "text": "Пойдём, развеемся, праздник проведём",
+  "dur": 2.7,
+  "price": 0.21
+ },
+ "chetverg_04_2": {
+  "sha": "f7f443b144c2e996",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_04_2_0.wav",
+  "text": "Костя молчал так долго, что она успела пожалеть.",
+  "dur": 4.46,
+  "price": 0.28
+ },
+ "chetverg_05_0": {
+  "sha": "d9a18cbf9d6f28a8",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_05_0_0.wav",
+  "text": "Потом сказал:",
+  "dur": 1.72,
+  "price": 0.08
+ },
+ "chetverg_05_1": {
+  "sha": "ec87cbbff1da2e4d",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "chetverg_05_1_0.wav",
+  "text": "Я заеду в половине одиннадцатого",
+  "dur": 3.0,
+  "price": 0.19
+ },
+ "chetverg_05_2": {
+  "sha": "0be7d3a5da9e4946",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_05_2_0.wav",
+  "text": "И заехал на отцовской шестёрке, машину дали на весь день, и вёл её обеими руками, как ведут чужое.",
+  "dur": 8.66,
+  "price": 0.56
+ },
+ "chetverg_06_0": {
+  "sha": "f16821af45da0bc8",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_06_0_0.wav",
+  "text": "Оля ждала у входа. Света их не представляла: Оля училась с ней на одном курсе, а Костю она знала со школы, эти двое видели друг друга впервые.",
+  "dur": 10.49,
+  "price": 0.81
+ },
+ "chetverg_07_0": {
+  "sha": "f06b7714b5ba522c",
+  "role": "olya",
+  "voice": "Leda",
+  "file": "chetverg_07_0_0.wav",
+  "text": "Оля",
+  "dur": 1.25,
+  "price": 0.02
+ },
+ "chetverg_07_1": {
+  "sha": "b426886c8b041a18",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "chetverg_07_1_0.wav",
+  "text": "Костя",
+  "dur": 1.08,
+  "price": 0.03
+ },
+ "chetverg_07_2": {
+  "sha": "9b82f4faa6932201",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_07_2_0.wav",
+  "text": "Оля подала руку, Костя пожал её как взрослый, и оба сразу стали смотреть в сторону афиши.",
+  "dur": 7.71,
+  "price": 0.51
+ },
+ "chetverg_08_0": {
+  "sha": "48ea807d63c96bc9",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_08_0_0.wav",
+  "text": "У театра пахло мокрым асфальтом и пирожками из буфета. Гардеробщица приняла три пальто и выдала три номерка, перепутав, какой чей.",
+  "dur": 10.77,
+  "price": 0.74
+ },
+ "chetverg_09_0": {
+  "sha": "793f6c24ed12ca0d",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_09_0_0.wav",
+  "text": "Зал был маленький, мест на двести, и в нём сидели в пальто: топили плохо.",
+  "dur": 6.8,
+  "price": 0.42
+ },
+ "chetverg_10_0": {
+  "sha": "8481fbbd08578004",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_10_0_0.wav",
+  "text": "Играли Изобретательную влюблённую. На сцене девушка хотела одного, а говорила другое: смеялась, когда хотелось плакать, отказывала тому, кого выбрала, и вела всех за нос так аккуратно, что сам предмет её любви ходил за ней как привязанный и не понимал, что происходит.",
+  "dur": 22.26,
+  "price": 1.52
+ },
+ "chetverg_11_0": {
+  "sha": "7e8449c3be79372b",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_11_0_0.wav",
+  "text": "Света смотрела на сцену и узнавала. Она и сама сегодня устроила спектакль: позвала Костю не потому, что хотела в театр.",
+  "dur": 8.92,
+  "price": 0.68
+ },
+ "chetverg_12_0": {
+  "sha": "6c461020a521742e",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_12_0_0.wav",
+  "text": "Ей нужно было посмотреть, как он будет держаться рядом с другой. Посмотреть, выберет ли он её, если выбор будет стоить ему хоть чего-нибудь.",
+  "dur": 9.73,
+  "price": 0.8
+ },
+ "chetverg_13_0": {
+  "sha": "186da1265d204ab5",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_13_0_0.wav",
+  "text": "Между вторым и третьим действием играли в любовь ещё откровеннее: героиня отдавала героя сопернице, чтобы тот сам вернулся. Зал смеялся, Света, нет.",
+  "dur": 11.57,
+  "price": 0.84
+ },
+ "chetverg_14_0": {
+  "sha": "e51b6ea73b98e7ce",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_14_0_0.wav",
+  "text": "Она всё ждала, что Костя повернётся к ней, спросит что-нибудь, наклонится.",
+  "dur": 6.44,
+  "price": 0.42
+ },
+ "chetverg_15_0": {
+  "sha": "77e658c1aedb6c8c",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_15_0_0.wav",
+  "text": "Костя смотрел на сцену.",
+  "dur": 1.77,
+  "price": 0.14
+ },
+ "chetverg_16_0": {
+  "sha": "46061709be9ba8af",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_16_0_0.wav",
+  "text": "В антракте был буфет: пирожные с масляным кремом, лимонад, кофе из большого бака.",
+  "dur": 7.13,
+  "price": 0.46
+ },
+ "chetverg_17_0": {
+  "sha": "adbebabcf74475b1",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_17_0_0.wav",
+  "text": "Света взяла пирожное и кофе. Кофе был жидкий, горячий, в толстой чашке, и она держала её двумя руками, чтобы согреться.",
+  "dur": 10.05,
+  "price": 0.68
+ },
+ "chetverg_18_0": {
+  "sha": "76b7d4f1128c117e",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_18_0_0.wav",
+  "text": "Когда вернулась, Оля и Костя стояли у окна. Оля держала его под руку, просто, как берут знакомого, и что-то говорила ему в самое ухо, и Костя смеялся так, как при Свете не смеялся ни разу.",
+  "dur": 13.77,
+  "price": 1.07
+ },
+ "chetverg_19_0": {
+  "sha": "fb374627cccf80db",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_19_0_0.wav",
+  "text": "Света съела пирожное одна, у колонны. Крем прилипал к нёбу, кофе остывал, и оба были ни при чём.",
+  "dur": 9.36,
+  "price": 0.55
+ },
+ "chetverg_20_0": {
+  "sha": "d73ca326587daf20",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_20_0_0.wav",
+  "text": "Она смотрела на них и понимала, что спектакль кончился не на сцене, а здесь, и что она его проиграла.",
+  "dur": 8.99,
+  "price": 0.58
+ },
+ "chetverg_21_0": {
+  "sha": "292adc2b0a6a7a16",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_21_0_0.wav",
+  "text": "Только проиграла она не Косте.",
+  "dur": 3.27,
+  "price": 0.17
+ },
+ "chetverg_22_0": {
+  "sha": "39456ce9443e6764",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_22_0_0.wav",
+  "text": "Своему же испытанию: она хотела проверить, останется ли он, и он не остался. И это было честнее всего, что случилось за вечер.",
+  "dur": 11.06,
+  "price": 0.72
+ },
+ "chetverg_23_0": {
+  "sha": "40d439cb656fc4d0",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_23_0_0.wav",
+  "text": "Обратно ехали на шестёрке: Оля впереди, Света сзади за водителем. Всю дорогу она смотрела на два затылка.",
+  "dur": 9.05,
+  "price": 0.6
+ },
+ "chetverg_24_0": {
+  "sha": "bca0b11779dff654",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_24_0_0.wav",
+  "text": "У её подъезда Костя остановился, вышел и открыл ей дверь, правую заднюю, и постоял, пока она не вошла в подъезд.",
+  "dur": 9.68,
+  "price": 0.64
+ },
+ "chetverg_25_0": {
+  "sha": "93409ca3484848ed",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_25_0_0.wav",
+  "text": "А потом машина не поехала домой: она развернулась и ушла в другую сторону, к Оле. Света видела это из окна между третьим и четвёртым этажом.",
+  "dur": 11.04,
+  "price": 0.8
+ },
+ "chetverg_26_0": {
+  "sha": "a6f434f0f3274af4",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_26_0_0.wav",
+  "text": "Вечером Оля позвонила сама и сказала всё сразу, без разбега:",
+  "dur": 4.92,
+  "price": 0.34
+ },
+ "chetverg_26_1": {
+  "sha": "e812ddb4782081a3",
+  "role": "olya",
+  "voice": "Leda",
+  "file": "chetverg_26_1_0.wav",
+  "text": "Мне он нравится. Я не знаю, как это вышло",
+  "dur": 3.9,
+  "price": 0.24
+ },
+ "chetverg_27_0": {
+  "sha": "55d5bb73cb68ef18",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "chetverg_27_0_0.wav",
+  "text": "Ну и?",
+  "dur": 1.03,
+  "price": 0.03
+ },
+ "chetverg_27_1": {
+  "sha": "f52fd04c55a8c62d",
+  "role": "olya",
+  "voice": "Leda",
+  "file": "chetverg_27_1_0.wav",
+  "text": "Ты не злишься?",
+  "dur": 1.01,
+  "price": 0.08
+ },
+ "chetverg_28_0": {
+  "sha": "4cd005320e7b84d6",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "chetverg_28_0_0.wav",
+  "text": "Не злюсь",
+  "dur": 1.14,
+  "price": 0.05
+ },
+ "chetverg_28_1": {
+  "sha": "831e6bd0be618136",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_28_1_0.wav",
+  "text": "сказала Света. И это было правдой: она вспомнила скамейку, мокрый лист в пальцах и то, как сказала про брата.",
+  "dur": 10.03,
+  "price": 0.62
+ },
+ "chetverg_29_0": {
+  "sha": "0dd15386080b2766",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "chetverg_29_0_0.wav",
+  "text": "Он хороший",
+  "dur": 1.14,
+  "price": 0.06
+ },
+ "chetverg_29_2": {
+  "sha": "ea7f819c61a1b7e2",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "chetverg_29_2_0.wav",
+  "text": "Только он всё время считает мелочь у кассы",
+  "dur": 3.38,
+  "price": 0.24
+ },
+ "chetverg_29_3": {
+  "sha": "c5d226dc8b70c344",
+  "role": "olya",
+  "voice": "Leda",
+  "file": "chetverg_29_3_0.wav",
+  "text": "Я знаю",
+  "dur": 1.23,
+  "price": 0.04
+ },
+ "chetverg_29_4": {
+  "sha": "c2c6b0e4d2d082c3",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "chetverg_29_4_0.wav",
+  "text": "И ты будешь считать вместе с ним?",
+  "dur": 1.98,
+  "price": 0.19
+ },
+ "chetverg_29_5": {
+  "sha": "1c49da62ba3faef2",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_29_5_0.wav",
+  "text": "Оля помолчала.",
+  "dur": 2.09,
+  "price": 0.08
+ },
+ "chetverg_29_6": {
+  "sha": "0756c8f61e772ca1",
+  "role": "olya",
+  "voice": "Leda",
+  "file": "chetverg_29_6_0.wav",
+  "text": "Буду",
+  "dur": 0.97,
+  "price": 0.03
+ },
+ "chetverg_30_0": {
+  "sha": "eb7fa7aa66038e7e",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_30_0_0.wav",
+  "text": "Света положила трубку и ещё немного постояла у окна. За стеклом шёл дождь, и в нём ничего не отражалось.",
+  "dur": 9.83,
+  "price": 0.59
+ },
+ "chetverg_29_1": {
+  "sha": "3f2978fd543ecb5b",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_29_1_0.wav",
+  "text": "сказала она.",
+  "dur": 1.16,
+  "price": 0.07
+ },
+ "vtornik_00_0": {
+  "sha": "bc416bc541a7e4a7",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vtornik_00_0_0.wav",
+  "text": "Во вторник пошёл снег, первый, мокрый. На газонах он лежал, на асфальте таял сразу, и город стал тише.",
+  "dur": 10.76,
+  "price": 0.58
+ },
+ "vtornik_01_0": {
+  "sha": "391ef9f357dacc6b",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vtornik_01_0_0.wav",
+  "text": "В клуб она пришла к четырём. Смена была обычная: фартук, поднос, шесть столиков, к девяти ног не чувствуешь.",
+  "dur": 9.48,
+  "price": 0.62
+ },
+ "vtornik_02_0": {
+  "sha": "19275ead7660a64e",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vtornik_02_0_0.wav",
+  "text": "За угловым столиком сидел Аркадий. Он не подзывал её и не смотрел в её сторону, просто был там, и этого хватало. Конверт он оставлял на столике, не в руки.",
+  "dur": 12.71,
+  "price": 0.88
+ },
+ "vtornik_03_0": {
+  "sha": "b453e05f447abd80",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vtornik_03_0_0.wav",
+  "text": "В начале седьмого она вышла на улицу, не курить, просто подышать, и увидела Аркадия у машины.",
+  "dur": 7.71,
+  "price": 0.53
+ },
+ "vtornik_04_0": {
+  "sha": "e0cdb04c25ba9420",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vtornik_04_0_0.wav",
+  "text": "К нему подошёл милиционер из патруля, тот, что весь вечер топтался у соседнего дома. Подошёл и вытянулся, не по-уставному, а как тянутся перед человеком, которого знают давно.",
+  "dur": 13.23,
+  "price": 0.99
+ },
+ "vtornik_05_0": {
+  "sha": "34e4125085fa3ae0",
+  "role": "milic",
+  "voice": "Schedar",
+  "file": "vtornik_05_0_0.wav",
+  "text": "Аркадий Александрович. А я думал, вы в отъезде",
+  "dur": 3.12,
+  "price": 0.27
+ },
+ "vtornik_06_0": {
+  "sha": "dae6e52a21e713c0",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "vtornik_06_0_0.wav",
+  "text": "Вернулся",
+  "dur": 0.97,
+  "price": 0.05
+ },
+ "vtornik_06_1": {
+  "sha": "0327c9ccfe1a6255",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vtornik_06_1_0.wav",
+  "text": "сказал Аркадий.",
+  "dur": 1.27,
+  "price": 0.09
+ },
+ "vtornik_07_0": {
+  "sha": "d314de0c3d49a123",
+  "role": "milic",
+  "voice": "Schedar",
+  "file": "vtornik_07_0_0.wav",
+  "text": "Понял., Милиционер чуть помолчал., А то тут без вас..., и не стал договаривать., Ну, с приездом",
+  "dur": 10.33,
+  "price": 0.54
+ },
+ "vtornik_08_0": {
+  "sha": "1aad0e62e4ae3fc9",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vtornik_08_0_0.wav",
+  "text": "Аркадий кивнул ему, как кивают своим, и всё. Милиционер посмотрел на Свету на секунду дольше, чем нужно, и отошёл.",
+  "dur": 10.06,
+  "price": 0.65
+ },
+ "vtornik_09_0": {
+  "sha": "7a50331f67cbb934",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vtornik_09_0_0.wav",
+  "text": "Она сказала:",
+  "dur": 1.49,
+  "price": 0.07
+ },
+ "vtornik_09_1": {
+  "sha": "af53f4576d30585e",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "vtornik_09_1_0.wav",
+  "text": "Мне надо с вами поговорить",
+  "dur": 1.73,
+  "price": 0.15
+ },
+ "vtornik_09_2": {
+  "sha": "22d8b4ce437c63fe",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vtornik_09_2_0.wav",
+  "text": "И села в машину первой.",
+  "dur": 1.71,
+  "price": 0.14
+ },
+ "vtornik_10_0": {
+  "sha": "3283e3227d4c5fdd",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vtornik_10_0_0.wav",
+  "text": "Машина шла по набережной, и за окнами шёл снег: дворники сгребали его с лобового, фонари расплывались, белые хлопья неслись навстречу. Она сказала:",
+  "dur": 13.93,
+  "price": 0.84
+ },
+ "vtornik_10_1": {
+  "sha": "efc8569f059d7e57",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "vtornik_10_1_0.wav",
+  "text": "Я уйду из клуба",
+  "dur": 1.47,
+  "price": 0.09
+ },
+ "vtornik_11_0": {
+  "sha": "1bc5af3b924aa4c2",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vtornik_11_0_0.wav",
+  "text": "Он не спросил почему. Спросил:",
+  "dur": 3.99,
+  "price": 0.17
+ },
+ "vtornik_11_1": {
+  "sha": "9b98c00e022932be",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "vtornik_11_1_0.wav",
+  "text": "Куда?",
+  "dur": 0.72,
+  "price": 0.03
+ },
+ "vtornik_11_2": {
+  "sha": "5353a58cc6161474",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "vtornik_11_2_0.wav",
+  "text": "Никуда. Я на истфаке учусь",
+  "dur": 2.56,
+  "price": 0.15
+ },
+ "vtornik_12_0": {
+  "sha": "75c5cb33532e7e8c",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "vtornik_12_0_0.wav",
+  "text": "Тогда я буду забирать тебя от университета",
+  "dur": 3.28,
+  "price": 0.24
+ },
+ "vtornik_12_1": {
+  "sha": "f57935337ba08105",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vtornik_12_1_0.wav",
+  "text": "сказал он.",
+  "dur": 0.96,
+  "price": 0.06
+ },
+ "vtornik_12_2": {
+  "sha": "bf279e16709ca469",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "vtornik_12_2_0.wav",
+  "text": "Ты знаешь, где он?",
+  "dur": 1.26,
+  "price": 0.11
+ },
+ "vtornik_12_3": {
+  "sha": "2e2d4f5de1526898",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "vtornik_12_3_0.wav",
+  "text": "Знаю. Истфаков в Москве не один, но твой я нашёл",
+  "dur": 6.43,
+  "price": 0.28
+ },
+ "vtornik_12_4": {
+  "sha": "5e7a7b101250873a",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "vtornik_12_4_0.wav",
+  "text": "И как будто имеешь право?",
+  "dur": 1.86,
+  "price": 0.15
+ },
+ "vtornik_12_5": {
+  "sha": "e311d0c9bff5b59d",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "vtornik_12_5_0.wav",
+  "text": "Как будто имею",
+  "dur": 1.36,
+  "price": 0.08
+ },
+ "vtornik_13_0": {
+  "sha": "71f24ef4260e0e9d",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "vtornik_13_0_0.wav",
+  "text": "Она засмеялась, впервые за вечер и, наверное, впервые при нём.",
+  "dur": 5.09,
+  "price": 0.36
+ },
+ "noch_00_0": {
+  "sha": "8d198abacfe4febe",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_00_0_0.wav",
+  "text": "Та же квартира: тяжёлые шторы, ровный паркет, ни одной фотографии на стенах.",
+  "dur": 7.38,
+  "price": 0.43
+ },
+ "noch_01_0": {
+  "sha": "5399fa052fabc228",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_01_0_0.wav",
+  "text": "Потом она сидела на краю кровати и застёгивала пуговицы, а он лежал и смотрел в потолок. Часы на столике шли громко.",
+  "dur": 10.77,
+  "price": 0.66
+ },
+ "noch_02_0": {
+  "sha": "bfd4a95e4f0ff191",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "noch_02_0_0.wav",
+  "text": "Я закончил дело",
+  "dur": 1.69,
+  "price": 0.09
+ },
+ "noch_02_1": {
+  "sha": "f57935337ba08105",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_02_1_0.wav",
+  "text": "сказал он.",
+  "dur": 1.32,
+  "price": 0.06
+ },
+ "noch_02_2": {
+  "sha": "3563a436093e8e9f",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "noch_02_2_0.wav",
+  "text": "Одно, долгое",
+  "dur": 1.81,
+  "price": 0.07
+ },
+ "noch_02_3": {
+  "sha": "3ddb46388d900ea3",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_02_3_0.wav",
+  "text": "Она не спросила, какое. Он подождал и не стал объяснять.",
+  "dur": 5.33,
+  "price": 0.32
+ },
+ "noch_03_0": {
+  "sha": "5d4f55a6cdccba76",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "noch_03_0_0.wav",
+  "text": "Теперь я свободен",
+  "dur": 1.56,
+  "price": 0.1
+ },
+ "noch_03_1": {
+  "sha": "201df4abf2c7034a",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_03_1_0.wav",
+  "text": "Она подумала, что он говорит про жену, а он говорил про дело.",
+  "dur": 4.93,
+  "price": 0.35
+ },
+ "noch_04_0": {
+  "sha": "18770d993bfb02fa",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_04_0_0.wav",
+  "text": "Он повернулся к ней, и голос у него стал другой, не тот, каким он говорил в машине и в клубе.",
+  "dur": 6.71,
+  "price": 0.53
+ },
+ "noch_05_0": {
+  "sha": "a2ad0f5d5370d627",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "noch_05_0_0.wav",
+  "text": "Тебе не страшно?",
+  "dur": 1.21,
+  "price": 0.1
+ },
+ "noch_05_1": {
+  "sha": "4299b54b32b623aa",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_05_1_0.wav",
+  "text": "спросил он.",
+  "dur": 1.17,
+  "price": 0.07
+ },
+ "noch_05_2": {
+  "sha": "e8a71111c93b654e",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "noch_05_2_0.wav",
+  "text": "Сейчас?",
+  "dur": 0.93,
+  "price": 0.04
+ },
+ "noch_05_3": {
+  "sha": "53c0fd4c29580833",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "noch_05_3_0.wav",
+  "text": "Со мной. Наша разница в возрасте, если посчитать, тринадцать лет. Когда ты родилась, я учился в седьмом классе",
+  "dur": 8.93,
+  "price": 0.63
+ },
+ "noch_05_4": {
+  "sha": "bd2eac54d0bbad52",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "noch_05_4_0.wav",
+  "text": "И что?",
+  "dur": 0.79,
+  "price": 0.04
+ },
+ "noch_05_5": {
+  "sha": "2b36040c522bef44",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "noch_05_5_0.wav",
+  "text": "Я успею устать раньше, чем ты начнёшь",
+  "dur": 3.69,
+  "price": 0.21
+ },
+ "noch_06_0": {
+  "sha": "9b61266fe57fe001",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "noch_06_0_0.wav",
+  "text": "Тогда не считай",
+  "dur": 1.14,
+  "price": 0.09
+ },
+ "noch_06_1": {
+  "sha": "3f2978fd543ecb5b",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_06_1_0.wav",
+  "text": "сказала она.",
+  "dur": 1.24,
+  "price": 0.07
+ },
+ "noch_07_0": {
+  "sha": "a64f78ab92b5100b",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_07_0_0.wav",
+  "text": "Он помолчал.",
+  "dur": 2.13,
+  "price": 0.07
+ },
+ "noch_07_1": {
+  "sha": "c8c562dc1509ef3e",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "noch_07_1_0.wav",
+  "text": "Хорошо. Не буду",
+  "dur": 2.47,
+  "price": 0.09
+ },
+ "noch_07_2": {
+  "sha": "f241871395de5c25",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_07_2_0.wav",
+  "text": "И это было первое, что он сказал за вечер не как человек, который всё решил.",
+  "dur": 5.64,
+  "price": 0.43
+ },
+ "noch_08_0": {
+  "sha": "4c61b8abcb6fa3d5",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "noch_08_0_0.wav",
+  "text": "Только я ничего не умею. Я на первом курсе",
+  "dur": 4.03,
+  "price": 0.24
+ },
+ "noch_09_0": {
+  "sha": "8c023740b2a3e4b6",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_09_0_0.wav",
+  "text": "Он сел.",
+  "dur": 1.35,
+  "price": 0.04
+ },
+ "noch_09_1": {
+  "sha": "419696fc211a68f5",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "noch_09_1_0.wav",
+  "text": "Научишься",
+  "dur": 1.86,
+  "price": 0.06
+ },
+ "noch_09_2": {
+  "sha": "6ed13fbe3ee218c9",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "noch_09_2_0.wav",
+  "text": "А если не научусь?",
+  "dur": 1.48,
+  "price": 0.11
+ },
+ "noch_09_3": {
+  "sha": "e13d413f43f5c91e",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "noch_09_3_0.wav",
+  "text": "Тогда научу",
+  "dur": 1.38,
+  "price": 0.07
+ },
+ "noch_10_0": {
+  "sha": "a5f5c806b3f3e3f2",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_10_0_0.wav",
+  "text": "Она хотела сказать что-то взрослое и осторожное, и не сказала. Вместо этого сказала:",
+  "dur": 7.03,
+  "price": 0.48
+ },
+ "noch_10_1": {
+  "sha": "e04af96afe53462f",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "noch_10_1_0.wav",
+  "text": "Да",
+  "dur": 0.65,
+  "price": 0.02
+ },
+ "noch_10_2": {
+  "sha": "22d4b7229f2eceaa",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_10_2_0.wav",
+  "text": "Просто, вслух, один раз.",
+  "dur": 2.52,
+  "price": 0.14
+ },
+ "noch_11_0": {
+  "sha": "c8f0ac11e7a2ab22",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_11_0_0.wav",
+  "text": "Он посмотрел на неё так, будто она его обманула, и засмеялся. Она засмеялась тоже, и это было легче всего, что она говорила за год.",
+  "dur": 9.74,
+  "price": 0.75
+ },
+ "noch_12_0": {
+  "sha": "ffdfcc38f8e5e959",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "noch_12_0_0.wav",
+  "text": "Тогда поедем к твоей маме",
+  "dur": 2.04,
+  "price": 0.15
+ },
+ "noch_12_1": {
+  "sha": "f57935337ba08105",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_12_1_0.wav",
+  "text": "сказал он.",
+  "dur": 0.9,
+  "price": 0.06
+ },
+ "noch_12_2": {
+  "sha": "80a5e4cedfcf4975",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "noch_12_2_0.wav",
+  "text": "Поговорим. Мы, кажется, где-то пересекались",
+  "dur": 3.49,
+  "price": 0.25
+ },
+ "noch_13_0": {
+  "sha": "10f26fef52cd1beb",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "noch_13_0_0.wav",
+  "text": "Сейчас? Ночью?",
+  "dur": 2.17,
+  "price": 0.08
+ },
+ "noch_13_1": {
+  "sha": "9a5144a53d677950",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "noch_13_1_0.wav",
+  "text": "А чего ждать?",
+  "dur": 0.93,
+  "price": 0.08
+ },
+ "noch_13_2": {
+  "sha": "ef5fe0679c81be40",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "noch_13_2_0.wav",
+  "text": "Она спит",
+  "dur": 1.1,
+  "price": 0.05
+ },
+ "noch_13_3": {
+  "sha": "fa6315f3d933d663",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "noch_13_3_0.wav",
+  "text": "Разбудим",
+  "dur": 0.9,
+  "price": 0.05
+ },
+ "noch_14_0": {
+  "sha": "51548370b65c6666",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_14_0_0.wav",
+  "text": "Света представила маму в халате, кухню, лампочку над столом, и кивнула.",
+  "dur": 7.48,
+  "price": 0.41
+ },
+ "dvor_00_0": {
+  "sha": "2487236d82523ff4",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_00_0_0.wav",
+  "text": "Обратно ехали молча и быстро. Снег шёл, дворники щёлкали.",
+  "dur": 5.87,
+  "price": 0.33
+ },
+ "dvor_01_0": {
+  "sha": "8b9b90077bfebefa",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_01_0_0.wav",
+  "text": "Машина встала у бордюра, двигатель работал на холостых. Горело три из пятидесяти окон.",
+  "dur": 7.19,
+  "price": 0.49
+ },
+ "dvor_02_0": {
+  "sha": "f65660432bb4c30f",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_02_0_0.wav",
+  "text": "Он вышел первым и обошёл машину, чтобы придержать ей дверь. Часы с браслетом блеснули.",
+  "dur": 6.64,
+  "price": 0.49
+ },
+ "dvor_03_0": {
+  "sha": "0a2bda0811e54c27",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_03_0_0.wav",
+  "text": "Три выстрела прозвучали буднично, без эха: два в него, один в неё.",
+  "dur": 6.91,
+  "price": 0.38
+ },
+ "dvor_04_0": {
+  "sha": "b5cd798019f9cbea",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_04_0_0.wav",
+  "text": "Пахло сразу всем: кислым порохом, сухим, как спичечный коробок, только гуще и злее; потом кровью, тёплой и солёной, и она была горячее всего вокруг, и от этого было страшнее, чем от выстрелов.",
+  "dur": 16.65,
+  "price": 1.09
+ },
+ "dvor_05_0": {
+  "sha": "7514961d2369b5a1",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_05_0_0.wav",
+  "text": "Ещё пахло мокрым сукном пальто, снегом на асфальте, чужим одеколоном с бензином из выхлопной. И кожей сиденья, нагретой за дорогу, этот запах остался дольше всех.",
+  "dur": 15.11,
+  "price": 0.92
+ },
+ "dvor_06_0": {
+  "sha": "0301e73a2ca146bb",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_06_0_0.wav",
+  "text": "Запах пороха и кровь, кто это помнит, не спутает ни с чем. Остальное помнит только она, и помнить это ей теперь незачем.",
+  "dur": 10.32,
+  "price": 0.68
+ },
+ "dvor_07_0": {
+  "sha": "b22eb89e76c9e8aa",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_07_0_0.wav",
+  "text": "Четвёртый не случился. Щелчок, и тишина. Пистолет он опустил не сразу: постоял, посмотрел, как они лежат.",
+  "dur": 11.21,
+  "price": 0.6
+ },
+ "dvor_08_0": {
+  "sha": "ddbdaba44e68cc83",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_08_0_0.wav",
+  "text": "Стрелявший был не мальчик: пальто, шапка, спокойные руки. Такие учились делу ещё в Союзе, а теперь работали за конверты.",
+  "dur": 10.58,
+  "price": 0.68
+ },
+ "dvor_09_0": {
+  "sha": "e8c581bea648f75f",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_09_0_0.wav",
+  "text": "И тут же из-за угла ударила сирена. Он выругался сквозь зубы, сунул пистолет под пальто и побежал, уже не торопясь, а быстро.",
+  "dur": 11.42,
+  "price": 0.71
+ },
+ "dvor_10_0": {
+  "sha": "8f4b5d8d9dae7370",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_10_0_0.wav",
+  "text": "Его ждали. Из другого конца двора выскочила машина с мигалкой и перекрыла выезд, и снег под ней стал синим, потом красным.",
+  "dur": 11.63,
+  "price": 0.7
+ },
+ "dvor_11_0": {
+  "sha": "37d87c5a01c228a6",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_11_0_0.wav",
+  "text": "Дальше она смотрела сверху. Так бывает во сне: видишь себя и не узнаёшь.",
+  "dur": 7.25,
+  "price": 0.41
+ },
+ "dvor_12_0": {
+  "sha": "553c1f08af0f35bb",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_12_0_0.wav",
+  "text": "Машина, открытая дверь, она сама на асфальте, он рядом. Снег ложился и на неё тоже.",
+  "dur": 8.51,
+  "price": 0.47
+ },
+ "dvor_13_0": {
+  "sha": "27729562e6f1d8f0",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_13_0_0.wav",
+  "text": "Аркадий уже не дышал. Глаза были открыты и ничего не держали, как стекло, в котором нет отражения.",
+  "dur": 7.87,
+  "price": 0.56
+ },
+ "dvor_14_0": {
+  "sha": "7fb9831190ffd751",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_14_0_0.wav",
+  "text": "А она не хотела уходить. Тело не хотело: лежало и держалось за этот двор, за асфальт, за чужое пальто в снегу.",
+  "dur": 10.65,
+  "price": 0.63
+ },
+ "dvor_15_0": {
+  "sha": "631add33350823cb",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_15_0_0.wav",
+  "text": "Милиционер присел на корточки, посветил фонарём и сказал негромко, никому:",
+  "dur": 7.26,
+  "price": 0.42
+ },
+ "dvor_15_1": {
+  "sha": "3f62d4a7e82dc691",
+  "role": "milic",
+  "voice": "Schedar",
+  "file": "dvor_15_1_0.wav",
+  "text": "Аркадий Александрович...",
+  "dur": 1.29,
+  "price": 0.14
+ },
+ "dvor_15_2": {
+  "sha": "c95041caa58c7f6a",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_15_2_0.wav",
+  "text": "и дальше уже молча, потому что имя было всё, что он мог сказать.",
+  "dur": 5.47,
+  "price": 0.37
+ },
+ "dvor_16_0": {
+  "sha": "cb04923686807069",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_16_0_0.wav",
+  "text": "Он узнал его сразу. Тот же человек, что утром шёл мимо него у клуба и кивнул.",
+  "dur": 6.62,
+  "price": 0.44
+ },
+ "dvor_17_0": {
+  "sha": "06045f759ca6007c",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_17_0_0.wav",
+  "text": "Потом поднял голову:",
+  "dur": 1.71,
+  "price": 0.12
+ },
+ "dvor_17_1": {
+  "sha": "0c79497e88733ec7",
+  "role": "milic",
+  "voice": "Schedar",
+  "file": "dvor_17_1_0.wav",
+  "text": "А это кто?",
+  "dur": 0.96,
+  "price": 0.06
+ },
+ "dvor_18_0": {
+  "sha": "066c66266244acb6",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_18_0_0.wav",
+  "text": "И в рацию:",
+  "dur": 1.31,
+  "price": 0.06
+ },
+ "dvor_18_1": {
+  "sha": "6d92800fe2c74acb",
+  "role": "milic",
+  "voice": "Schedar",
+  "file": "dvor_18_1_0.wav",
+  "text": "Тут труп, и девушка ещё дышит. Срочно врача",
+  "dur": 3.97,
+  "price": 0.25
+ },
+ "koridor_00_0": {
+  "sha": "bf83638771afd464",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "koridor_00_0_0.wav",
+  "text": "Стало тихо. Не больнично тихо, а совсем, как в вате.",
+  "dur": 6.39,
+  "price": 0.3
+ },
+ "koridor_01_0": {
+  "sha": "aa480a605c05a176",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "koridor_01_0_0.wav",
+  "text": "Коридор был длинный, белый, без единой двери, и в конце его стоял свет.",
+  "dur": 7.49,
+  "price": 0.41
+ },
+ "koridor_02_0": {
+  "sha": "5938145a94b4da2a",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "koridor_02_0_0.wav",
+  "text": "Голоса шли сбоку, приглушённые, будто через стену:",
+  "dur": 4.47,
+  "price": 0.29
+ },
+ "koridor_02_1": {
+  "sha": "546c8a56482fc6b7",
+  "role": "vrach",
+  "voice": "Orus",
+  "file": "koridor_02_1_0.wav",
+  "text": "Давление падает",
+  "dur": 1.39,
+  "price": 0.09
+ },
+ "koridor_02_2": {
+  "sha": "95e7f59bcaac3113",
+  "role": "vrach",
+  "voice": "Orus",
+  "file": "koridor_02_2_0.wav",
+  "text": "Ещё раз",
+  "dur": 1.2,
+  "price": 0.04
+ },
+ "koridor_02_3": {
+  "sha": "1f46ea9877dd0f5b",
+  "role": "vrach",
+  "voice": "Orus",
+  "file": "koridor_02_3_0.wav",
+  "text": "Раз, два, три",
+  "dur": 3.14,
+  "price": 0.08
+ },
+ "koridor_03_0": {
+  "sha": "41eaa872e886eeb4",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "koridor_03_0_0.wav",
+  "text": "Свет не звал и ничего не обещал. Он просто был, и от него не было больно.",
+  "dur": 6.72,
+  "price": 0.42
+ },
+ "koridor_04_0": {
+  "sha": "e5562c0efa321daf",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "koridor_04_0_0.wav",
+  "text": "Идти туда было легко. Обратно, нет.",
+  "dur": 4.89,
+  "price": 0.2
+ },
+ "koridor_05_0": {
+  "sha": "8641e645ba0bd5b0",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "koridor_05_0_0.wav",
+  "text": "Она стояла в коридоре и решала.",
+  "dur": 3.45,
+  "price": 0.18
+ },
+ "ostatsya_00_0": {
+  "sha": "b32a7409bc6cf44f",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_00_0_0.wav",
+  "text": "Я пошла в свет.",
+  "dur": 2.89,
+  "price": 0.09
+ },
+ "ostatsya_01_0": {
+  "sha": "360feade5b7e6b5a",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_01_0_0.wav",
+  "text": "Дальше я знаю только то, что мне рассказали потом, и то, что осталось обрывками, и я до сих пор не разберу, где чьё.",
+  "dur": 12.35,
+  "price": 0.66
+ },
+ "ostatsya_02_0": {
+  "sha": "80b5f3a2ba4a5da4",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_02_0_0.wav",
+  "text": "Четыре недели. Так мне сказали потом: четыре недели между тем двором и этим потолком.",
+  "dur": 8.47,
+  "price": 0.49
+ },
+ "ostatsya_03_0": {
+  "sha": "366558104f449d40",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_03_0_0.wav",
+  "text": "Первая неделя, подводное царство. Ничего. Темнота, в которой нет верха и низа, и ощущение воды или ваты, плотной, тёплой, без сопротивления.",
+  "dur": 16.23,
+  "price": 0.8
+ },
+ "ostatsya_04_0": {
+  "sha": "bf8df4d4d1913e78",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_04_0_0.wav",
+  "text": "Время не идёт. Его там нет вовсе, ни длинного, ни короткого.",
+  "dur": 8.03,
+  "price": 0.34
+ },
+ "ostatsya_05_0": {
+  "sha": "fb44e36fd0e2b403",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_05_0_0.wav",
+  "text": "Из мира прорываются только звуки: писк монитора я слышу как далёкий колокол, ровный, как метроном, и чей-то голос, как из-под толщи воды, где слова теряют согласные.",
+  "dur": 18.33,
+  "price": 0.94
+ },
+ "ostatsya_06_0": {
+  "sha": "059b96b9f5f13c36",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_06_0_0.wav",
+  "text": "Потом одна белая вспышка, запах хлорки и чужая ладонь на запястье. И снова провал.",
+  "dur": 11.05,
+  "price": 0.47
+ },
+ "ostatsya_07_0": {
+  "sha": "a29c64b045586314",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_07_0_0.wav",
+  "text": "Вторая неделя, обрывки. Смех, солнечная дорожка на воде, его куртка на спинке стула, рука. Его самого ещё нет, только признаки, по которым мозг собирает человека.",
+  "dur": 17.66,
+  "price": 0.92
+ },
+ "ostatsya_08_0": {
+  "sha": "bcae4b534e999a92",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_08_0_0.wav",
+  "text": "И обрывки неправильные: его голос звучит из радиоприёмника, лицо мелькает в зеркале витрины. Так и бывает во сне.",
+  "dur": 12.57,
+  "price": 0.64
+ },
+ "ostatsya_09_0": {
+  "sha": "87bf487a316e2aa1",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_09_0_0.wav",
+  "text": "Третья неделя, жизнь, которой не было. Сны стали связными и яркими, и в них он впервые появился весь.",
+  "dur": 16.05,
+  "price": 0.58
+ },
+ "ostatsya_10_0": {
+  "sha": "e4c84a174499f1f2",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_10_0_0.wav",
+  "text": "Свадьба. Белое платье, кольца, запах фрезий. Его пальцы дрожат, когда он надевает кольцо, и он говорит:",
+  "dur": 13.91,
+  "price": 0.59
+ },
+ "ostatsya_10_1": {
+  "sha": "7dad9025c98d0819",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "ostatsya_10_1_0.wav",
+  "text": "Я же обещал",
+  "dur": 1.26,
+  "price": 0.07
+ },
+ "ostatsya_11_0": {
+  "sha": "761de1030c22fa72",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_11_0_0.wav",
+  "text": "Я не помню, чтобы он обещал. Во сне, помню.",
+  "dur": 6.95,
+  "price": 0.25
+ },
+ "ostatsya_12_0": {
+  "sha": "6f2e18164a3f2c4c",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_12_0_0.wav",
+  "text": "Сразу после, Кипр. Синее море, белая терраса, вино, у него загар и волосы, растрёпанные ветром.",
+  "dur": 14.34,
+  "price": 0.54
+ },
+ "ostatsya_13_0": {
+  "sha": "a063b89abed54efb",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_13_0_0.wav",
+  "text": "В раю была одна трещина: я хотела его сфотографировать и не могла. На полароидном снимке было только море, его в кадре не было. Я отогнала эту мысль, и сон вернул мне счастливую картинку.",
+  "dur": 16.68,
+  "price": 1.06
+ },
+ "ostatsya_14_0": {
+  "sha": "663bcea2c2d924e9",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_14_0_0.wav",
+  "text": "И ещё: у вина был странный привкус, будто спирт. Я не стала думать, откуда он.",
+  "dur": 8.47,
+  "price": 0.45
+ },
+ "ostatsya_15_0": {
+  "sha": "c4bdcb317994a636",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_15_0_0.wav",
+  "text": "Четвёртая неделя. Сначала Бразилия, карнавал: самба, перья, конфетти, жаркий потный воздух, его ладонь тянет меня сквозь толпу. Я была уверена, что живу эту жизнь.",
+  "dur": 19.59,
+  "price": 0.93
+ },
+ "ostatsya_16_0": {
+  "sha": "ef413bff4842a919",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_16_0_0.wav",
+  "text": "Я не слышала, как кто-то кашлял за музыкой.",
+  "dur": 4.48,
+  "price": 0.25
+ },
+ "ostatsya_17_0": {
+  "sha": "06a0f6b2c02f8285",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_17_0_0.wav",
+  "text": "А на самом дне карнавального шума, Япония. Тишина, розово-белые лепестки, парк вдоль канала, мы сидим на скамейке, и вокруг совсем тихо, сон как будто обессилел после карнавала.",
+  "dur": 21.96,
+  "price": 1.01
+ },
+ "ostatsya_18_0": {
+  "sha": "9c04abe307f7cf37",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_18_0_0.wav",
+  "text": "Его рука у меня на животе.",
+  "dur": 3.06,
+  "price": 0.15
+ },
+ "ostatsya_18_1": {
+  "sha": "684f06dee802e61a",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "ostatsya_18_1_0.wav",
+  "text": "Он всё слышит",
+  "dur": 1.38,
+  "price": 0.08
+ },
+ "ostatsya_18_2": {
+  "sha": "a0cd219909d723fb",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_18_2_0.wav",
+  "text": "говорит он.",
+  "dur": 1.44,
+  "price": 0.07
+ },
+ "ostatsya_19_0": {
+  "sha": "832a7cdab7792d56",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_19_0_0.wav",
+  "text": "Я не поняла, о ком он.",
+  "dur": 2.47,
+  "price": 0.13
+ },
+ "ostatsya_20_0": {
+  "sha": "ca815ea45fc67f10",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_20_0_0.wav",
+  "text": "И тогда из-за деревьев, из-под шелеста сакуры, послышался тонкий детский голос. Он звал меня по имени.",
+  "dur": 13.14,
+  "price": 0.58
+ },
+ "ostatsya_21_0": {
+  "sha": "a3bace9a07714c5b",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_21_0_0.wav",
+  "text": "Голос, которого я никогда не слышала, но узнала сразу, как узнают своё.",
+  "dur": 8.15,
+  "price": 0.41
+ },
+ "ostatsya_22_0": {
+  "sha": "e20f3da0eeb8c418",
+  "role": "rebenok",
+  "voice": "Leda",
+  "file": "ostatsya_22_0_0.wav",
+  "text": "Мама. Пора. Там холодно, а я тебя жду",
+  "dur": 9.35,
+  "price": 0.21
+ },
+ "ostatsya_23_0": {
+  "sha": "6c5232b9a216dc53",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_23_0_0.wav",
+  "text": "И сакура начала осыпаться. Весь парк в один миг, снег из лепестков, и сквозь этот снег проступило белое.",
+  "dur": 12.53,
+  "price": 0.59
+ },
+ "ostatsya_24_0": {
+  "sha": "54e0426ef5c46d9a",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_24_0_0.wav",
+  "text": "Потолок. Лампы. Лица.",
+  "dur": 4.89,
+  "price": 0.12
+ },
+ "ostatsya_25_0": {
+  "sha": "3f6c5303500adfff",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_25_0_0.wav",
+  "text": "Я открыла глаза и сделала первый вдох трубкой, и закричала, вернее, попыталась: голоса не было. Паника, чужие руки, кто-то держит меня за плечи и говорит",
+  "dur": 15.87,
+  "price": 0.87
+ },
+ "ostatsya_25_1": {
+  "sha": "43ddd7d389216afa",
+  "role": "vrach",
+  "voice": "Orus",
+  "file": "ostatsya_25_1_0.wav",
+  "text": "тихо, тихо, всё, всё",
+  "dur": 2.16,
+  "price": 0.12
+ },
+ "ostatsya_26_0": {
+  "sha": "31b07cbc6f197205",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_26_0_0.wav",
+  "text": "И последнее вплетение:",
+  "dur": 2.76,
+  "price": 0.13
+ },
+ "ostatsya_26_1": {
+  "sha": "ccab6a7163b70223",
+  "role": "vrach",
+  "voice": "Orus",
+  "file": "ostatsya_26_1_0.wav",
+  "text": "Она дышит!",
+  "dur": 1.4,
+  "price": 0.06
+ },
+ "ostatsya_26_2": {
+  "sha": "390ff8e40ee12d4b",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_26_2_0.wav",
+  "text": "я на секунду приняла этот голос за голос ребёнка.",
+  "dur": 3.44,
+  "price": 0.28
+ },
+ "ostatsya_27_0": {
+  "sha": "ebbb93b4789c6521",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_27_0_0.wav",
+  "text": "Дальше я приходила в себя рывками.",
+  "dur": 3.3,
+  "price": 0.2
+ },
+ "ostatsya_28_0": {
+  "sha": "b4f5081b746d4aac",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_28_0_0.wav",
+  "text": "Первый раз, паника. Я тянула руки, не понимала, где я, пыталась крикнуть",
+  "dur": 9.61,
+  "price": 0.41
+ },
+ "ostatsya_28_1": {
+  "sha": "3bf124b97e8a60a4",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "ostatsya_28_1_0.wav",
+  "text": "Аркадий",
+  "dur": 0.79,
+  "price": 0.04
+ },
+ "ostatsya_28_2": {
+  "sha": "1512c95b24f1f6cc",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_28_2_0.wav",
+  "text": "а выходил только сип: в горле стояла трубка.",
+  "dur": 4.34,
+  "price": 0.25
+ },
+ "ostatsya_29_0": {
+  "sha": "242545698d89c188",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_29_0_0.wav",
+  "text": "Потом темнота.",
+  "dur": 2.19,
+  "price": 0.08
+ },
+ "ostatsya_30_0": {
+  "sha": "4444adb9ef4639c3",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_30_0_0.wav",
+  "text": "Второй раз было тише. Я услышала мамин голос:",
+  "dur": 5.12,
+  "price": 0.26
+ },
+ "ostatsya_30_1": {
+  "sha": "396620600d9e25c0",
+  "role": "mama",
+  "voice": "Gacrux",
+  "file": "ostatsya_30_1_0.wav",
+  "text": "Света, ты меня слышишь?",
+  "dur": 2.9,
+  "price": 0.14
+ },
+ "ostatsya_31_0": {
+  "sha": "5ae81e863646eb53",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_31_0_0.wav",
+  "text": "Мама была рядом, сжавшаяся, будто старается стать меньше, чтобы не напугать. И в какой-то миг мне снова послышался детский шёпот:",
+  "dur": 12.34,
+  "price": 0.73
+ },
+ "ostatsya_31_1": {
+  "sha": "7545654d42f9f66e",
+  "role": "rebenok",
+  "voice": "Leda",
+  "file": "ostatsya_31_1_0.wav",
+  "text": "Мама",
+  "dur": 1.45,
+  "price": 0.03
+ },
+ "ostatsya_32_0": {
+  "sha": "7a13ad3db6fdb87e",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_32_0_0.wav",
+  "text": "Я смотрела на маму и выдавила сквозь боль:",
+  "dur": 5.64,
+  "price": 0.24
+ },
+ "ostatsya_32_1": {
+  "sha": "c1362b9f1d502fed",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "ostatsya_32_1_0.wav",
+  "text": "Аркадий...",
+  "dur": 0.83,
+  "price": 0.06
+ },
+ "ostatsya_33_0": {
+  "sha": "62a53cb9abeb068c",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_33_0_0.wav",
+  "text": "Сначала был только свет и писк, без имён и дат. Потом, обрывки: дом, машина, выстрелы.",
+  "dur": 14.59,
+  "price": 0.49
+ },
+ "ostatsya_34_0": {
+  "sha": "d5bfebb07300d2c6",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_34_0_0.wav",
+  "text": "И только на второй или третий раз, когда мама взяла меня за руку, память ударила как ток: Аркадий, выстрелы, его тело, сирены, всё сразу.",
+  "dur": 15.81,
+  "price": 0.78
+ },
+ "ostatsya_35_0": {
+  "sha": "f536a3acbe0c3a84",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_35_0_0.wav",
+  "text": "Я не кричала и не дёргалась. Я замерла.",
+  "dur": 5.98,
+  "price": 0.23
+ },
+ "ostatsya_36_0": {
+  "sha": "6a61c29511969322",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_36_0_0.wav",
+  "text": "Мама увидела это оцепенение и сказала тихо:",
+  "dur": 4.95,
+  "price": 0.25
+ },
+ "ostatsya_36_1": {
+  "sha": "3808d246d3c811f6",
+  "role": "mama",
+  "voice": "Gacrux",
+  "file": "ostatsya_36_1_0.wav",
+  "text": "Ты помнишь. Прости, что не сказала сразу. Я думала, если не произносить...",
+  "dur": 6.36,
+  "price": 0.42
+ },
+ "ostatsya_37_0": {
+  "sha": "a67ad92079c43aec",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_37_0_0.wav",
+  "text": "Я качнула головой, не из-за её слов, а из-за того, что слова вообще понадобились. Всё и так стояло перед глазами.",
+  "dur": 12.32,
+  "price": 0.64
+ },
+ "ostatsya_38_0": {
+  "sha": "0d33817fb24bdc2e",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_38_0_0.wav",
+  "text": "А потом снова шёпот. И в этот раз он прозвучал не как эхо сна, а как якорь: пока внутри есть кто-то, кто зовёт",
+  "dur": 12.45,
+  "price": 0.63
+ },
+ "ostatsya_38_1": {
+  "sha": "79a359ea4ac3a4ab",
+  "role": "rebenok",
+  "voice": "Leda",
+  "file": "ostatsya_38_1_0.wav",
+  "text": "мама",
+  "dur": 1.39,
+  "price": 0.03
+ },
+ "ostatsya_38_2": {
+  "sha": "d1fde86e2064626d",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_38_2_0.wav",
+  "text": "я не имею права остаться в этом воспоминании навсегда.",
+  "dur": 5.28,
+  "price": 0.31
+ },
+ "ostatsya_39_0": {
+  "sha": "06ee8cc3f55f845b",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_39_0_0.wav",
+  "text": "Потом была неврология. Уже без аппарата, голос хриплый, рук почти не чувствую.",
+  "dur": 9.52,
+  "price": 0.45
+ },
+ "ostatsya_40_0": {
+  "sha": "52841d9412680e7c",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_40_0_0.wav",
+  "text": "Невролог сказал буднично:",
+  "dur": 2.2,
+  "price": 0.15
+ },
+ "ostatsya_40_1": {
+  "sha": "e1cead9cd5312c60",
+  "role": "vrach",
+  "voice": "Orus",
+  "file": "ostatsya_40_1_0.wav",
+  "text": "Попробуем вертикализировать. Руками, без аппарата",
+  "dur": 3.85,
+  "price": 0.28
+ },
+ "ostatsya_41_0": {
+  "sha": "3f46561adc3be243",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_41_0_0.wav",
+  "text": "Меня посадили на край кровати, это уже была победа. Потом две медсестры и мама подняли меня под мышки и под талию.",
+  "dur": 12.01,
+  "price": 0.65
+ },
+ "ostatsya_42_0": {
+  "sha": "ecda66532eaad8ee",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_42_0_0.wav",
+  "text": "Я стояла. Мир плыл, в ушах гудело.",
+  "dur": 5.43,
+  "price": 0.2
+ },
+ "ostatsya_43_0": {
+  "sha": "b9415d75bcf327ed",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_43_0_0.wav",
+  "text": "На шестой секунде ноги подогнулись, и меня аккуратно опустили.",
+  "dur": 5.97,
+  "price": 0.36
+ },
+ "ostatsya_44_0": {
+  "sha": "d3b47d8b5d2f7390",
+  "role": "vrach",
+  "voice": "Orus",
+  "file": "ostatsya_44_0_0.wav",
+  "text": "Завтра попробуем снова",
+  "dur": 1.95,
+  "price": 0.13
+ },
+ "ostatsya_44_1": {
+  "sha": "a744ad0b41875bb9",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_44_1_0.wav",
+  "text": "сказал врач.",
+  "dur": 1.16,
+  "price": 0.07
+ },
+ "ostatsya_45_0": {
+  "sha": "fb31210098ba43e1",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_45_0_0.wav",
+  "text": "Мама села рядом и крепко взяла меня за руку:",
+  "dur": 5.64,
+  "price": 0.25
+ },
+ "ostatsya_45_1": {
+  "sha": "e4c11b57af5a95be",
+  "role": "mama",
+  "voice": "Gacrux",
+  "file": "ostatsya_45_1_0.wav",
+  "text": "Ты стояла. Хоть десять секунд",
+  "dur": 2.99,
+  "price": 0.17
+ },
+ "ostatsya_46_0": {
+  "sha": "2b1ea9f48f520f0c",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "ostatsya_46_0_0.wav",
+  "text": "Я ничего не чувствую, прошептала я., Как будто меня нет",
+  "dur": 5.22,
+  "price": 0.32
+ },
+ "ostatsya_47_0": {
+  "sha": "84fdd639dc17a7c5",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_47_0_0.wav",
+  "text": "Мама положила ладонь мне на колено:",
+  "dur": 3.54,
+  "price": 0.2
+ },
+ "ostatsya_47_1": {
+  "sha": "66b973573bb87688",
+  "role": "mama",
+  "voice": "Gacrux",
+  "file": "ostatsya_47_1_0.wav",
+  "text": "Чувствуй вот это. Ты здесь",
+  "dur": 2.84,
+  "price": 0.15
+ },
+ "ostatsya_48_0": {
+  "sha": "b902fdd166fd6948",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_48_0_0.wav",
+  "text": "И снова, тихий шёпот:",
+  "dur": 3.56,
+  "price": 0.12
+ },
+ "ostatsya_48_1": {
+  "sha": "7545654d42f9f66e",
+  "role": "rebenok",
+  "voice": "Leda",
+  "file": "ostatsya_48_1_0.wav",
+  "text": "Мама",
+  "dur": 1.69,
+  "price": 0.03
+ },
+ "ostatsya_48_2": {
+  "sha": "4e4b87f7577790df",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_48_2_0.wav",
+  "text": "Я вздрогнула и ничего не сказала.",
+  "dur": 4.6,
+  "price": 0.19
+ },
+ "ostatsya_49_0": {
+  "sha": "314933b149ed469b",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_49_0_0.wav",
+  "text": "На третьем месяце в больнице меня начало тошнуть по утрам. Медсестра посмотрела на меня долго и повезла на УЗИ.",
+  "dur": 11.93,
+  "price": 0.63
+ },
+ "ostatsya_50_0": {
+  "sha": "99ca042a59cf5f6d",
+  "role": "vrach",
+  "voice": "Orus",
+  "file": "ostatsya_50_0_0.wav",
+  "text": "Мальчик",
+  "dur": 1.01,
+  "price": 0.04
+ },
+ "ostatsya_50_1": {
+  "sha": "a8ce4ef336909813",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_50_1_0.wav",
+  "text": "сказала врач.",
+  "dur": 1.09,
+  "price": 0.08
+ },
+ "ostatsya_50_2": {
+  "sha": "1801e541529d73db",
+  "role": "vrach",
+  "voice": "Orus",
+  "file": "ostatsya_50_2_0.wav",
+  "text": "Срок, середина июля",
+  "dur": 2.32,
+  "price": 0.11
+ },
+ "ostatsya_51_0": {
+  "sha": "9f2d39934ae2a92c",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_51_0_0.wav",
+  "text": "Я лежала и считала: ноябрь, декабрь, январь. Всё это время внутри шла своя, отдельная жизнь, и её никто не заметил.",
+  "dur": 13.09,
+  "price": 0.66
+ },
+ "ostatsya_52_0": {
+  "sha": "d2983d460e146d4e",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_52_0_0.wav",
+  "text": "На следующий день в палату вошли двое: высокий мужчина в тёмном костюме и пожилая женщина в синем платье с жемчугом, оба ещё не отошли с мороза, оба не знали, куда деть руки.",
+  "dur": 13.97,
+  "price": 0.99
+ },
+ "ostatsya_53_0": {
+  "sha": "9f6525ab3d00c2c5",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "file": "ostatsya_53_0_0.wav",
+  "text": "Мы родители Аркадия",
+  "dur": 2.1,
+  "price": 0.11
+ },
+ "ostatsya_53_1": {
+  "sha": "b3426d22fd2fd5fb",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_53_1_0.wav",
+  "text": "сказал мужчина.",
+  "dur": 2.46,
+  "price": 0.09
+ },
+ "ostatsya_53_2": {
+  "sha": "e5dd36f7c05225e6",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "file": "ostatsya_53_2_0.wav",
+  "text": "Он успел нам про вас сказать",
+  "dur": 1.96,
+  "price": 0.16
+ },
+ "ostatsya_54_0": {
+  "sha": "1292bffd34a93168",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_54_0_0.wav",
+  "text": "Женщина села на край стула и не снимала перчаток.",
+  "dur": 4.89,
+  "price": 0.28
+ },
+ "ostatsya_54_1": {
+  "sha": "2c85ab624851da85",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "file": "ostatsya_54_1_0.wav",
+  "text": "Мы всё сделаем",
+  "dur": 1.64,
+  "price": 0.08
+ },
+ "ostatsya_54_2": {
+  "sha": "b3426d22fd2fd5fb",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_54_2_0.wav",
+  "text": "сказал мужчина.",
+  "dur": 2.01,
+  "price": 0.09
+ },
+ "ostatsya_54_3": {
+  "sha": "05e1c22dd2c59449",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "file": "ostatsya_54_3_0.wav",
+  "text": "Врачи, деньги. Что нужно",
+  "dur": 3.2,
+  "price": 0.14
+ },
+ "ostatsya_55_0": {
+  "sha": "7ba6e967f57ba31f",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_55_0_0.wav",
+  "text": "Я смотрела на них и молчала. Не отказывалась, просто не знала, что на такое отвечают.",
+  "dur": 8.04,
+  "price": 0.49
+ },
+ "ostatsya_56_0": {
+  "sha": "d96f153a92479b0b",
+  "role": "mater",
+  "voice": "Gacrux",
+  "file": "ostatsya_56_0_0.wav",
+  "text": "Как вы его назовёте?",
+  "dur": 2.53,
+  "price": 0.12
+ },
+ "ostatsya_56_1": {
+  "sha": "5392a2256e48f929",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_56_1_0.wav",
+  "text": "спросила женщина.",
+  "dur": 1.51,
+  "price": 0.1
+ },
+ "ostatsya_56_2": {
+  "sha": "442a1914cadba59a",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "ostatsya_56_2_0.wav",
+  "text": "Аркадием",
+  "dur": 1.08,
+  "price": 0.05
+ },
+ "ostatsya_56_3": {
+  "sha": "0fbb3219a3f3bf8f",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_56_3_0.wav",
+  "text": "сказала я. Это было единственное, что я произнесла за весь разговор.",
+  "dur": 6.5,
+  "price": 0.39
+ },
+ "ostatsya_57_0": {
+  "sha": "ae77bec108deb385",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_57_0_0.wav",
+  "text": "Про их первый приход я узнала позже, от мамы, и не сразу.",
+  "dur": 7.83,
+  "price": 0.33
+ },
+ "ostatsya_58_0": {
+  "sha": "2cacb5cc9179039a",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_58_0_0.wav",
+  "text": "Они приходили, когда я лежала под аппаратом и не понимала ничего: посмотрели через стекло, поговорили с врачом, оставили врачам конверт и маме конверт, и ушли.",
+  "dur": 15.01,
+  "price": 0.9
+ },
+ "ostatsya_59_0": {
+  "sha": "17089d8d9e0aa0f6",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_59_0_0.wav",
+  "text": "В этот раз денег они не оставили. Разговор был другой.",
+  "dur": 5.69,
+  "price": 0.31
+ },
+ "ostatsya_60_0": {
+  "sha": "74111bd58a4492ab",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_60_0_0.wav",
+  "text": "Костя и Оля приезжали вдвоём, с мандаринами. Мандаринов было немного, штук восемь: по одному съели, остальные оставили мне. Оля чистила и бросала кожуру в урну у кровати, Костя молчал и смотрел в окно.",
+  "dur": 19.8,
+  "price": 1.14
+ },
+ "ostatsya_61_0": {
+  "sha": "e3fcc2087a4c3cfa",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_61_0_0.wav",
+  "text": "Уходили они всегда под руку. Я смотрела им вслед и не чувствовала ничего плохого, только то, что теперь всё будет по-другому.",
+  "dur": 11.76,
+  "price": 0.71
+ },
+ "ostatsya_62_0": {
+  "sha": "87fc7812a7367673",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_62_0_0.wav",
+  "text": "После неврологии меня выписали не домой, а в санаторий, приходить в себя после тяжёлого ранения и комы.",
+  "dur": 10.78,
+  "price": 0.59
+ },
+ "ostatsya_63_0": {
+  "sha": "fb5ef37474d0cde4",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_63_0_0.wav",
+  "text": "Процедуры были простые: массаж, ЛФК, физиотерапия, грязи. А мама занималась со мной пуговицами и ложками: застёжки, ложки, пуговицы, по одной в день.",
+  "dur": 15.93,
+  "price": 0.85
+ },
+ "ostatsya_64_0": {
+  "sha": "3773434d40a51a5b",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_64_0_0.wav",
+  "text": "В санаторий я приехала на ходунках, а уехала с тростью.",
+  "dur": 5.83,
+  "price": 0.32
+ },
+ "ostatsya_65_0": {
+  "sha": "e122c0ca56c880a5",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_65_0_0.wav",
+  "text": "Дома было как в госпитале, только стены свои. Мама кормила, водила в поликлинику и заставляла ходить",
+  "dur": 11.65,
+  "price": 0.57
+ },
+ "ostatsya_65_1": {
+  "sha": "cf5ea524f6cf2e4c",
+  "role": "mama",
+  "voice": "Gacrux",
+  "file": "ostatsya_65_1_0.wav",
+  "text": "до угла и обратно",
+  "dur": 1.81,
+  "price": 0.1
+ },
+ "ostatsya_65_2": {
+  "sha": "5b8b3a4f2d497151",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_65_2_0.wav",
+  "text": "каждый день чуть дальше.",
+  "dur": 2.95,
+  "price": 0.14
+ },
+ "ostatsya_66_0": {
+  "sha": "d204aede0bba242d",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_66_0_0.wav",
+  "text": "К этому времени я была беременна уже месяца четыре. Живот только начинал угадываться.",
+  "dur": 9.75,
+  "price": 0.49
+ },
+ "ostatsya_67_0": {
+  "sha": "5b2018ede61b06f6",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_67_0_0.wav",
+  "text": "В середине июля у меня родился сын. Аркадий.",
+  "dur": 5.57,
+  "price": 0.25
+ },
+ "ostatsya_68_0": {
+  "sha": "ec35b0ec8aeabc27",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_68_0_0.wav",
+  "text": "Университет я бросила и не восстановилась. История подождала и не обиделась.",
+  "dur": 7.92,
+  "price": 0.43
+ },
+ "ostatsya_69_0": {
+  "sha": "8348ad987c0e706a",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_69_0_0.wav",
+  "text": "Тогда, в семнадцать, я поступила на истфак не из любви к истории. Мама настаивала: там кто попало не учатся, там серьёзные мальчики и девочки из хороших семей, там и мужа себе найдёшь. Я поддалась. Теперь я знаю, что это была глупость: не мой был выбор и не про меня.",
+  "dur": 23.3,
+  "price": 1.52
+ },
+ "ostatsya_70_0": {
+  "sha": "00822f8163da3817",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_70_0_0.wav",
+  "text": "У родителей Аркадия была небольшая сеть заправок, три штуки на выезде из Москвы, склад, две кассы.",
+  "dur": 9.71,
+  "price": 0.56
+ },
+ "ostatsya_71_0": {
+  "sha": "786be363020bbd10",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_71_0_0.wav",
+  "text": "Они как-то сказали мне за чаем: нужен главный бухгалтер, а хорошего нет, кого ни возьмут, всё не то. Я кивнула и подумала: вот он, мой шанс.",
+  "dur": 12.79,
+  "price": 0.8
+ },
+ "ostatsya_72_0": {
+  "sha": "d2529f4a02f8316c",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_72_0_0.wav",
+  "text": "Три месяца заочных курсов. И модем: я открыла для себя сеть тогда же и сидела в ней ночами, когда сын спал, на форумах бухгалтеров всё уже было разжёвано, спрашивай и делай.",
+  "dur": 15.73,
+  "price": 0.98
+ },
+ "ostatsya_73_0": {
+  "sha": "ef0df49e04c52958",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_73_0_0.wav",
+  "text": "Мама называла это баловством и ждала, когда я наиграюсь.",
+  "dur": 5.64,
+  "price": 0.32
+ },
+ "ostatsya_74_0": {
+  "sha": "fcea47899c4ea8ef",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_74_0_0.wav",
+  "text": "Через полгода после родов я вышла туда главбухом. И у меня получилось, не сразу и не блестяще, но получилось.",
+  "dur": 10.37,
+  "price": 0.62
+ },
+ "ostatsya_75_0": {
+  "sha": "baa25569b2ff2da6",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_75_0_0.wav",
+  "text": "Жизнь у меня получилась одна, и вся она была про сына. Мужчины появлялись и исчезали, я никого не держала и ни о ком не жалела.",
+  "dur": 12.24,
+  "price": 0.72
+ },
+ "ostatsya_76_0": {
+  "sha": "13c4e46e985367b0",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_76_0_0.wav",
+  "text": "Оля и Костя жили по соседству. Через год у них родилась девочка, ещё через год, мальчик. Мы помогали друг другу: они забирали моего из сада, я сидела с их, когда Костя был в командировке.",
+  "dur": 15.14,
+  "price": 1.06
+ },
+ "ostatsya_77_0": {
+  "sha": "b3153d55be993637",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_77_0_0.wav",
+  "text": "Костя после института попал в авиаотряд и мотался по стране, то на неделю, то на две. Приходил в керосине и отмывал руки тем же способом, что в гараже, и всё равно не отмывал.",
+  "dur": 17.11,
+  "price": 0.99
+ },
+ "ostatsya_78_0": {
+  "sha": "e606838834691dec",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_78_0_0.wav",
+  "text": "Мне часто говорят, что я сильная. Я не сильная. Мне просто было куда возвращаться.",
+  "dur": 7.16,
+  "price": 0.47
+ },
+ "uiti_00_0": {
+  "sha": "f1effafaab69bf2b",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_00_0_0.wav",
+  "text": "Она поднялась. Так мне потом сказали: поднялась, и всё.",
+  "dur": 4.88,
+  "price": 0.32
+ },
+ "uiti_01_0": {
+  "sha": "ada2e3cc886b232e",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_01_0_0.wav",
+  "text": "Я не знаю, что она видела там, в конце коридора. Я знаю только, что она выбрала уйти, и что в тот день во дворе стало на двоих мёртвых больше.",
+  "dur": 10.8,
+  "price": 0.81
+ },
+ "uiti_02_0": {
+  "sha": "4425df76ce28bc52",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_02_0_0.wav",
+  "text": "Хоронили в конце ноября, когда снег уже лежал. Двоих в один день.",
+  "dur": 5.34,
+  "price": 0.37
+ },
+ "uiti_03_0": {
+  "sha": "9b9ea85f2a6ec0d4",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_03_0_0.wav",
+  "text": "Могилы вышли рядом. Так решили его родители и её мама, и спорить с ними было некому.",
+  "dur": 7.14,
+  "price": 0.48
+ },
+ "uiti_04_0": {
+  "sha": "817bbcfb02310ee7",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_04_0_0.wav",
+  "text": "Народу пришло немного. Мы с Олей стояли чуть в стороне, рука об руку, и никто нас не разнимал.",
+  "dur": 8.34,
+  "price": 0.54
+ },
+ "uiti_05_0": {
+  "sha": "92f3b04f87b075e4",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_05_0_0.wav",
+  "text": "Её мама стояла одна, в чёрном платке, и держала спину прямо, так держатся, когда больше держаться не за что.",
+  "dur": 9.28,
+  "price": 0.62
+ },
+ "uiti_06_0": {
+  "sha": "cbef8ada1cb19897",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_06_0_0.wav",
+  "text": "Его родители пришли один раз и ушли раньше всех. Они знали о ней больше, чем мы: он успел сказать.",
+  "dur": 8.16,
+  "price": 0.56
+ },
+ "uiti_07_0": {
+  "sha": "88ff0836680acf7d",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_07_0_0.wav",
+  "text": "Потом был обыск. Не у нас, у неё: Светина комната стояла перевёрнутая, ящики выдвинуты, постель сдёрнута, на полу книги, тетради, рассыпанные шпильки.",
+  "dur": 13.04,
+  "price": 0.85
+ },
+ "uiti_08_0": {
+  "sha": "bb3d06246cbed23e",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_08_0_0.wav",
+  "text": "Коробку из-под чая, с деньгами, с конвертами, забрали и увезли. Её мама узнала про эти конверты не от дочери, а от следователя.",
+  "dur": 10.74,
+  "price": 0.72
+ },
+ "uiti_09_0": {
+  "sha": "c0fd3abda1318b3d",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_09_0_0.wav",
+  "text": "Она стояла в дверях своей квартиры и смотрела, как чужие люди выносят её дочь в коробках.",
+  "dur": 5.84,
+  "price": 0.51
+ },
+ "uiti_10_0": {
+  "sha": "b697be5259741f38",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_10_0_0.wav",
+  "text": "Через год у нас с Олей родилась дочь. Её назвали Светой. Оля хотела, я не спорил.",
+  "dur": 7.46,
+  "price": 0.46
+ },
+ "uiti_11_0": {
+  "sha": "8ad6bd267f104363",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_11_0_0.wav",
+  "text": "Иногда Оля говорила",
+  "dur": 1.71,
+  "price": 0.11
+ },
+ "uiti_11_1": {
+  "sha": "57b08192ffdd1e17",
+  "role": "olya",
+  "voice": "Leda",
+  "file": "uiti_11_1_0.wav",
+  "text": "Света вторая",
+  "dur": 1.73,
+  "price": 0.07
+ },
+ "uiti_11_2": {
+  "sha": "b82f18b4db1f1769",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_11_2_0.wav",
+  "text": "и сама не замечала, что говорит.",
+  "dur": 2.87,
+  "price": 0.19
+ },
+ "uiti_12_0": {
+  "sha": "7e2be035c948f39f",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_12_0_0.wav",
+  "text": "Годы прошли как-то сразу. Я раздобрел, закобанел, стал говорить",
+  "dur": 7.22,
+  "price": 0.36
+ },
+ "uiti_12_1": {
+  "sha": "1e949eebf3ac0b09",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "uiti_12_1_0.wav",
+  "text": "в наше время",
+  "dur": 1.63,
+  "price": 0.07
+ },
+ "uiti_12_2": {
+  "sha": "a7a072ddd82c0033",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_12_2_0.wav",
+  "text": "и всё реже спорил.",
+  "dur": 1.71,
+  "price": 0.11
+ },
+ "uiti_13_0": {
+  "sha": "55e7277130f84077",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_13_0_0.wav",
+  "text": "У меня была новая большая машина. Я ставил её у подъезда и не боялся за неё и не гордился: просто вещь, чтобы ездить.",
+  "dur": 10.06,
+  "price": 0.67
+ },
+ "uiti_14_0": {
+  "sha": "cece6bdec99c5a17",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_14_0_0.wav",
+  "text": "Лет в пять дочь спросила, почему её так назвали. Мы рассказали как есть и повели на кладбище.",
+  "dur": 7.33,
+  "price": 0.53
+ },
+ "uiti_15_0": {
+  "sha": "01cfade4fbc55652",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_15_0_0.wav",
+  "text": "Была весна, снег сошёл, и на могилах осталась старая листва и песок. Мы привезли две лопатки и скребли гранит, пока он не стал чистым.",
+  "dur": 10.81,
+  "price": 0.76
+ },
+ "uiti_16_0": {
+  "sha": "ae516c67b332537e",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_16_0_0.wav",
+  "text": "Дочь стояла рядом с лопаткой в руках. Лицо у неё было совсем не детское, такое бывает у детей, которым сказали правду и не стали смягчать.",
+  "dur": 11.7,
+  "price": 0.79
+ },
+ "uiti_17_0": {
+  "sha": "b9c1ee87f973d780",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_17_0_0.wav",
+  "text": "Два камня стоят рядом. На одном выбито золотом: Аркадий, 06.08.1965, 12.11.1996. На другом, большая золотая С, а за ней мелкие буквы вета, и весной их видно целиком: имя прочитаешь, только если уже знаешь, что читать. Так хотела её мама:",
+  "dur": 30.09,
+  "price": 1.35
+ },
+ "uiti_17_1": {
+  "sha": "149c91d5d8e552f1",
+  "role": "mama",
+  "voice": "Gacrux",
+  "file": "uiti_17_1_0.wav",
+  "text": "Пусть будет просто Света",
+  "dur": 1.92,
+  "price": 0.14
+ },
+ "uiti_18_0": {
+  "sha": "7c66d7c247bd9530",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_18_0_0.wav",
+  "text": "Дочь верит, что первая Света, её ангел-хранитель. Я не разубеждаю. Иногда и сам в это верю.",
+  "dur": 8.22,
+  "price": 0.52
+ },
+ "uiti_19_0": {
+  "sha": "8a05c9ca317239ab",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_19_0_0.wav",
+  "text": "Света осталась молодой. Ей навсегда восемнадцать, и осень у неё навсегда та: девяносто шестой, мокрая листва на асфальте, дождь, двор, осень без конца и без зимы.",
+  "dur": 17.36,
+  "price": 0.92
+ },
+ "uiti_20_0": {
+  "sha": "4846393618c0fc87",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_20_0_0.wav",
+  "text": "Иногда я ей завидую, и сразу стыжусь этого.",
+  "dur": 3.65,
+  "price": 0.25
+ },
+ "uiti_21_0": {
+  "sha": "876fe7f6bb61c103",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_21_0_0.wav",
+  "text": "Она умерла в восемнадцать, когда у неё ещё не было ни одной ошибки, за которую надо платить. Мне досталось жить дальше, и за половину этих лет я уже успел расплатиться.",
+  "dur": 11.69,
+  "price": 0.96
+ },
+ "uiti_22_0": {
+  "sha": "bf2f6b3f169590e3",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_22_0_0.wav",
+  "text": "Сравнивать это нельзя, и завидовать тут нечему. Но иногда я думаю: ей не пришлось узнать, что бывает дальше. А я узнал.",
+  "dur": 11.43,
+  "price": 0.68
+ },
+ "uiti_23_0": {
+  "sha": "9e5f7a8b4039a65b",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_23_0_0.wav",
+  "text": "Иногда я думаю, что весь смысл её жизни был в том, чтобы свести меня с Олей. Оля говорит, что это глупость.",
+  "dur": 7.77,
+  "price": 0.61
+ },
+ "uiti_24_0": {
+  "sha": "5e17396bb20481f2",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_24_0_0.wav",
+  "text": "Не знаю. Я всё равно так думаю.",
+  "dur": 3.61,
+  "price": 0.18
+ }
+}

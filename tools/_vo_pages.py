@@ -45,7 +45,15 @@ def iter_quotes(tx):
 
 
 def main():
-    nodes, _music, _forks = _build.parse_script(_build.SCRIPT)
+    story = 'vn'
+    for a in sys.argv[1:]:
+        if a in ('vn', 'vn2'):
+            story = a
+    script = (_build.SCRIPT if story == 'vn'
+              else os.path.join(ROOT, 'assets', 'script2.txt'))
+    out = (OUT if story == 'vn'
+           else os.path.join(ROOT, 'data', 'vo_pages_%s.json' % story))
+    nodes, _music, _forks = _build.parse_script(script)
     pages = []
     for nd in nodes:
         for i, pg in enumerate(nd['pages']):
@@ -57,9 +65,9 @@ def main():
                                'after': tx[b:b + 45]})
             pages.append({'node': nd['id'], 'label': nd['label'], 'p': i,
                           'tx': tx, 'quotes': quotes})
-    json.dump(pages, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(pages, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     nq = sum(len(p['quotes']) for p in pages)
-    print('страниц %d, реплик %d -> %s' % (len(pages), nq, os.path.relpath(OUT, ROOT)))
+    print('страниц %d, реплик %d -> %s' % (len(pages), nq, os.path.relpath(out, ROOT)))
     if '--json' in sys.argv:
         return 0
     for p in pages:
