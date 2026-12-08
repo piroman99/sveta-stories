@@ -80,15 +80,6 @@
   "dur": 1.72,
   "price": 0.08
  },
- "chetverg_05_1": {
-  "sha": "ec87cbbff1da2e4d",
-  "role": "kostya",
-  "voice": "Charon",
-  "file": "chetverg_05_1_0.wav",
-  "text": "Я заеду в половине одиннадцатого",
-  "dur": 3.0,
-  "price": 0.19
- },
  "chetverg_05_2": {
   "sha": "0be7d3a5da9e4946",
   "role": "narr",
@@ -359,6 +350,15 @@
   "dur": 1.14,
   "price": 0.06
  },
+ "chetverg_29_1": {
+  "sha": "3f2978fd543ecb5b",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "chetverg_29_1_0.wav",
+  "text": "сказала она.",
+  "dur": 1.16,
+  "price": 0.07
+ },
  "chetverg_29_2": {
   "sha": "ea7f819c61a1b7e2",
   "role": "sveta",
@@ -412,15 +412,6 @@
   "text": "Света положила трубку и ещё немного постояла у окна. За стеклом шёл дождь, и в нём ничего не отражалось.",
   "dur": 9.83,
   "price": 0.59
- },
- "chetverg_29_1": {
-  "sha": "3f2978fd543ecb5b",
-  "role": "narr",
-  "voice": "Iapetus",
-  "file": "chetverg_29_1_0.wav",
-  "text": "сказала она.",
-  "dur": 1.16,
-  "price": 0.07
  },
  "vtornik_00_0": {
   "sha": "bc416bc541a7e4a7",
@@ -998,194 +989,205 @@
   "dur": 7.19,
   "price": 0.49
  },
- "dvor_02_0": {
+ "dvor_06_0": {
   "sha": "f65660432bb4c30f",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_02_0_0.wav",
+  "file": "dvor_06_0_0.wav",
   "text": "Он вышел первым и обошёл машину, чтобы придержать ей дверь. Часы с браслетом блеснули.",
   "dur": 6.64,
-  "price": 0.49
+  "price": 0.49,
+  "rekeyed_from": "dvor_02_0"
  },
- "dvor_03_0": {
+ "dvor_07_0": {
   "sha": "0a2bda0811e54c27",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_03_0_0.wav",
+  "file": "dvor_07_0_0.wav",
   "text": "Три выстрела прозвучали буднично, без эха: два в него, один в неё.",
   "dur": 6.91,
-  "price": 0.38
+  "price": 0.38,
+  "rekeyed_from": "dvor_03_0"
  },
- "dvor_04_0": {
+ "dvor_08_0": {
   "sha": "b5cd798019f9cbea",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_04_0_0.wav",
+  "file": "dvor_08_0_0.wav",
   "text": "Пахло сразу всем: кислым порохом, сухим, как спичечный коробок, только гуще и злее; потом кровью, тёплой и солёной, и она была горячее всего вокруг, и от этого было страшнее, чем от выстрелов.",
   "dur": 16.65,
-  "price": 1.09
+  "price": 1.09,
+  "rekeyed_from": "dvor_04_0"
  },
- "dvor_05_0": {
+ "dvor_09_0": {
   "sha": "7514961d2369b5a1",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_05_0_0.wav",
+  "file": "dvor_09_0_0.wav",
   "text": "Ещё пахло мокрым сукном пальто, снегом на асфальте, чужим одеколоном с бензином из выхлопной. И кожей сиденья, нагретой за дорогу, этот запах остался дольше всех.",
   "dur": 15.11,
-  "price": 0.92
+  "price": 0.92,
+  "rekeyed_from": "dvor_05_0"
  },
- "dvor_06_0": {
+ "dvor_10_0": {
   "sha": "0301e73a2ca146bb",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_06_0_0.wav",
+  "file": "dvor_10_0_0.wav",
   "text": "Запах пороха и кровь, кто это помнит, не спутает ни с чем. Остальное помнит только она, и помнить это ей теперь незачем.",
   "dur": 10.32,
-  "price": 0.68
+  "price": 0.68,
+  "rekeyed_from": "dvor_06_0"
  },
- "dvor_07_0": {
+ "dvor_11_0": {
   "sha": "b22eb89e76c9e8aa",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_07_0_0.wav",
+  "file": "dvor_11_0_0.wav",
   "text": "Четвёртый не случился. Щелчок, и тишина. Пистолет он опустил не сразу: постоял, посмотрел, как они лежат.",
   "dur": 11.21,
-  "price": 0.6
+  "price": 0.6,
+  "rekeyed_from": "dvor_07_0"
  },
- "dvor_08_0": {
+ "dvor_12_0": {
   "sha": "ddbdaba44e68cc83",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_08_0_0.wav",
+  "file": "dvor_12_0_0.wav",
   "text": "Стрелявший был не мальчик: пальто, шапка, спокойные руки. Такие учились делу ещё в Союзе, а теперь работали за конверты.",
   "dur": 10.58,
-  "price": 0.68
+  "price": 0.68,
+  "rekeyed_from": "dvor_08_0"
  },
- "dvor_09_0": {
+ "dvor_13_0": {
   "sha": "e8c581bea648f75f",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_09_0_0.wav",
+  "file": "dvor_13_0_0.wav",
   "text": "И тут же из-за угла ударила сирена. Он выругался сквозь зубы, сунул пистолет под пальто и побежал, уже не торопясь, а быстро.",
   "dur": 11.42,
-  "price": 0.71
+  "price": 0.71,
+  "rekeyed_from": "dvor_09_0"
  },
- "dvor_10_0": {
+ "dvor_14_0": {
   "sha": "8f4b5d8d9dae7370",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_10_0_0.wav",
+  "file": "dvor_14_0_0.wav",
   "text": "Его ждали. Из другого конца двора выскочила машина с мигалкой и перекрыла выезд, и снег под ней стал синим, потом красным.",
   "dur": 11.63,
-  "price": 0.7
+  "price": 0.7,
+  "rekeyed_from": "dvor_10_0"
  },
- "dvor_11_0": {
+ "dvor_15_0": {
   "sha": "37d87c5a01c228a6",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_11_0_0.wav",
+  "file": "dvor_15_0_0.wav",
   "text": "Дальше она смотрела сверху. Так бывает во сне: видишь себя и не узнаёшь.",
   "dur": 7.25,
-  "price": 0.41
+  "price": 0.41,
+  "rekeyed_from": "dvor_11_0"
  },
- "dvor_12_0": {
+ "dvor_16_0": {
   "sha": "553c1f08af0f35bb",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_12_0_0.wav",
+  "file": "dvor_16_0_0.wav",
   "text": "Машина, открытая дверь, она сама на асфальте, он рядом. Снег ложился и на неё тоже.",
   "dur": 8.51,
-  "price": 0.47
+  "price": 0.47,
+  "rekeyed_from": "dvor_12_0"
  },
- "dvor_13_0": {
+ "dvor_17_0": {
   "sha": "27729562e6f1d8f0",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_13_0_0.wav",
+  "file": "dvor_17_0_0.wav",
   "text": "Аркадий уже не дышал. Глаза были открыты и ничего не держали, как стекло, в котором нет отражения.",
   "dur": 7.87,
-  "price": 0.56
+  "price": 0.56,
+  "rekeyed_from": "dvor_13_0"
  },
- "dvor_14_0": {
+ "dvor_18_0": {
   "sha": "7fb9831190ffd751",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_14_0_0.wav",
+  "file": "dvor_18_0_0.wav",
   "text": "А она не хотела уходить. Тело не хотело: лежало и держалось за этот двор, за асфальт, за чужое пальто в снегу.",
   "dur": 10.65,
-  "price": 0.63
+  "price": 0.63,
+  "rekeyed_from": "dvor_14_0"
  },
- "dvor_15_0": {
+ "dvor_19_0": {
   "sha": "631add33350823cb",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_15_0_0.wav",
+  "file": "dvor_19_0_0.wav",
   "text": "Милиционер присел на корточки, посветил фонарём и сказал негромко, никому:",
   "dur": 7.26,
-  "price": 0.42
+  "price": 0.42,
+  "rekeyed_from": "dvor_15_0"
  },
- "dvor_15_1": {
+ "dvor_19_1": {
   "sha": "3f62d4a7e82dc691",
   "role": "milic",
   "voice": "Schedar",
-  "file": "dvor_15_1_0.wav",
+  "file": "dvor_19_1_0.wav",
   "text": "Аркадий Александрович...",
   "dur": 1.29,
-  "price": 0.14
+  "price": 0.14,
+  "rekeyed_from": "dvor_15_1"
  },
- "dvor_15_2": {
+ "dvor_19_2": {
   "sha": "c95041caa58c7f6a",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_15_2_0.wav",
+  "file": "dvor_19_2_0.wav",
   "text": "и дальше уже молча, потому что имя было всё, что он мог сказать.",
   "dur": 5.47,
-  "price": 0.37
+  "price": 0.37,
+  "rekeyed_from": "dvor_15_2"
  },
- "dvor_16_0": {
-  "sha": "cb04923686807069",
-  "role": "narr",
-  "voice": "Iapetus",
-  "file": "dvor_16_0_0.wav",
-  "text": "Он узнал его сразу. Тот же человек, что утром шёл мимо него у клуба и кивнул.",
-  "dur": 6.62,
-  "price": 0.44
- },
- "dvor_17_0": {
+ "dvor_21_0": {
   "sha": "06045f759ca6007c",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_17_0_0.wav",
+  "file": "dvor_21_0_0.wav",
   "text": "Потом поднял голову:",
   "dur": 1.71,
-  "price": 0.12
+  "price": 0.12,
+  "rekeyed_from": "dvor_17_0"
  },
- "dvor_17_1": {
+ "dvor_21_1": {
   "sha": "0c79497e88733ec7",
   "role": "milic",
   "voice": "Schedar",
-  "file": "dvor_17_1_0.wav",
+  "file": "dvor_21_1_0.wav",
   "text": "А это кто?",
   "dur": 0.96,
-  "price": 0.06
+  "price": 0.06,
+  "rekeyed_from": "dvor_17_1"
  },
- "dvor_18_0": {
+ "dvor_22_0": {
   "sha": "066c66266244acb6",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_18_0_0.wav",
+  "file": "dvor_22_0_0.wav",
   "text": "И в рацию:",
   "dur": 1.31,
-  "price": 0.06
+  "price": 0.06,
+  "rekeyed_from": "dvor_18_0"
  },
- "dvor_18_1": {
+ "dvor_22_1": {
   "sha": "6d92800fe2c74acb",
   "role": "milic",
   "voice": "Schedar",
-  "file": "dvor_18_1_0.wav",
+  "file": "dvor_22_1_0.wav",
   "text": "Тут труп, и девушка ещё дышит. Срочно врача",
   "dur": 3.97,
-  "price": 0.25
+  "price": 0.25,
+  "rekeyed_from": "dvor_18_1"
  },
  "koridor_00_0": {
   "sha": "bf83638771afd464",
@@ -1267,15 +1269,6 @@
   "text": "Она стояла в коридоре и решала.",
   "dur": 3.45,
   "price": 0.18
- },
- "ostatsya_00_0": {
-  "sha": "b32a7409bc6cf44f",
-  "role": "sveta_narr",
-  "voice": "Despina",
-  "file": "ostatsya_00_0_0.wav",
-  "text": "Я пошла в свет.",
-  "dur": 2.89,
-  "price": 0.09
  },
  "ostatsya_01_0": {
   "sha": "360feade5b7e6b5a",
@@ -2258,14 +2251,15 @@
   "dur": 17.11,
   "price": 0.99
  },
- "ostatsya_78_0": {
+ "ostatsya_81_0": {
   "sha": "e606838834691dec",
   "role": "sveta_narr",
   "voice": "Despina",
-  "file": "ostatsya_78_0_0.wav",
+  "file": "ostatsya_81_0_0.wav",
   "text": "Мне часто говорят, что я сильная. Я не сильная. Мне просто было куда возвращаться.",
   "dur": 7.16,
-  "price": 0.47
+  "price": 0.47,
+  "rekeyed_from": "ostatsya_78_0"
  },
  "uiti_00_0": {
   "sha": "f1effafaab69bf2b",
@@ -2275,15 +2269,6 @@
   "text": "Она поднялась. Так мне потом сказали: поднялась, и всё.",
   "dur": 4.88,
   "price": 0.32
- },
- "uiti_01_0": {
-  "sha": "ada2e3cc886b232e",
-  "role": "kostya_narr",
-  "voice": "Charon",
-  "file": "uiti_01_0_0.wav",
-  "text": "Я не знаю, что она видела там, в конце коридора. Я знаю только, что она выбрала уйти, и что в тот день во дворе стало на двоих мёртвых больше.",
-  "dur": 10.8,
-  "price": 0.81
  },
  "uiti_02_0": {
   "sha": "4425df76ce28bc52",

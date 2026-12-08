@@ -27,6 +27,7 @@ import json
 import hashlib
 import os
 import re
+import subprocess
 import sys
 
 from PIL import Image
@@ -48,6 +49,13 @@ VO_PLAN = os.path.join(ROOT, 'data', 'vo_plan.json')
 VO_MAN = os.path.join(ROOT, '_vo', 'manifest.json')
 VO_MP3 = os.path.join(ROOT, '_vo', 'mp3')
 VOAUD = os.path.join(AUD, 'vo')
+# Глухо, как через дверь: правка 11 — голоса в коридоре «Свет в конце».
+# Фильтр применяется к сегментам узла при сборке, кэш — _vo/mp3_fx/<узел>/.
+MUFFLE = {'koridor': 'lowpass=f=3400,volume=-10dB'}
+VO_FX = os.path.join(ROOT, '_vo', 'mp3_fx')
+FFMPEG = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(HERE))),
+                      '.probe', '.lib', 'imageio_ffmpeg', 'binaries',
+                      'ffmpeg-linux-x86_64-v7.0.2')
 # Тизер сборника: принят Иваном 2026-12-03 («Да, норм, цепляет, вставляй»).
 # В репо едет готовый файл (out/ в .gitignore), кнопка «Тизер» живёт по D.avm.
 # У каждой папки сборки свой тизер: нет файла — кнопки скрыты (движок прячет их по пустому avm).
@@ -348,6 +356,30 @@ def _md5(path):
     return h.hexdigest()
 
 
+def _muffled(src, node, chain):
+    """Тот же файл, прогнанный через фильтр узла; кэш по размеру и mtime исходника.
+
+    Без кэша сборка перекодировала бы один и тот же сегмент каждый раз
+    и не могла бы сравнить результат с исходником по md5.
+    """
+    d = os.path.join(VO_FX, node)
+    os.makedirs(d, exist_ok=True)
+    dst = os.path.join(d, os.path.basename(src))
+    stamp = dst + '.src'
+    sig = '%d:%d' % (os.path.getsize(src), int(os.path.getmtime(src)))
+    if os.path.exists(dst) and os.path.exists(stamp):
+        if open(stamp, encoding='utf-8').read().strip() == sig:
+            return dst
+    r = subprocess.run([FFMPEG, '-y', '-i', src, '-af', chain,
+                        '-ar', '44100', '-ac', '1', '-b:a', '96k', dst],
+                       capture_output=True, text=True)
+    if r.returncode != 0:
+        raise RuntimeError('ffmpeg (muffle): ' + r.stderr[-300:])
+    with open(stamp, 'w', encoding='utf-8') as fh:
+        fh.write(sig)
+    return dst
+
+
 def ensure_vo():
     """data/vo_plan.json + _vo/manifest.json + _vo/mp3 -> {(узел, стр): (vo, vwho)}.
 
@@ -373,6 +405,8 @@ def ensure_vo():
                 break
             dst = os.path.join(VOAUD, key + '.mp3')
             src = os.path.join(VO_MP3, os.path.splitext(m['file'])[0] + '.mp3')
+            if rec['node'] in MUFFLE and os.path.exists(src):
+                src = _muffled(src, rec['node'], MUFFLE[rec['node']])
             if os.path.exists(src):
                 # Сравнивать по содержимому, а не по mtime: mtimе-проверка
                 # пропускала подмену файла старой раскладкой (2026-12-05,
