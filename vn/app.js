@@ -1938,6 +1938,17 @@
     else if (nd && nd.t === "title") { enterTitle(); }
     else { enterEnd(); }
     if (qp.get("credits") === "1") openCredits();   // ?node=99&credits=1 — снимок титров
+    // В этом режиме кнопки «Начать» нет, а браузер не даёт звук без действия
+    // человека — первый тап/клик по странице включает музыку (2026-12-08).
+    if (music.src && musicOn) {
+      music.play().catch(() => {
+        const kick = () => {
+          document.removeEventListener("pointerdown", kick);
+          if (musicOn) music.play().catch(() => {});
+        };
+        document.addEventListener("pointerdown", kick);
+      });
+    }
   }
   if (qp.get("toc") === "1") tocOpen();             // ?toc=1 — снимок оглавления без клика
 })();
