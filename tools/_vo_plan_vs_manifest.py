@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Сверка data/vo_plan.json с _vo/manifest.json: у какого сегмента в манифесте
-лежит не тот текст (тогда играет чужая фраза — озвучка «съехала»)."""
+лежит не тот текст (тогда играет чужая фраза — озвучка «съехала»).
+
+    python3 tools/_vo_plan_vs_manifest.py       # история 1 (vn)
+    python3 tools/_vo_plan_vs_manifest.py vn2   # история 2
+"""
 import json
 import os
 import re
@@ -16,10 +20,12 @@ def norm(s):
 
 
 def main():
-    man_path = os.path.join(ROOT, '_vo', 'manifest.json')
-    if len(sys.argv) > 1:
-        man_path = os.path.join(ROOT, '_vo', sys.argv[1])
-    plan = json.load(open(os.path.join(ROOT, 'data', 'vo_plan.json'), encoding='utf-8'))
+    story = sys.argv[1] if len(sys.argv) > 1 else 'vn'
+    plan_path = os.path.join(ROOT, 'data',
+                             'vo_plan.json' if story == 'vn' else 'vo_plan_%s.json' % story)
+    man_path = os.path.join(ROOT, '_vo',
+                            'manifest.json' if story == 'vn' else 'manifest_%s.json' % story)
+    plan = json.load(open(plan_path, encoding='utf-8'))
     man = json.load(open(man_path, encoding='utf-8'))
     bad = 0
     used = set()

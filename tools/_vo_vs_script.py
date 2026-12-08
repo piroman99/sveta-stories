@@ -19,8 +19,10 @@ def norm(s):
 
 def main():
     script = os.path.join(ROOT, sys.argv[1] if len(sys.argv) > 1 else 'assets/script.txt')
+    story = sys.argv[2] if len(sys.argv) > 2 else 'vn'
     nodes, music, meta = parse_script(script)
-    plan = json.load(open(os.path.join(ROOT, 'data', 'vo_plan.json'), encoding='utf-8'))
+    plan_name = 'vo_plan.json' if story == 'vn' else 'vo_plan_%s.json' % story
+    plan = json.load(open(os.path.join(ROOT, 'data', plan_name), encoding='utf-8'))
     pages = {}
     for n in nodes:
         for i, p in enumerate(n['pages']):
