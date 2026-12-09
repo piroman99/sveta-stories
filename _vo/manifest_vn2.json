@@ -80,6 +80,15 @@
   "dur": 1.72,
   "price": 0.08
  },
+ "chetverg_05_1": {
+  "sha": "7fd478241c5b5d72",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "chetverg_05_1_0.wav",
+  "text": "Я заеду в половине третьего",
+  "dur": 3.74,
+  "price": 0.08
+ },
  "chetverg_05_2": {
   "sha": "0be7d3a5da9e4946",
   "role": "narr",
@@ -989,205 +998,297 @@
   "dur": 7.19,
   "price": 0.49
  },
- "dvor_06_0": {
+ "dvor_02_0": {
+  "sha": "57fb3f86e846faee",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_02_0_0.wav",
+  "text": "Он не заглушил мотор и не вышел сразу. Сидел, положив руки на руль, и смотрел, как в свете фар идёт снег.",
+  "dur": 10.5,
+  "price": 0.3
+ },
+ "dvor_03_0": {
+  "sha": "6eb6e7e6c0a3b111",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "dvor_03_0_0.wav",
+  "text": "Что я скажу маме?",
+  "dur": 1.15,
+  "price": 0.05
+ },
+ "dvor_03_2": {
+  "sha": "6616ad7eebb01c39",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "dvor_03_2_0.wav",
+  "text": "Правду. Что я тебя люблю и что мне тридцать один",
+  "dur": 4.41,
+  "price": 0.14
+ },
+ "dvor_03_3": {
+  "sha": "0a81408af58cee66",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "dvor_03_3_0.wav",
+  "text": "Она спросит, чем ты живёшь",
+  "dur": 2.72,
+  "price": 0.08
+ },
+ "dvor_03_4": {
+  "sha": "568f461ec4df0dec",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "dvor_03_4_0.wav",
+  "text": "Скажи: делом и тобой",
+  "dur": 2.57,
+  "price": 0.06
+ },
+ "dvor_04_1": {
+  "sha": "1cd43c04c769260d",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "dvor_04_1_0.wav",
+  "text": "Она будет спрашивать про возраст. Скажи как есть",
+  "dur": 3.85,
+  "price": 0.14
+ },
+ "dvor_04_2": {
+  "sha": "98f4a559afe23fc8",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "dvor_04_2_0.wav",
+  "text": "Она скажет, что ты старше её",
+  "dur": 1.82,
+  "price": 0.08
+ },
+ "dvor_04_3": {
+  "sha": "b11363d99b0a6599",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "dvor_04_3_0.wav",
+  "text": "Я и есть старше",
+  "dur": 1.45,
+  "price": 0.05
+ },
+ "dvor_12_0": {
   "sha": "f65660432bb4c30f",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_06_0_0.wav",
+  "file": "dvor_12_0_0.wav",
   "text": "Он вышел первым и обошёл машину, чтобы придержать ей дверь. Часы с браслетом блеснули.",
   "dur": 6.64,
   "price": 0.49,
-  "rekeyed_from": "dvor_02_0"
+  "rekeyed_from": "dvor_06_0"
  },
- "dvor_07_0": {
+ "dvor_13_0": {
   "sha": "0a2bda0811e54c27",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_07_0_0.wav",
+  "file": "dvor_13_0_0.wav",
   "text": "Три выстрела прозвучали буднично, без эха: два в него, один в неё.",
   "dur": 6.91,
   "price": 0.38,
-  "rekeyed_from": "dvor_03_0"
+  "rekeyed_from": "dvor_07_0"
  },
- "dvor_08_0": {
+ "dvor_14_0": {
   "sha": "b5cd798019f9cbea",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_08_0_0.wav",
+  "file": "dvor_14_0_0.wav",
   "text": "Пахло сразу всем: кислым порохом, сухим, как спичечный коробок, только гуще и злее; потом кровью, тёплой и солёной, и она была горячее всего вокруг, и от этого было страшнее, чем от выстрелов.",
   "dur": 16.65,
   "price": 1.09,
-  "rekeyed_from": "dvor_04_0"
+  "rekeyed_from": "dvor_08_0"
  },
- "dvor_09_0": {
+ "dvor_15_0": {
   "sha": "7514961d2369b5a1",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_09_0_0.wav",
+  "file": "dvor_15_0_0.wav",
   "text": "Ещё пахло мокрым сукном пальто, снегом на асфальте, чужим одеколоном с бензином из выхлопной. И кожей сиденья, нагретой за дорогу, этот запах остался дольше всех.",
   "dur": 15.11,
   "price": 0.92,
-  "rekeyed_from": "dvor_05_0"
+  "rekeyed_from": "dvor_09_0"
  },
- "dvor_10_0": {
+ "dvor_16_0": {
   "sha": "0301e73a2ca146bb",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_10_0_0.wav",
+  "file": "dvor_16_0_0.wav",
   "text": "Запах пороха и кровь, кто это помнит, не спутает ни с чем. Остальное помнит только она, и помнить это ей теперь незачем.",
   "dur": 10.4,
   "price": 0.68,
-  "rekeyed_from": "dvor_06_0"
+  "rekeyed_from": "dvor_10_0"
  },
- "dvor_11_0": {
+ "dvor_17_0": {
   "sha": "b22eb89e76c9e8aa",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_11_0_0.wav",
+  "file": "dvor_17_0_0.wav",
   "text": "Четвёртый не случился. Щелчок, и тишина. Пистолет он опустил не сразу: постоял, посмотрел, как они лежат.",
   "dur": 11.29,
   "price": 0.6,
-  "rekeyed_from": "dvor_07_0"
+  "rekeyed_from": "dvor_11_0"
  },
- "dvor_12_0": {
+ "dvor_18_0": {
   "sha": "ddbdaba44e68cc83",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_12_0_0.wav",
+  "file": "dvor_18_0_0.wav",
   "text": "Стрелявший был не мальчик: пальто, шапка, спокойные руки. Такие учились делу ещё в Союзе, а теперь работали за конверты.",
   "dur": 10.66,
   "price": 0.68,
-  "rekeyed_from": "dvor_08_0"
+  "rekeyed_from": "dvor_12_0"
  },
- "dvor_13_0": {
+ "dvor_19_0": {
   "sha": "e8c581bea648f75f",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_13_0_0.wav",
+  "file": "dvor_19_0_0.wav",
   "text": "И тут же из-за угла ударила сирена. Он выругался сквозь зубы, сунул пистолет под пальто и побежал, уже не торопясь, а быстро.",
   "dur": 11.5,
   "price": 0.71,
-  "rekeyed_from": "dvor_09_0"
+  "rekeyed_from": "dvor_13_0"
  },
- "dvor_14_0": {
+ "dvor_20_0": {
   "sha": "8f4b5d8d9dae7370",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_14_0_0.wav",
+  "file": "dvor_20_0_0.wav",
   "text": "Его ждали. Из другого конца двора выскочила машина с мигалкой и перекрыла выезд, и снег под ней стал синим, потом красным.",
   "dur": 11.71,
   "price": 0.7,
-  "rekeyed_from": "dvor_10_0"
+  "rekeyed_from": "dvor_14_0"
  },
- "dvor_15_0": {
+ "dvor_21_0": {
   "sha": "37d87c5a01c228a6",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_15_0_0.wav",
+  "file": "dvor_21_0_0.wav",
   "text": "Дальше она смотрела сверху. Так бывает во сне: видишь себя и не узнаёшь.",
   "dur": 7.32,
   "price": 0.41,
-  "rekeyed_from": "dvor_11_0"
+  "rekeyed_from": "dvor_15_0"
  },
- "dvor_16_0": {
+ "dvor_22_0": {
   "sha": "553c1f08af0f35bb",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_16_0_0.wav",
+  "file": "dvor_22_0_0.wav",
   "text": "Машина, открытая дверь, она сама на асфальте, он рядом. Снег ложился и на неё тоже.",
   "dur": 8.57,
   "price": 0.47,
-  "rekeyed_from": "dvor_12_0"
+  "rekeyed_from": "dvor_16_0"
  },
- "dvor_17_0": {
+ "dvor_23_0": {
   "sha": "27729562e6f1d8f0",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_17_0_0.wav",
+  "file": "dvor_23_0_0.wav",
   "text": "Аркадий уже не дышал. Глаза были открыты и ничего не держали, как стекло, в котором нет отражения.",
   "dur": 7.94,
   "price": 0.56,
-  "rekeyed_from": "dvor_13_0"
+  "rekeyed_from": "dvor_17_0"
  },
- "dvor_18_0": {
+ "dvor_24_0": {
   "sha": "7fb9831190ffd751",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_18_0_0.wav",
+  "file": "dvor_24_0_0.wav",
   "text": "А она не хотела уходить. Тело не хотело: лежало и держалось за этот двор, за асфальт, за чужое пальто в снегу.",
   "dur": 10.71,
   "price": 0.63,
-  "rekeyed_from": "dvor_14_0"
+  "rekeyed_from": "dvor_18_0"
  },
- "dvor_19_0": {
+ "dvor_25_0": {
   "sha": "631add33350823cb",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_19_0_0.wav",
+  "file": "dvor_25_0_0.wav",
   "text": "Милиционер присел на корточки, посветил фонарём и сказал негромко, никому:",
   "dur": 7.32,
   "price": 0.42,
-  "rekeyed_from": "dvor_15_0"
+  "rekeyed_from": "dvor_19_0"
  },
- "dvor_19_1": {
+ "dvor_25_1": {
   "sha": "3f62d4a7e82dc691",
   "role": "milic",
   "voice": "Schedar",
-  "file": "dvor_19_1_0.wav",
+  "file": "dvor_25_1_0.wav",
   "text": "Аркадий Александрович...",
   "dur": 1.29,
   "price": 0.14,
-  "rekeyed_from": "dvor_15_1"
+  "rekeyed_from": "dvor_19_1"
  },
- "dvor_19_2": {
+ "dvor_25_2": {
   "sha": "c95041caa58c7f6a",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_19_2_0.wav",
+  "file": "dvor_25_2_0.wav",
   "text": "и дальше уже молча, потому что имя было всё, что он мог сказать.",
   "dur": 5.47,
   "price": 0.37,
-  "rekeyed_from": "dvor_15_2"
+  "rekeyed_from": "dvor_19_2"
  },
- "dvor_21_0": {
+ "dvor_26_0": {
+  "sha": "99f80453d78d58b4",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_26_0_0.wav",
+  "text": "Он узнал его сразу. Тот же человек, что вечером говорил с ним у клуба:",
+  "dur": 4.93,
+  "price": 0.2,
+  "rekeyed_from": "dvor_20_0"
+ },
+ "dvor_26_1": {
+  "sha": "d7c0be673d6bc7e7",
+  "role": "milic",
+  "voice": "Schedar",
+  "file": "dvor_26_1_0.wav",
+  "text": "А я думал, вы в отъезде",
+  "dur": 1.86,
+  "price": 0.07,
+  "rekeyed_from": "dvor_20_1"
+ },
+ "dvor_27_0": {
   "sha": "06045f759ca6007c",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_21_0_0.wav",
+  "file": "dvor_27_0_0.wav",
   "text": "Потом поднял голову:",
   "dur": 1.78,
   "price": 0.12,
-  "rekeyed_from": "dvor_17_0"
+  "rekeyed_from": "dvor_21_0"
  },
- "dvor_21_1": {
+ "dvor_27_1": {
   "sha": "0c79497e88733ec7",
   "role": "milic",
   "voice": "Schedar",
-  "file": "dvor_21_1_0.wav",
+  "file": "dvor_27_1_0.wav",
   "text": "А это кто?",
   "dur": 0.96,
   "price": 0.06,
-  "rekeyed_from": "dvor_17_1"
+  "rekeyed_from": "dvor_21_1"
  },
- "dvor_22_0": {
+ "dvor_28_0": {
   "sha": "066c66266244acb6",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_22_0_0.wav",
+  "file": "dvor_28_0_0.wav",
   "text": "И в рацию:",
   "dur": 1.39,
   "price": 0.06,
-  "rekeyed_from": "dvor_18_0"
+  "rekeyed_from": "dvor_22_0"
  },
- "dvor_22_1": {
+ "dvor_28_1": {
   "sha": "6d92800fe2c74acb",
   "role": "milic",
   "voice": "Schedar",
-  "file": "dvor_22_1_0.wav",
+  "file": "dvor_28_1_0.wav",
   "text": "Тут труп, и девушка ещё дышит. Срочно врача",
   "dur": 3.97,
   "price": 0.25,
-  "rekeyed_from": "dvor_18_1"
+  "rekeyed_from": "dvor_22_1"
  },
  "koridor_00_0": {
   "sha": "bf83638771afd464",
@@ -1269,6 +1370,15 @@
   "text": "Она стояла в коридоре и решала.",
   "dur": 3.45,
   "price": 0.18
+ },
+ "ostatsya_00_0": {
+  "sha": "829eb1e45f638678",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_00_0_0.wav",
+  "text": "Я не пошла в свет.",
+  "dur": 1.65,
+  "price": 0.06
  },
  "ostatsya_01_0": {
   "sha": "360feade5b7e6b5a",
@@ -2251,6 +2361,33 @@
   "dur": 17.11,
   "price": 0.99
  },
+ "ostatsya_78_0": {
+  "sha": "fe84c51141d0e7f6",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_78_0_0.wav",
+  "text": "Сначала он ездил на отцовской шестёрке. Потом взял свою, старую, но ухоженную: мыл её во дворе и разговаривал с ней, как с живой.",
+  "dur": 13.42,
+  "price": 0.37
+ },
+ "ostatsya_79_0": {
+  "sha": "7867a28b00be4c7c",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_79_0_0.wav",
+  "text": "А года через три появилась другая, большая и японская. На заднем стекле у неё был жёлтый ромб с двумя детскими фигурками, ребёнок в машине. Костя вёз нас с сыном на дачу и вёл так спокойно, что я засыпала на заднем сиденье: впервые за много лет мне не надо было следить за дорогой.",
+  "dur": 28.89,
+  "price": 0.8
+ },
+ "ostatsya_80_0": {
+  "sha": "3c235c43a7173855",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_80_0_0.wav",
+  "text": "Я тоже сдала на права. Не из любви к машинам, а чтобы успевать везде самой и никого не ждать. Взяла серый Пежо, маленький, скучный, из тех, что женщины берут, чтобы не думать о машине. Парковалась я плохо, ездила медленно и была этому рада.",
+  "dur": 22.92,
+  "price": 0.68
+ },
  "ostatsya_81_0": {
   "sha": "e606838834691dec",
   "role": "sveta_narr",
@@ -2261,6 +2398,69 @@
   "price": 0.47,
   "rekeyed_from": "ostatsya_78_0"
  },
+ "ostatsya_82_0": {
+  "sha": "10cb8eff3a312bd6",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_82_0_0.wav",
+  "text": "И было зачем.",
+  "dur": 1.1,
+  "price": 0.04
+ },
+ "ostatsya_83_0": {
+  "sha": "65d4f75f4bd4794f",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_83_0_0.wav",
+  "text": "Куда, я знала всегда: мама, комната, стол у окна, чашка на столе. Зачем, узнала в середине июля, когда он закричал раньше, чем я успела испугаться.",
+  "dur": 16.21,
+  "price": 0.42
+ },
+ "ostatsya_84_0": {
+  "sha": "f47b0744ab705ff1",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_84_0_0.wav",
+  "text": "Я часто думала потом, правильно ли я тогда выбрала. Не в коридоре, там я не выбирала, там просто не смогла уйти. А раньше: когда пошла в клуб, когда села в его машину, когда сказала",
+  "dur": 19.73,
+  "price": 0.52
+ },
+ "ostatsya_84_1": {
+  "sha": "81c9dad1020aa04e",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "ostatsya_84_1_0.wav",
+  "text": "да",
+  "dur": 0.45,
+  "price": 0.01
+ },
+ "ostatsya_85_0": {
+  "sha": "ca2f5655a91b802e",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_85_0_0.wav",
+  "text": "Если бы я тогда осталась в свете, всё было бы короче. И ничего бы не было: ни сына, ни этих лет, ни седых волос, которые я теперь закрашиваю.",
+  "dur": 16.29,
+  "price": 0.4
+ },
+ "ostatsya_86_0": {
+  "sha": "14950d296f9e312d",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_86_0_0.wav",
+  "text": "Я не скажу, что всё было к лучшему. Не всё. Но всё, что было, было не зря: и клуб, и конверты, и страх, и четыре недели в темноте.",
+  "dur": 15.64,
+  "price": 0.37
+ },
+ "ostatsya_87_0": {
+  "sha": "6aa93f546878cb76",
+  "role": "sveta_narr",
+  "voice": "Despina",
+  "file": "ostatsya_87_0_0.wav",
+  "text": "Я правильно выбрала. Не потому, что дальше было легко, а потому, что дальше было.",
+  "dur": 7.36,
+  "price": 0.23
+ },
  "uiti_00_0": {
   "sha": "f1effafaab69bf2b",
   "role": "kostya_narr",
@@ -2269,6 +2469,15 @@
   "text": "Она поднялась. Так мне потом сказали: поднялась, и всё.",
   "dur": 4.88,
   "price": 0.32
+ },
+ "uiti_01_0": {
+  "sha": "d4239909657e343a",
+  "role": "kostya_narr",
+  "voice": "Charon",
+  "file": "uiti_01_0_0.wav",
+  "text": "Я не знаю, что она видела там, в конце коридора. Я знаю только, что она выбрала уйти, и что в тот день в Москве стало на двоих мёртвых больше.",
+  "dur": 12.04,
+  "price": 0.41
  },
  "uiti_02_0": {
   "sha": "4425df76ce28bc52",
@@ -2522,238 +2731,157 @@
   "dur": 3.61,
   "price": 0.18
  },
- "chetverg_05_1": {
-  "sha": "7fd478241c5b5d72",
-  "role": "kostya",
-  "voice": "Charon",
-  "file": "chetverg_05_1_0.wav",
-  "text": "Я заеду в половине третьего",
-  "dur": 3.74,
-  "price": 0.08
- },
- "dvor_02_0": {
-  "sha": "57fb3f86e846faee",
-  "role": "narr",
-  "voice": "Iapetus",
-  "file": "dvor_02_0_0.wav",
-  "text": "Он не заглушил мотор и не вышел сразу. Сидел, положив руки на руль, и смотрел, как в свете фар идёт снег.",
-  "dur": 10.5,
-  "price": 0.3
- },
- "dvor_03_0": {
-  "sha": "6eb6e7e6c0a3b111",
-  "role": "sveta",
-  "voice": "Despina",
-  "file": "dvor_03_0_0.wav",
-  "text": "Что я скажу маме?",
-  "dur": 1.15,
-  "price": 0.05
- },
  "dvor_03_1": {
-  "sha": "7993138461f6dd26",
+  "sha": "6b0e4d4f71b3f29e",
   "role": "narr",
   "voice": "Iapetus",
   "file": "dvor_03_1_0.wav",
-  "text": "спросила я.",
-  "dur": 0.92,
+  "text": "спросила она.",
+  "dur": 0.81,
   "price": 0.04
  },
- "dvor_03_2": {
-  "sha": "6616ad7eebb01c39",
-  "role": "ark",
-  "voice": "Alnilam",
-  "file": "dvor_03_2_0.wav",
-  "text": "Правду. Что я тебя люблю и что мне тридцать один",
-  "dur": 4.41,
-  "price": 0.14
- },
- "dvor_03_3": {
-  "sha": "0a81408af58cee66",
-  "role": "sveta",
-  "voice": "Despina",
-  "file": "dvor_03_3_0.wav",
-  "text": "Она спросит, чем ты живёшь",
-  "dur": 2.72,
-  "price": 0.08
- },
- "dvor_03_4": {
-  "sha": "568f461ec4df0dec",
-  "role": "ark",
-  "voice": "Alnilam",
-  "file": "dvor_03_4_0.wav",
-  "text": "Скажи: делом и тобой",
-  "dur": 2.57,
-  "price": 0.06
- },
  "dvor_04_0": {
-  "sha": "b1747897454d3ba7",
+  "sha": "5f2e1bfff4a79344",
   "role": "narr",
   "voice": "Iapetus",
   "file": "dvor_04_0_0.wav",
-  "text": "Он взял мою руку, просто, как берут своё, и держал, пока говорил:",
-  "dur": 6.23,
+  "text": "Он взял её руку, просто, как берут своё, и держал, пока говорил:",
+  "dur": 5.39,
   "price": 0.19
  },
- "dvor_04_1": {
-  "sha": "1cd43c04c769260d",
-  "role": "ark",
-  "voice": "Alnilam",
-  "file": "dvor_04_1_0.wav",
-  "text": "Она будет спрашивать про возраст. Скажи как есть",
-  "dur": 3.85,
-  "price": 0.14
- },
- "dvor_04_2": {
-  "sha": "98f4a559afe23fc8",
-  "role": "sveta",
-  "voice": "Despina",
-  "file": "dvor_04_2_0.wav",
-  "text": "Она скажет, что ты старше её",
-  "dur": 1.82,
-  "price": 0.08
- },
- "dvor_04_3": {
-  "sha": "b11363d99b0a6599",
-  "role": "ark",
-  "voice": "Alnilam",
-  "file": "dvor_04_3_0.wav",
-  "text": "Я и есть старше",
-  "dur": 1.45,
-  "price": 0.05
- },
  "dvor_05_0": {
-  "sha": "8c4feb7951abe20c",
+  "sha": "0415a059036561a7",
   "role": "narr",
   "voice": "Iapetus",
   "file": "dvor_05_0_0.wav",
-  "text": "Потом повернулся и поцеловал меня, не спеша, будто впереди была целая жизнь, а не разговор с моей мамой. От него пахло морозом и немного бензином.",
-  "dur": 12.98,
-  "price": 0.42
+  "text": "В свете фар, у самого подъезда, стоял человек. Не шёл, не курил, не топтался на месте, стоял и смотрел на машину.",
+  "dur": 12.86,
+  "price": 0.32
  },
- "dvor_20_0": {
-  "sha": "99f80453d78d58b4",
+ "dvor_06_0": {
+  "sha": "6fcdf6388a352bdc",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_20_0_0.wav",
-  "text": "Он узнал его сразу. Тот же человек, что вечером говорил с ним у клуба:",
-  "dur": 4.93,
-  "price": 0.2
+  "file": "dvor_06_0_0.wav",
+  "text": "Она хотела сказать: вон там кто-то. Сказала другое:",
+  "dur": 4.39,
+  "price": 0.15
  },
- "dvor_20_1": {
-  "sha": "d7c0be673d6bc7e7",
-  "role": "milic",
-  "voice": "Schedar",
-  "file": "dvor_20_1_0.wav",
-  "text": "А я думал, вы в отъезде",
-  "dur": 1.86,
-  "price": 0.07
- },
- "ostatsya_00_0": {
-  "sha": "829eb1e45f638678",
-  "role": "sveta_narr",
-  "voice": "Despina",
-  "file": "ostatsya_00_0_0.wav",
-  "text": "Я не пошла в свет.",
-  "dur": 1.65,
-  "price": 0.06
- },
- "ostatsya_78_0": {
-  "sha": "fe84c51141d0e7f6",
-  "role": "sveta_narr",
-  "voice": "Despina",
-  "file": "ostatsya_78_0_0.wav",
-  "text": "Сначала он ездил на отцовской шестёрке. Потом взял свою, старую, но ухоженную: мыл её во дворе и разговаривал с ней, как с живой.",
-  "dur": 13.42,
-  "price": 0.37
- },
- "ostatsya_79_0": {
-  "sha": "7867a28b00be4c7c",
-  "role": "sveta_narr",
-  "voice": "Despina",
-  "file": "ostatsya_79_0_0.wav",
-  "text": "А года через три появилась другая, большая и японская. На заднем стекле у неё был жёлтый ромб с двумя детскими фигурками, ребёнок в машине. Костя вёз нас с сыном на дачу и вёл так спокойно, что я засыпала на заднем сиденье: впервые за много лет мне не надо было следить за дорогой.",
-  "dur": 28.89,
-  "price": 0.8
- },
- "ostatsya_80_0": {
-  "sha": "3c235c43a7173855",
-  "role": "sveta_narr",
-  "voice": "Despina",
-  "file": "ostatsya_80_0_0.wav",
-  "text": "Я тоже сдала на права. Не из любви к машинам, а чтобы успевать везде самой и никого не ждать. Взяла серый Пежо, маленький, скучный, из тех, что женщины берут, чтобы не думать о машине. Парковалась я плохо, ездила медленно и была этому рада.",
-  "dur": 22.92,
-  "price": 0.68
- },
- "ostatsya_82_0": {
-  "sha": "10cb8eff3a312bd6",
-  "role": "sveta_narr",
-  "voice": "Despina",
-  "file": "ostatsya_82_0_0.wav",
-  "text": "И было зачем.",
-  "dur": 1.1,
-  "price": 0.04
- },
- "ostatsya_83_0": {
-  "sha": "65d4f75f4bd4794f",
-  "role": "sveta_narr",
-  "voice": "Despina",
-  "file": "ostatsya_83_0_0.wav",
-  "text": "Куда, я знала всегда: мама, комната, стол у окна, чашка на столе. Зачем, узнала в середине июля, когда он закричал раньше, чем я успела испугаться.",
-  "dur": 16.21,
-  "price": 0.42
- },
- "ostatsya_84_0": {
-  "sha": "f47b0744ab705ff1",
-  "role": "sveta_narr",
-  "voice": "Despina",
-  "file": "ostatsya_84_0_0.wav",
-  "text": "Я часто думала потом, правильно ли я тогда выбрала. Не в коридоре, там я не выбирала, там просто не смогла уйти. А раньше: когда пошла в клуб, когда села в его машину, когда сказала",
-  "dur": 19.73,
-  "price": 0.52
- },
- "ostatsya_84_1": {
-  "sha": "81c9dad1020aa04e",
+ "dvor_06_1": {
+  "sha": "1a628a049cd592ae",
   "role": "sveta",
   "voice": "Despina",
-  "file": "ostatsya_84_1_0.wav",
-  "text": "да",
-  "dur": 0.45,
-  "price": 0.01
+  "file": "dvor_06_1_0.wav",
+  "text": "Нас, кажется, ждут",
+  "dur": 1.51,
+  "price": 0.06
  },
- "ostatsya_85_0": {
-  "sha": "ca2f5655a91b802e",
-  "role": "sveta_narr",
+ "dvor_07_0": {
+  "sha": "f68ec90e46e6ad51",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "dvor_07_0_0.wav",
+  "text": "Не смотри туда",
+  "dur": 0.99,
+  "price": 0.04
+ },
+ "dvor_07_1": {
+  "sha": "0d92dd20b325b45a",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_07_1_0.wav",
+  "text": "сказал он ровно.",
+  "dur": 1.36,
+  "price": 0.05
+ },
+ "dvor_07_2": {
+  "sha": "feeeda21e08ca2b4",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "dvor_07_2_0.wav",
+  "text": "И когда выйдем, не оборачивайся",
+  "dur": 2.87,
+  "price": 0.09
+ },
+ "dvor_07_3": {
+  "sha": "dc2713361300f2dd",
+  "role": "sveta",
   "voice": "Despina",
-  "file": "ostatsya_85_0_0.wav",
-  "text": "Если бы я тогда осталась в свете, всё было бы короче. И ничего бы не было: ни сына, ни этих лет, ни седых волос, которые я теперь закрашиваю.",
-  "dur": 16.29,
-  "price": 0.4
+  "file": "dvor_07_3_0.wav",
+  "text": "Это к тебе?",
+  "dur": 0.6,
+  "price": 0.04
  },
- "ostatsya_86_0": {
-  "sha": "14950d296f9e312d",
-  "role": "sveta_narr",
+ "dvor_07_4": {
+  "sha": "88912da150c05013",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "dvor_07_4_0.wav",
+  "text": "Ко мне",
+  "dur": 0.59,
+  "price": 0.02
+ },
+ "dvor_07_5": {
+  "sha": "84cc891c9c65f911",
+  "role": "sveta",
   "voice": "Despina",
-  "file": "ostatsya_86_0_0.wav",
-  "text": "Я не скажу, что всё было к лучшему. Не всё. Но всё, что было, было не зря: и клуб, и конверты, и страх, и четыре недели в темноте.",
-  "dur": 15.64,
-  "price": 0.37
+  "file": "dvor_07_5_0.wav",
+  "text": "Кто он?",
+  "dur": 1.06,
+  "price": 0.02
  },
- "ostatsya_87_0": {
-  "sha": "6aa93f546878cb76",
-  "role": "sveta_narr",
-  "voice": "Despina",
-  "file": "ostatsya_87_0_0.wav",
-  "text": "Я правильно выбрала. Не потому, что дальше было легко, а потому, что дальше было.",
-  "dur": 7.36,
-  "price": 0.23
+ "dvor_07_6": {
+  "sha": "1170a219f2df2fba",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "dvor_07_6_0.wav",
+  "text": "Уже никто",
+  "dur": 1.07,
+  "price": 0.03
  },
- "uiti_01_0": {
-  "sha": "d4239909657e343a",
-  "role": "kostya_narr",
-  "voice": "Charon",
-  "file": "uiti_01_0_0.wav",
-  "text": "Я не знаю, что она видела там, в конце коридора. Я знаю только, что она выбрала уйти, и что в тот день в Москве стало на двоих мёртвых больше.",
-  "dur": 12.04,
+ "dvor_08_0": {
+  "sha": "9c70fec5cb3f6b09",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_08_0_0.wav",
+  "text": "Он сказал это спокойно, как говорят про очередь в кассу. И она первый раз за вечер подумала не про маму, а про то, что будет после мамы.",
+  "dur": 10.52,
+  "price": 0.39
+ },
+ "dvor_09_0": {
+  "sha": "f3025ebc92dcaa94",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_09_0_0.wav",
+  "text": "Он взял её руку, ту же, что держал минуту назад, и сжал крепче.",
+  "dur": 5.25,
+  "price": 0.18
+ },
+ "dvor_09_1": {
+  "sha": "8d8b1f0b71d375eb",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "dvor_09_1_0.wav",
+  "text": "Не бойся. Это не про тебя",
+  "dur": 2.16,
+  "price": 0.08
+ },
+ "dvor_10_0": {
+  "sha": "9acd876c3e58d43b",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_10_0_0.wav",
+  "text": "Потом повернулся и поцеловал её, не спеша, будто впереди была целая жизнь, а не разговор с её мамой. От него пахло морозом и немного бензином.",
+  "dur": 12.53,
   "price": 0.41
+ },
+ "dvor_11_0": {
+  "sha": "94ee12240f1cdbe2",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_11_0_0.wav",
+  "text": "Когда он открыл дверь, человека у подъезда уже не было. Двор был пустой: снег, свет фар по стене, три окна из пятидесяти.",
+  "dur": 10.33,
+  "price": 0.35
  }
 }
