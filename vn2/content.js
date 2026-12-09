@@ -690,7 +690,7 @@ window.VN = {
     },
     {
      "tx": "Машина встала у бордюра, двигатель работал на холостых. Горело три из пятидесяти окон.",
-     "bg": "img/n03_yard_merc_snow.webp",
+     "bg": "img/n04d_yard_car_closed.webp",
      "vo": "audio/vo/dvor_01_0.mp3",
      "vwho": "narr"
     },
@@ -736,13 +736,13 @@ window.VN = {
     },
     {
      "tx": "В свете фар, у самого подъезда, стоял человек. Не шёл, не курил, не топтался на месте — стоял и смотрел на машину.",
-     "bg": "img/n03_yard_merc_snow.webp",
+     "bg": "img/n04d_yard_car_closed.webp",
      "vo": "audio/vo/dvor_05_0.mp3",
      "vwho": "narr"
     },
     {
      "tx": "Она хотела сказать: вон там кто-то. Сказала другое: «Нас, кажется, ждут».",
-     "bg": "img/n03_yard_merc_snow.webp",
+     "bg": "img/n04d_yard_car_closed.webp",
      "vo": [
       "audio/vo/dvor_06_0.mp3",
       "audio/vo/dvor_06_1.mp3"
@@ -754,7 +754,7 @@ window.VN = {
     },
     {
      "tx": "«Не смотри туда, — сказал он ровно. — И когда выйдем, не оборачивайся». — «Это к тебе?» — «Ко мне». — «Кто он?» — «Уже никто».",
-     "bg": "img/n03_yard_merc_snow.webp",
+     "bg": "img/n04d_yard_car_closed.webp",
      "vo": [
       "audio/vo/dvor_07_0.mp3",
       "audio/vo/dvor_07_1.mp3",
@@ -776,7 +776,7 @@ window.VN = {
     },
     {
      "tx": "Он сказал это спокойно, как говорят про очередь в кассу. И она первый раз за вечер подумала не про маму, а про то, что будет после мамы.",
-     "bg": "img/n03_yard_merc_snow.webp",
+     "bg": "img/n04d_yard_car_closed.webp",
      "vo": "audio/vo/dvor_08_0.mp3",
      "vwho": "narr"
     },
@@ -800,13 +800,13 @@ window.VN = {
     },
     {
      "tx": "Когда он открыл дверь, человека у подъезда уже не было. Двор был пустой: снег, свет фар по стене, три окна из пятидесяти.",
-     "bg": "img/n03_yard_merc_snow.webp",
+     "bg": "img/n04e_yard_exit_door.webp",
      "vo": "audio/vo/dvor_11_0.mp3",
      "vwho": "narr"
     },
     {
      "tx": "Он вышел первым и обошёл машину, чтобы придержать ей дверь. Часы с браслетом блеснули.",
-     "bg": "img/n03_yard_merc_snow.webp",
+     "bg": "img/n04e_yard_exit_door.webp",
      "vo": "audio/vo/dvor_12_0.mp3",
      "vwho": "narr"
     },
