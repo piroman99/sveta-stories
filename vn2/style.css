@@ -211,10 +211,15 @@ button:active{transform:translateY(1px)}
 /* ---- ОГЛАВЛЕНИЕ (как в книге, запрос Ивана 2026-11-09) ----
    Открывается с заставки рядом с «Начать»/«Тизер». Недойденные главы
    помечены замком и не нажимаются; пройденные — с галочкой. */
-#toc{position:fixed; z-index:24; text-align:left; overflow:hidden;
+#toc{position:fixed; z-index:45; text-align:left; overflow:hidden;
   background:radial-gradient(72% 66% at 50% 26%, #101520 0%, #04060a 100%)}
+/* z-index 45, а не 24: тулбар живёт на 40 и садился ПОВЕРХ панели —
+   крестик закрытия оказывался под кнопками скорости/текста на любом
+   разрешении (нашёл Иван 2026-12-10). Оглавление — модальная панель,
+   пока оно открыто тулбар не нужен: у панели свой крестик и Esc. */
 .toc-inner{width:100%; max-width:min(760px,92vw); height:100%; margin:0 auto;
-  display:flex; flex-direction:column; padding:4vh 0 3vh; box-sizing:border-box}
+  display:flex; flex-direction:column;
+  padding:calc(env(safe-area-inset-top) + 4vh) 0 3vh; box-sizing:border-box}
 .toc-head{display:flex; align-items:center; justify-content:space-between;
   padding:0 4px 10px; border-bottom:1px solid rgba(255,255,255,.10)}
 .toc-ttl{margin:0; font-size:clamp(17px,2.8vmin,25px); letter-spacing:.22em;
