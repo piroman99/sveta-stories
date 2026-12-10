@@ -1046,22 +1046,22 @@
   "price": 0.14
  },
  "dvor_04_2": {
-  "sha": "98f4a559afe23fc8",
+  "sha": "a1a806122517ff93",
   "role": "sveta",
   "voice": "Despina",
   "file": "dvor_04_2_0.wav",
-  "text": "Она скажет, что ты старше её",
-  "dur": 1.82,
-  "price": 0.08
+  "text": "Она скажет, что ты мне в отцы годишься",
+  "dur": 2.43,
+  "price": 0.11
  },
  "dvor_04_3": {
-  "sha": "b11363d99b0a6599",
+  "sha": "e86ec7d3d9f94b69",
   "role": "ark",
   "voice": "Alnilam",
   "file": "dvor_04_3_0.wav",
-  "text": "Я и есть старше",
-  "dur": 1.45,
-  "price": 0.05
+  "text": "Тринадцать лет. Не в отцы",
+  "dur": 2.38,
+  "price": 0.08
  },
  "dvor_05_0": {
   "sha": "0415a059036561a7",
