@@ -21,7 +21,7 @@
   const transEl = $("trans"), transLogo = $("translogo");  // долгий переход + лого
   // тизер: файл и его наличие задаёт content.js (D.avm). Кнопки «▶ Тизер»
   // прячутся, пока тизера нет — никаких чужих роликов и битых ссылок.
-  const AVM = D.avm || "";
+  const AVM = assetUrl(D.avm || "");
 
   const qp = new URLSearchParams(location.search);
   const OVL_OFF = qp.get("ovl") === "0";     // ?ovl=0 — кадр без титр-слоя (для пиксельных проверок)
@@ -273,7 +273,7 @@
     const go = () => { if (started) enterPos(i, true); else beginAt(i); };
     if (PRELOAD_OFF) return go();               // предзагрузка выключена — без ожидания
     plWarm(i);                                   // тянем кадры выбранной главы
-    const want = plUrls(i).filter((u) => !/\.mp3$/.test(u));
+    const want = plUrls(i).filter((u) => !/\.mp3(\?|$)/.test(u));
     plWhen(want, 2500).then(go);                  // ждём кадр не дольше 2.5 с
   }
   // запуск сразу с выбранной страницы (значок и посвящение — только через «Начать»)
@@ -526,15 +526,40 @@
     }
   }
 
+  // голос: blob'ы тоже не держим вечно — 318 файлов ≈ 25 МБ RAM, на телефоне
+  // это лишние сотни мегабайт после перекодировки в память вкладки.
+  // Музыку НЕ трогаем: она играет из своего blob'а, отзыв оборвал бы трек.
+  function plDropAud(url) {
+    if (url.indexOf("audio/vo/") !== 0) return;
+    const b = plAud.get(url);
+    plAud.delete(url);
+    plSeen.delete("audio|" + url);       // можно попросить заново
+    if (b) { try { URL.revokeObjectURL(b); } catch (e) {} }
+  }
+  function plTrimAud() {
+    if (PRELOAD_OFF) return;
+    plAud.forEach((_, url) => { if (!plKeep.has(url)) plDropAud(url); });
+  }
+
   // фоновая догрузка ВСЕХ кадров эпизода — после входа в историю.
   // Замер: 18 картинок / 3.5 МБ на всю новеллу; держать их декодированными
   // нельзя (plTrim выкинет за PL_CAP), но в HTTP-кеше они остаются — листание
   // перестаёт мигать. Приоритет 5: очередь видимого окна всегда впереди.
+  // фоновая догрузка КАДРОВ ТЕКУЩЕЙ ГЛАВЫ — после входа в историю.
+  // Было: перебирались ВСЕ страницы серии (208 стр. = ~39 МБ кадров и голоса,
+  // вместе с ОБОИМИ финалами) — на телефоне это минуты загрузки и трафик за то,
+  // что читатель, может, и не откроет. Теперь только своя глава и только картинки:
+  // голос и музыка тянутся окном вокруг страницы (plWarm). Приоритет 5: очередь
+  // видимого окна всегда впереди.
   let plAllAt = 0;
   function plWarmAll() {
     if (PRELOAD_OFF || plAllAt) return;
     plAllAt = setTimeout(function () {
-      for (let i = 0; i < SCENES.length; i++) plPage(i, 5);
+      const s = SCENES[pos] || SCENES[0];
+      const nd = s && NODES[s.n];
+      const first = nd ? scriptStart[s.n] : 0;
+      const n = nd ? nd.pages.length : 0;
+      for (let i = first; i < first + n; i++) plPage(i, 5, true);
       plAllAt = -1;
     }, 1500);
   }
@@ -550,55 +575,67 @@
       plActive++;
       plRun(t).then(() => {}, () => {}).then(() => { plActive--; plDone++; plStat(); plPump(); });
     }
-    if (!plActive && !plQ.length) plTrim();   // очередь пуста — лишнее отпускаем
+    if (!plActive && !plQ.length) { plTrim(); plTrimAud(); }   // очередь пуста — лишнее отпускаем
   }
 
-  function plPage(i, prio) {
+  function plPage(i, prio, imgOnly) {
     const s = SCENES[i]; if (!s) return;
     const nd = NODES[s.n], pg = nd.pages[s.p];
-    if (s.p === 0) plPush(nd.bg, "img", prio);
-    if (pg.bg) plPush(pg.bg, "img", prio);
+    if (s.p === 0) plPush(assetUrl(nd.bg), "img", prio);
+    if (pg.bg) plPush(assetUrl(pg.bg), "img", prio);
     if (pg.cast) [pg.cast.l, pg.cast.r].forEach((c) => {
       if (!c) return;
       plPush(charUrl(c[0], c[1]), "img", prio);
       plPush(charUrl(c[0], "neutral"), "img", prio);
     });
+    if (imgOnly) return;                  // фоновой догрузке главы звук не нужен
+    // тема музыки этой страницы: тянем заранее, чтобы смена шла без паузы
+    // (раньше все темы качались на заставке — 14 МБ до «Начать»)
+    const mu = pageMusic(s);
+    if (mu && D.music[mu]) plPush(assetUrl(D.music[mu]), "audio", prio + 2);
     voList(pg, nd).forEach((u) => plPush(u, "audio", prio));
   }
   // все url'ы страницы — одним списком (для plPage и для plKeep)
   function plUrls(i) {
     const s = SCENES[i]; if (!s) return [];
     const nd = NODES[s.n], pg = nd.pages[s.p], out = [];
-    if (s.p === 0 && nd.bg) out.push(nd.bg);
-    if (pg.bg) out.push(pg.bg);
-    if (nd.prop && nd.prop.src) out.push(nd.prop.src);
+    if (s.p === 0 && nd.bg) out.push(assetUrl(nd.bg));
+    if (pg.bg) out.push(assetUrl(pg.bg));
+    if (nd.prop && nd.prop.src) out.push(assetUrl(nd.prop.src));
     if (pg.cast) [pg.cast.l, pg.cast.r].forEach((c) => {
       if (!c) return;
       out.push(charUrl(c[0], c[1]));
       out.push(charUrl(c[0], "neutral"));
     });
+    voList(pg, nd).forEach((u) => out.push(u));   // голос — тоже часть «окна»
     return out;
   }
   function plNode(ni, prio) {
     const nd = NODES[ni]; if (!nd || nd.t !== "scene") return;
-    plPush(nd.bg, "img", prio);
+    plPush(assetUrl(nd.bg), "img", prio);
     voList(null, nd).forEach((u) => plPush(u, "audio", prio));
   }
 
   // url значка перехода с версией файла (иначе Pages отдаёт старую картинку из кеша)
-  function transLogoUrl() { return "img/trans_logo.png?v=" + (D.emblemVer || D.voVer || 1); }
+  function transLogoUrl() { return assetUrl("img/trans_logo.png"); }
 
   // стартовая предзагрузка: только то, что нужно для входа + голос/музыка.
   // Кадры остального эпизода тянутся по ходу чтения (plWarm), а не все 46 МБ сразу.
   function plBuild() {
     if (PRELOAD_OFF) return;
-    plPush("img/logo.png", "img", 0);
-    plPush(transLogoUrl(), "img", 0);
-    NODES.forEach((nd) => { if (nd.t === "znak") plPush(nd.video, "video", 0); });
-    Object.keys(D.music || {}).forEach((k) => plPush(D.music[k], "audio", 0));
+    plPush(assetUrl("img/logo.png"), "img", 0);
+    // жетон долгого перехода есть только в «Зарянке» — в сборнике файла нет
+    // (был лишний 404 на старте, 2026-12-10)
+    if (NODES.some((nd) => nd.trans === "fade")) plPush(transLogoUrl(), "img", 0);
+    NODES.forEach((nd) => { if (nd.t === "znak") plPush(assetUrl(nd.video), "video", 0); });
+    // музыка: только тема, с которой начинается чтение. Раньше здесь тянулись ВСЕ
+    // темы серии (4 файла ≈ 14 МБ) ещё до нажатия «Начать» — заставка ждала музыку,
+    // которую читатель услышит через полчаса. Остальные качает plPage/plWarm по ходу.
+    const firstMusic = SCENES.length ? pageMusic(SCENES[0]) : "";
+    if (firstMusic && D.music[firstMusic]) plPush(assetUrl(D.music[firstMusic]), "audio", 0);
     Object.keys(D.chars || {}).forEach((w) => {       // спрайты — только база (нейтрал)
       const ch = D.chars[w];
-      plPush(ch.base, "img", 60);
+      plPush(assetUrl(ch.base), "img", 60);
     });
     plWarm(progMax > 0 && !progDone() ? progMax : 0);   // первые страницы и окно
   }
@@ -613,15 +650,16 @@
     const keepPage = (i) => plUrls(i).forEach((u) => {
       if (!plKeep.has(u)) { plKeep.add(u); plKeepOrder.push(u); }
     });
-    plKeep.add("img/logo.png"); plKeep.add(transLogoUrl());
+    plKeep.add(assetUrl("img/logo.png")); plKeep.add(transLogoUrl());
     keepPage(from);                                       // текущая — первая в списке
     for (let i = from + 1; i < hi; i++) keepPage(i);       // потом вперёд
     for (let i = from - 1; i >= lo; i--) keepPage(i);      // и чуть назад
     const nd = SCENES[from] ? NODES[SCENES[from].n] : null;
-    if (nd && nd.bg) plKeep.add(nd.bg);
-    if (nd && nd.t === "znak") plKeep.add(nd.video);
+    if (nd && nd.bg) plKeep.add(assetUrl(nd.bg));
+    if (nd && nd.t === "znak") plKeep.add(assetUrl(nd.video));
     for (let i = from; i < hi; i++) plPage(i, i < from + 3 ? 0 : 1);   // очередь сети
     plTrim();                          // и сразу отпускаем то, что уехало за окно
+    plTrimAud();
   }
 
   // ждём готовности конкретных url (только для старейшего запуска)
@@ -641,6 +679,19 @@
     })));
   }
 
+  // ---------- версия файлов в адресе (кэш) ----------
+  // Кадры, музыка и тизер лежат под постоянными именами: после пересъёмки или
+  // замены трека браузер (и особенно Safari на iPhone) отдаёт СТАРЫЙ файл из
+  // своего кеша, и правка «не видна» (жалоба Ивана 2026-12-10).
+  // Сборка кладёт в content.js поле ver = хеш всех файлов сборки; здесь он
+  // приклеивается к адресу. Озвучка версионируется отдельно (voVer — хеш сегментов).
+  function assetUrl(u) {
+    if (!u) return u;
+    if (/[?&]v=/.test(u)) return u;
+    const v = D.ver || D.voVer || 1;
+    return u + (u.indexOf("?") >= 0 ? "&" : "?") + "v=" + v;
+  }
+
   // ---------- фон / спрайт ----------
   // кадр ещё не декодирован? тогда НЕ гасим старый фон (иначе мелькнёт чёрный):
   // держим текущий кадр и меняем, когда новый готов (окно предзагрузки 2026-11-10)
@@ -649,6 +700,7 @@
     return !!(im && im.complete && im.naturalWidth);
   }
   function setBg(url) {
+    url = assetUrl(url);
     if (url === curBg) return;
     curBg = url;
     if (PRELOAD_OFF || !url || plReady(url)) return setBgNow(url);
@@ -700,14 +752,15 @@
   function charUrl(who, emo) {
     const ch = D.chars && D.chars[who];
     if (!ch) return null;
-    return (ch.emos && (ch.emos[emo] || ch.emos.neutral)) || ch.base || null;
+    return assetUrl((ch.emos && (ch.emos[emo] || ch.emos.neutral)) || ch.base || null);
   }
   // Предмет сцены (скамейка): ставится по УЗЛУ (nd.prop) и НИЧЕГО не анимирует.
   // Пустое значение = убрать (например, на странице CG, где кадр рисуется целиком).
   function applyProp(p) {
     if (!propEl) return;
     if (!p || !p.src) { propEl.classList.remove("on"); propEl.removeAttribute("src"); return; }
-    if (propEl.getAttribute("src") !== p.src) propEl.src = p.src;
+    const src = assetUrl(p.src);
+    if (propEl.getAttribute("src") !== src) propEl.src = src;
     propEl.style.left = p.left || "50%";
     propEl.style.bottom = p.bottom || "-3%";
     propEl.style.height = p.h || "40%";
@@ -782,7 +835,7 @@
   function setMusic(key) {
     if (key === musicKey) return;
     musicKey = key;
-    const src = D.music[key];
+    const src = assetUrl(D.music[key]);
     if (!src) return;
     const swap = () => {
       music.src = plAud.get(src) || src;   // предзагруженный blob — стартует мгновенно
@@ -1146,7 +1199,8 @@
     showHud(true);
     hideScreens();
     chapter.textContent = nd.label ? nd.label : D.episode;
-    curNode = s.n;
+    // сменили главу — догружаем кадры уже НОВОЙ главы, а не той, с которой начали
+    if (curNode !== s.n) { curNode = s.n; plAllAt = 0; plWarmAll(); }
     // Тема музыки: страница может переопределить тему узла (pg.music) — нужно там,
     // где одна сцена делится на два настроения. Ищем последнюю @music НАЗАД от текущей
     // страницы: иначе возврат «назад» через точку смены возвращал бы чужую тему.
@@ -1331,7 +1385,7 @@
     showHud(false); hideScreens();
     setMusic("prolog");
     vlayer.hidden = false;
-    znak.src = plVid.get(nd.video) || nd.video;   // предзагруженный blob — без чёрного кадра
+    znak.src = plVid.get(assetUrl(nd.video)) || assetUrl(nd.video);   // предзагруженный blob — без чёрного кадра
     znak.currentTime = 0;
     znak.play().catch(() => {});
     const done = () => { vlayer.hidden = true; try { znak.pause(); } catch (e) {} znak.onended = null; enterDed(); };
@@ -1390,12 +1444,16 @@
     if (PRELOAD_OFF) return go();
     // ждём только КРИТИЧНОЕ (значок + S1 + его голос), не весь эп1
     const crit = [];
-    NODES.forEach((nd) => { if (nd.t === "znak") crit.push(nd.video); });
+    NODES.forEach((nd) => { if (nd.t === "znak") crit.push(assetUrl(nd.video)); });
     const first = SCENES[(progMax > 0 && !progDone()) ? progMax : 0];
     if (first) {
       const nd = NODES[first.n];
-      crit.push(nd.bg);
-      crit.push(nd.pages[first.p].vo || nd.vo);
+      crit.push(assetUrl(nd.bg));
+      // голос первой страницы: в сборнике страница может быть склеена из НЕСКОЛЬКИХ
+      // сегментов (pg.vo = [файл, файл]) — берём их все через voList().
+      // Раньше сюда клали сам массив: plWhen не узнавал такой url и держал
+      // «Загрузка…» все 12 секунд — старт залипал (нашлось 2026-12-10).
+      voList(nd.pages[first.p], nd).forEach((u) => crit.push(u));
     }
     pendingGo = go;
     btn.textContent = "Загрузка…";
@@ -1521,20 +1579,27 @@
     toast("Скорость: " + rateLabel(rate));
   };
 
-  // ---------- сворачиваемый тулбар (только портрет) ----------
-  // В портрете ряд из шести кнопок наезжал на кадр, поэтому он прячется за ☰.
-  // На десктопе #t-menu скрыт, .open ни на что не влияет — поведение прежнее.
+  // ---------- сворачиваемый тулбар (любая ориентация) ----------
+  // В портрете ряд из шести кнопок наезжал на кадр, поэтому он живёт за ☰.
+  // С 2026-12-10 ☰ есть и в альбомной (просьба Ивана: «в горизонтальном сделать
+  // сворачивание меню») — по умолчанию там ряд открыт, в портрете свёрнут.
+  // Выбор читателя помним в localStorage.
   const tools = $("tools"), tMenu = $("t-menu");
-  function setToolsOpen(on) {
+  const MENU_KEY = "stories.menu.v1";
+  function isPortrait() { return matchMedia("(max-aspect-ratio:1/1)").matches; }
+  function setToolsOpen(on, save) {
     tools.classList.toggle("open", !!on);
     tMenu.textContent = on ? "✕" : "☰";
     tMenu.setAttribute("aria-expanded", on ? "true" : "false");
-    tMenu.title = on ? "Скрыть кнопки" : "Кнопки: авто, текст, голос, музыка, экран";
+    tMenu.title = on ? "Скрыть кнопки" : "Кнопки: авто, скорость, текст, голос, музыка, экран";
+    if (save) { try { localStorage.setItem(MENU_KEY, on ? "1" : "0"); } catch (e) {} }
   }
-  tMenu.onclick = (e) => { e.stopPropagation(); setToolsOpen(!tools.classList.contains("open")); };
-  // Вариант B (Иван, 2026-11-09): ряд НЕ сворачивается сам — висит открытым,
-  // пока не нажмёшь ✕. Так удобнее, когда щёлкаешь два тумблера подряд.
-  setToolsOpen(false);
+  tMenu.onclick = (e) => { e.stopPropagation(); setToolsOpen(!tools.classList.contains("open"), true); };
+  // Ряд НЕ сворачивается сам после нажатия (вариант B, Иван 2026-11-09): висит
+  // открытым, пока не нажмёшь ✕ — так удобнее щёлкать два тумблера подряд.
+  let menuPref = null;
+  try { menuPref = localStorage.getItem(MENU_KEY); } catch (e) {}
+  setToolsOpen(menuPref === null ? !isPortrait() : menuPref === "1", false);
 
   // пауза: замораживает таймер + голос + печать (резюм с того же места)
   function togglePause() {
@@ -1891,7 +1956,7 @@
   updateStartBtn();                // «Продолжить» вместо «Начать», если прогресс сохранён
   // Значок перехода берётся с версией (D.emblemVer = хеш файла): иначе Pages отдаёт
   // старую картинку из кеша и форма (круг/пятиугольник) не меняется после пересборки.
-  if (transLogo) transLogo.src = transLogoUrl();
+  if (transLogo && NODES.some((nd) => nd.trans === "fade")) transLogo.src = transLogoUrl();
   plBuild();                       // запускаем фоновую предзагрузку с гл. экрана
   fitScreens();                    // титул/конец серии — вписать в высоту экрана
   if (location.protocol === "http:" || location.protocol === "https:") {

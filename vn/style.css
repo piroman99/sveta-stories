@@ -1,6 +1,9 @@
 :root{
   --red:#dc2626; --red2:#ff5a4d; --ink:#eef0f4; --dim:#9aa3b2;
   --box:rgba(12,14,20,.80); --dark:#0d1117;
+  /* высота полосы тулбара в портрете: кнопка + отступы. Кадр начинается ПОД ней
+     (правка Ивана 2026-12-10: «изображение опустить ниже меню»). */
+  --vbar:calc(clamp(34px, 6vmin, 46px) + 14px);
 }
 *{box-sizing:border-box; margin:0; padding:0}
 html,body{height:100%}
@@ -353,8 +356,12 @@ body.nofx #trans, body.nofx #trans .tlogo{transition:none}
 .tg.pause{background:linear-gradient(180deg,#f59e0b,#d97706);
   border-color:rgba(245,158,11,.9); box-shadow:0 6px 18px rgba(217,119,6,.45)}
 .tg[hidden]{display:none}
-/* тумблер «спрятать/показать ряд» — нужен только в портрете */
-#t-menu{display:none}
+/* тумблер «спрятать/показать ряд»: с 2026-12-10 есть в ЛЮБОЙ ориентации
+   (Иван: «в горизонтальном сделать сворачивание меню»). По умолчанию в портрете
+   свёрнут, в альбоме открыт — решает app.js по классу .open. */
+/* свёрнутый тулбар: на экране только ☰ (и ⏸, если идёт авто-режим) */
+#tools:not(.open) .tg:not(#t-menu){display:none}
+#tools:not(.open) #t-pause:not([hidden]){display:block}
 
 /* навигация: назад / далее */
 #nav{position:absolute; inset:0; pointer-events:none; z-index:9}
@@ -505,16 +512,24 @@ body.nofx #trans, body.nofx #trans .tlogo{transition:none}
   .by{margin-top:.9em}
 }
 
-/* ---- ПOРТРЕТ: арт 16:9 сверху, подстрочник — во всю ширину ниже ----
-   Без этого в портрете сцена = полоска ~56vw и текст в ней нечитаем. */
+/* ---- ПOРТРЕТ: арт 16:9 ПОД полосой меню, подстрочник — во всю ширину ниже ----
+   Без этого в портрете сцена = полоска ~56vw и текст в ней нечитаем.
+   Полоса сверху (--vbar) — место для тулбара: раньше ряд кнопок лежал ПОВЕРХ
+   кадра и закрывал верх арта (правка Ивана 2026-12-10). */
 @media (max-aspect-ratio:1/1){
   #stage{
-    top:0; right:0; bottom:auto; left:0; margin:0;
+    top:calc(env(safe-area-inset-top) + var(--vbar)); right:0; bottom:auto; left:0; margin:0;
     width:100vw; height:calc(100vw * 9 / 16);
+  }
+  /* тулбар живёт в полосе НАД кадром, а не внутри него → прибит к вьюпорту */
+  #tools{
+    position:fixed; top:calc(env(safe-area-inset-top) + 7px);
+    right:max(3.4%, env(safe-area-inset-right));
   }
   #hud{position:fixed; inset:0}
   #box{
-    top:calc(100vw * 9 / 16); bottom:0; left:0; right:0;
+    top:calc(env(safe-area-inset-top) + var(--vbar) + 100vw * 9 / 16);
+    bottom:0; left:0; right:0;
     display:flex; align-items:center; pointer-events:auto;
     border:0; border-top:2px solid rgba(220,60,60,.85); border-radius:0;
     background:linear-gradient(180deg, rgba(10,12,18,.97), rgba(5,7,11,1));
@@ -524,14 +539,10 @@ body.nofx #trans, body.nofx #trans .tlogo{transition:none}
   #name{top:-1.1em; left:5vw; font-size:clamp(14px,3.9vw,20px)}
   #hint{display:none}
 
-  /* тулбар в портрете сворачивается в одну кнопку: ряд из шести кнопок
-     на телефоне наезжал на кадр и закрывал арт. Пауза остаётся снаружи —
-     иначе в авто-режиме её нечем нажать. */
+  /* ряд из шести кнопок на телефоне наезжал на кадр и закрывал арт —
+     поэтому в портрете он свёрнут в ☰ (сам тумблер — в app.js).
+     Пауза остаётся снаружи — иначе в авто-режиме её нечем нажать. */
   #tools{gap:.4em}
-  #t-menu{display:block}
-  /* :not(#t-menu) — иначе это правило (специфичность выше) гасит и сам тумблер */
-  #tools:not(.open) .tg:not(#t-menu){display:none}
-  #tools:not(.open) #t-pause:not([hidden]){display:block}
 }
 
 /* Совсем узкие экраны (320–380 px): ряд из восьми кнопок с книжкой не влезает

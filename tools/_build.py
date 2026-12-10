@@ -34,6 +34,8 @@ from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)                      # novella/sveta_stories
+sys.path.insert(0, os.path.dirname(ROOT))         # novella/ — общий модуль версии
+import _vn_cache as _cache                        # noqa: E402
 SCRIPT = os.path.join(ROOT, 'assets', 'script.txt')
 FRAMES = os.path.join(ROOT, 'data', 'frames.json')
 SRC = os.path.join(ROOT, '_frames')
@@ -221,6 +223,14 @@ def set_out(folder):
         VO_PLAN = os.path.join(ROOT, 'data', 'vo_plan_%s.json' % folder)
         VO_MAN = os.path.join(ROOT, '_vo', 'manifest_%s.json' % folder)
         VO_MP3 = os.path.join(ROOT, '_vo', 'mp3_%s' % folder)
+
+
+def build_ver(data, body):
+    return _cache.build_ver(VN, data, body)
+
+
+def stamp_index(ver):
+    return _cache.stamp_index(VN, ver)
 
 
 def ensure_engine():
@@ -553,11 +563,15 @@ def main():
         'qrNote': 'Исходники рассказа — по коду',
     }
     body = json.dumps(data, ensure_ascii=False, indent=1)
+    ver = build_ver(data, body)
+    data['ver'] = ver
+    body = json.dumps(data, ensure_ascii=False, indent=1)
     with open(os.path.join(VN, 'content.js'), 'w', encoding='utf-8') as fh:
         fh.write('// Сгенерировано tools/_build.py — не править вручную.\n')
         fh.write('window.VN = ')
         fh.write(body)
         fh.write(';\n')
+    stamp_index(ver)
     print('content.js -> %d узлов / %d страниц' % (len(out_nodes), total))
     if music_map:
         print('  музыка: default %s (%s)' % (music_key, ', '.join(music_map.values())))
