@@ -54,7 +54,7 @@ window.VN = {
    ]
   }
  ],
- "voVer": 3132753755,
+ "voVer": 3169718769,
  "avm": "media/teaser_v3.mp4",
  "music": {
   "vyhodnoy": "audio/stories_vyhodnoy5b.mp3",
@@ -300,7 +300,7 @@ window.VN = {
      "vwho": "narr"
     },
     {
-     "tx": "А потом машина не поехала домой: она развернулась и ушла в другую сторону, к Оле. Света видела это из окна между третьим и четвёртым этажом.",
+     "tx": "А потом машина развернулась и поехала домой, к Оле. Света видела это из окна между третьим и четвёртым этажом.",
      "bg": "img/k02d_shestyorka_night.webp",
      "vo": "audio/vo/chetverg_25_0.mp3",
      "vwho": "narr"
@@ -1965,5 +1965,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "https://github.com/piroman99/sveta-stories",
  "qrNote": "Исходники рассказа — по коду",
- "ver": 4117159485
+ "ver": 3637629942
 };
