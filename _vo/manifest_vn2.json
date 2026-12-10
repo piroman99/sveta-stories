@@ -8,15 +8,6 @@
   "dur": 5.41,
   "price": 0.38
  },
- "chetverg_00_1": {
-  "sha": "9e4ae30b09d9bf09",
-  "role": "olya",
-  "voice": "Leda",
-  "file": "chetverg_00_1_0.wav",
-  "text": "В Студенческом театре МГУ дают Лопе де Вега. Я взяла три билета, приходите вдвоём",
-  "dur": 4.68,
-  "price": 0.46
- },
  "chetverg_01_0": {
   "sha": "8bd818af6831c6cf",
   "role": "narr",
@@ -35,41 +26,25 @@
   "dur": 4.26,
   "price": 0.34
  },
- "chetverg_03_0": {
-  "sha": "8fc51de30c445cbe",
-  "role": "narr",
-  "voice": "Iapetus",
-  "file": "chetverg_03_0_0.wav",
-  "text": "Света хотела позвать Аркадия и не позвала. Он был старше всех в её жизни сразу на тринадцать лет, и в театр с двумя восемнадцатилетними его было не пригласить, даже если бы он поехал.",
-  "dur": 13.87,
-  "price": 1.04
- },
- "chetverg_04_0": {
-  "sha": "67284f5a3a97c484",
-  "role": "narr",
-  "voice": "Iapetus",
-  "file": "chetverg_04_0_0.wav",
-  "text": "Поэтому она позвонила Косте.",
-  "dur": 2.49,
-  "price": 0.16
- },
- "chetverg_04_1": {
+ "chetverg_04_3": {
   "sha": "5da387c98d8837f2",
   "role": "sveta",
   "voice": "Despina",
-  "file": "chetverg_04_1_0.wav",
+  "file": "chetverg_04_3_0.wav",
   "text": "Пойдём, развеемся, праздник проведём",
   "dur": 2.7,
-  "price": 0.21
+  "price": 0.21,
+  "rekeyed_from": "chetverg_04_1"
  },
- "chetverg_04_2": {
+ "chetverg_04_4": {
   "sha": "f7f443b144c2e996",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "chetverg_04_2_0.wav",
+  "file": "chetverg_04_4_0.wav",
   "text": "Костя молчал так долго, что она успела пожалеть.",
   "dur": 4.46,
-  "price": 0.28
+  "price": 0.28,
+  "rekeyed_from": "chetverg_04_2"
  },
  "chetverg_05_0": {
   "sha": "d9a18cbf9d6f28a8",
@@ -1016,6 +991,15 @@
   "dur": 1.15,
   "price": 0.05
  },
+ "dvor_03_1": {
+  "sha": "6b0e4d4f71b3f29e",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_03_1_0.wav",
+  "text": "спросила она.",
+  "dur": 0.81,
+  "price": 0.04
+ },
  "dvor_03_2": {
   "sha": "6616ad7eebb01c39",
   "role": "ark",
@@ -1043,6 +1027,15 @@
   "dur": 2.57,
   "price": 0.06
  },
+ "dvor_04_0": {
+  "sha": "5f2e1bfff4a79344",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_04_0_0.wav",
+  "text": "Он взял её руку, просто, как берут своё, и держал, пока говорил:",
+  "dur": 5.39,
+  "price": 0.19
+ },
  "dvor_04_1": {
   "sha": "1cd43c04c769260d",
   "role": "ark",
@@ -1069,6 +1062,141 @@
   "text": "Я и есть старше",
   "dur": 1.45,
   "price": 0.05
+ },
+ "dvor_05_0": {
+  "sha": "0415a059036561a7",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_05_0_0.wav",
+  "text": "В свете фар, у самого подъезда, стоял человек. Не шёл, не курил, не топтался на месте, стоял и смотрел на машину.",
+  "dur": 12.86,
+  "price": 0.32
+ },
+ "dvor_06_0": {
+  "sha": "6fcdf6388a352bdc",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_06_0_0.wav",
+  "text": "Она хотела сказать: вон там кто-то. Сказала другое:",
+  "dur": 4.39,
+  "price": 0.15
+ },
+ "dvor_06_1": {
+  "sha": "1a628a049cd592ae",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "dvor_06_1_0.wav",
+  "text": "Нас, кажется, ждут",
+  "dur": 1.51,
+  "price": 0.06
+ },
+ "dvor_07_0": {
+  "sha": "f68ec90e46e6ad51",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "dvor_07_0_0.wav",
+  "text": "Не смотри туда",
+  "dur": 0.99,
+  "price": 0.04
+ },
+ "dvor_07_1": {
+  "sha": "0d92dd20b325b45a",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_07_1_0.wav",
+  "text": "сказал он ровно.",
+  "dur": 1.36,
+  "price": 0.05
+ },
+ "dvor_07_2": {
+  "sha": "feeeda21e08ca2b4",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "dvor_07_2_0.wav",
+  "text": "И когда выйдем, не оборачивайся",
+  "dur": 2.87,
+  "price": 0.09
+ },
+ "dvor_07_3": {
+  "sha": "dc2713361300f2dd",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "dvor_07_3_0.wav",
+  "text": "Это к тебе?",
+  "dur": 0.6,
+  "price": 0.04
+ },
+ "dvor_07_4": {
+  "sha": "88912da150c05013",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "dvor_07_4_0.wav",
+  "text": "Ко мне",
+  "dur": 0.59,
+  "price": 0.02
+ },
+ "dvor_07_5": {
+  "sha": "84cc891c9c65f911",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "dvor_07_5_0.wav",
+  "text": "Кто он?",
+  "dur": 1.06,
+  "price": 0.02
+ },
+ "dvor_07_6": {
+  "sha": "1170a219f2df2fba",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "dvor_07_6_0.wav",
+  "text": "Уже никто",
+  "dur": 1.07,
+  "price": 0.03
+ },
+ "dvor_08_0": {
+  "sha": "9c70fec5cb3f6b09",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_08_0_0.wav",
+  "text": "Он сказал это спокойно, как говорят про очередь в кассу. И она первый раз за вечер подумала не про маму, а про то, что будет после мамы.",
+  "dur": 10.52,
+  "price": 0.39
+ },
+ "dvor_09_0": {
+  "sha": "f3025ebc92dcaa94",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_09_0_0.wav",
+  "text": "Он взял её руку, ту же, что держал минуту назад, и сжал крепче.",
+  "dur": 5.25,
+  "price": 0.18
+ },
+ "dvor_09_1": {
+  "sha": "8d8b1f0b71d375eb",
+  "role": "ark",
+  "voice": "Alnilam",
+  "file": "dvor_09_1_0.wav",
+  "text": "Не бойся. Это не про тебя",
+  "dur": 2.16,
+  "price": 0.08
+ },
+ "dvor_10_0": {
+  "sha": "9acd876c3e58d43b",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_10_0_0.wav",
+  "text": "Потом повернулся и поцеловал её, не спеша, будто впереди была целая жизнь, а не разговор с её мамой. От него пахло морозом и немного бензином.",
+  "dur": 12.53,
+  "price": 0.41
+ },
+ "dvor_11_0": {
+  "sha": "94ee12240f1cdbe2",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dvor_11_0_0.wav",
+  "text": "Когда он открыл дверь, человека у подъезда уже не было. Двор был пустой: снег, свет фар по стене, три окна из пятидесяти.",
+  "dur": 10.33,
+  "price": 0.35
  },
  "dvor_12_0": {
   "sha": "f65660432bb4c30f",
@@ -2731,157 +2859,49 @@
   "dur": 3.61,
   "price": 0.18
  },
- "dvor_03_1": {
-  "sha": "6b0e4d4f71b3f29e",
-  "role": "narr",
-  "voice": "Iapetus",
-  "file": "dvor_03_1_0.wav",
-  "text": "спросила она.",
-  "dur": 0.81,
-  "price": 0.04
- },
- "dvor_04_0": {
-  "sha": "5f2e1bfff4a79344",
-  "role": "narr",
-  "voice": "Iapetus",
-  "file": "dvor_04_0_0.wav",
-  "text": "Он взял её руку, просто, как берут своё, и держал, пока говорил:",
-  "dur": 5.39,
-  "price": 0.19
- },
- "dvor_05_0": {
-  "sha": "0415a059036561a7",
-  "role": "narr",
-  "voice": "Iapetus",
-  "file": "dvor_05_0_0.wav",
-  "text": "В свете фар, у самого подъезда, стоял человек. Не шёл, не курил, не топтался на месте, стоял и смотрел на машину.",
-  "dur": 12.86,
+ "chetverg_00_1": {
+  "sha": "528e18ff172dc18f",
+  "role": "olya",
+  "voice": "Leda",
+  "file": "chetverg_00_1_0.wav",
+  "text": "Мне тут с неба упали три билета в наш студенческий театр МГУ, на Изобретательную влюблённую. Я, ты, кто третий?",
+  "dur": 7.23,
   "price": 0.32
  },
- "dvor_06_0": {
-  "sha": "6fcdf6388a352bdc",
+ "chetverg_03_0": {
+  "sha": "f13501928632970f",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_06_0_0.wav",
-  "text": "Она хотела сказать: вон там кто-то. Сказала другое:",
-  "dur": 4.39,
-  "price": 0.15
+  "file": "chetverg_03_0_0.wav",
+  "text": "Света помолчала. Хотела позвать Аркадия, и не позвала: он был старше всех в её жизни сразу на тринадцать лет, и в театр с двумя восемнадцатилетними его было не пригласить, даже если бы он поехал.",
+  "dur": 14.84,
+  "price": 0.56
  },
- "dvor_06_1": {
-  "sha": "1a628a049cd592ae",
-  "role": "sveta",
-  "voice": "Despina",
-  "file": "dvor_06_1_0.wav",
-  "text": "Нас, кажется, ждут",
-  "dur": 1.51,
-  "price": 0.06
- },
- "dvor_07_0": {
-  "sha": "f68ec90e46e6ad51",
-  "role": "ark",
-  "voice": "Alnilam",
-  "file": "dvor_07_0_0.wav",
-  "text": "Не смотри туда",
-  "dur": 0.99,
-  "price": 0.04
- },
- "dvor_07_1": {
-  "sha": "0d92dd20b325b45a",
+ "chetverg_04_0": {
+  "sha": "b517c37fd802643e",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_07_1_0.wav",
-  "text": "сказал он ровно.",
-  "dur": 1.36,
-  "price": 0.05
- },
- "dvor_07_2": {
-  "sha": "feeeda21e08ca2b4",
-  "role": "ark",
-  "voice": "Alnilam",
-  "file": "dvor_07_2_0.wav",
-  "text": "И когда выйдем, не оборачивайся",
-  "dur": 2.87,
-  "price": 0.09
- },
- "dvor_07_3": {
-  "sha": "dc2713361300f2dd",
-  "role": "sveta",
-  "voice": "Despina",
-  "file": "dvor_07_3_0.wav",
-  "text": "Это к тебе?",
-  "dur": 0.6,
-  "price": 0.04
- },
- "dvor_07_4": {
-  "sha": "88912da150c05013",
-  "role": "ark",
-  "voice": "Alnilam",
-  "file": "dvor_07_4_0.wav",
-  "text": "Ко мне",
-  "dur": 0.59,
-  "price": 0.02
- },
- "dvor_07_5": {
-  "sha": "84cc891c9c65f911",
-  "role": "sveta",
-  "voice": "Despina",
-  "file": "dvor_07_5_0.wav",
-  "text": "Кто он?",
-  "dur": 1.06,
-  "price": 0.02
- },
- "dvor_07_6": {
-  "sha": "1170a219f2df2fba",
-  "role": "ark",
-  "voice": "Alnilam",
-  "file": "dvor_07_6_0.wav",
-  "text": "Уже никто",
-  "dur": 1.07,
+  "file": "chetverg_04_0_0.wav",
+  "text": "И сказала:",
+  "dur": 1.18,
   "price": 0.03
  },
- "dvor_08_0": {
-  "sha": "9c70fec5cb3f6b09",
+ "chetverg_04_1": {
+  "sha": "c5d5c3eae5a27023",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "chetverg_04_1_0.wav",
+  "text": "Есть один парень. Костя",
+  "dur": 2.72,
+  "price": 0.07
+ },
+ "chetverg_04_2": {
+  "sha": "6f9cc26a28b5c07c",
   "role": "narr",
   "voice": "Iapetus",
-  "file": "dvor_08_0_0.wav",
-  "text": "Он сказал это спокойно, как говорят про очередь в кассу. И она первый раз за вечер подумала не про маму, а про то, что будет после мамы.",
-  "dur": 10.52,
-  "price": 0.39
- },
- "dvor_09_0": {
-  "sha": "f3025ebc92dcaa94",
-  "role": "narr",
-  "voice": "Iapetus",
-  "file": "dvor_09_0_0.wav",
-  "text": "Он взял её руку, ту же, что держал минуту назад, и сжал крепче.",
-  "dur": 5.25,
-  "price": 0.18
- },
- "dvor_09_1": {
-  "sha": "8d8b1f0b71d375eb",
-  "role": "ark",
-  "voice": "Alnilam",
-  "file": "dvor_09_1_0.wav",
-  "text": "Не бойся. Это не про тебя",
-  "dur": 2.16,
-  "price": 0.08
- },
- "dvor_10_0": {
-  "sha": "9acd876c3e58d43b",
-  "role": "narr",
-  "voice": "Iapetus",
-  "file": "dvor_10_0_0.wav",
-  "text": "Потом повернулся и поцеловал её, не спеша, будто впереди была целая жизнь, а не разговор с её мамой. От него пахло морозом и немного бензином.",
-  "dur": 12.53,
-  "price": 0.41
- },
- "dvor_11_0": {
-  "sha": "94ee12240f1cdbe2",
-  "role": "narr",
-  "voice": "Iapetus",
-  "file": "dvor_11_0_0.wav",
-  "text": "Когда он открыл дверь, человека у подъезда уже не было. Двор был пустой: снег, свет фар по стене, три окна из пятидесяти.",
-  "dur": 10.33,
-  "price": 0.35
+  "file": "chetverg_04_2_0.wav",
+  "text": "Позвонила ему:",
+  "dur": 1.03,
+  "price": 0.04
  }
 }
