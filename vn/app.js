@@ -20,6 +20,7 @@
   const ovlEl = $("ovl");                    // титр-слой кадра (pg.ovl)
   const fxEl = $("fx");                      // эффекты КОДОМ поверх кадра (pg.fx): мигалки, свет
   const transEl = $("trans"), transLogo = $("translogo");  // долгий переход + лого
+  const stage = $("stage");                 // корень сцены: сюда вешаются состояния (curt)
   // тизер: файл и его наличие задаёт content.js (D.avm). Кнопки «▶ Тизер»
   // прячутся, пока тизера нет — никаких чужих роликов и битых ссылок.
   const AVM = assetUrl(D.avm || "");
@@ -863,6 +864,8 @@
   // читал ПОД тёмным экраном и паузы-тишины не было
   // (Иван 2026-10-21: «пауза между прологом и кабинетом не тормозит голос, почти нет тишины»).
   let voDelay = 0;        // мс: сколько ждать (ставит sceneTrans, съедает playVoice)
+  // Задержка ПЕЧАТИ первой страницы после входа из меню (см. startCurtain).
+  let tyDelay = 0;
   let voTimer = null;     // таймер отложенного старта
   let voWaitMs = 0;       // сколько ещё ждать — чтобы автолист не уехал вперёд
   // Версия озвучки в адресе (?v=N): иначе браузер и GitHub Pages отдают старый
@@ -914,16 +917,23 @@
   // Отключается адресом: ?letters=0
   const LETTERS = qp.get("letters") !== "0";
 
+  // Задержка печати: вход из меню идёт через темноту, и первые буквы не должны
+  // ползти под затемнением (Иван 2026-12-11: «глотается часть слова седьмого»).
+  let tyHoldUntil = 0;
+
   function typeText(s, cb) {
     clearInterval(typing);
     ty = { full: s, i: 0, cb: cb };
     tyPaused = false;
     textEl.textContent = "";
+    tyHoldUntil = tyDelay > 0 ? performance.now() + tyDelay : 0;
+    tyDelay = 0;
     if (INSTANT) { textEl.textContent = s; ty.i = s.length; typing = null; ovlSync(); if (cb) cb(); return; }
     typing = setInterval(typeTick, typeMs());
   }
   function typeTick() {
     if (tyPaused || !ty) return;
+    if (tyHoldUntil && performance.now() < tyHoldUntil) return;   // ждём свет
     const ch = ty.full[ty.i++];
     if (LETTERS && ch !== " ") {
       const sp = document.createElement("span");
@@ -988,8 +998,13 @@
   function endTrans(quick) {
     transT.forEach(clearTimeout); transT = [];
     transActive = false;
-    if (transEl) transEl.classList.remove("on");
+    if (transEl) {
+      transEl.classList.remove("on");
+      transEl.classList.remove("curt");
+      transEl.classList.remove("up");
+    }
     if (transLogo) transLogo.classList.remove("on");
+    stage.classList.remove("curt");
     if (duck !== 1) duckTo(1, quick ? 260 : 760);
   }
   function sceneTrans(cb) {
@@ -1023,6 +1038,7 @@
     endTrans(true);
     inBreak = false;
     voDelay = 0;                         // голос не ждать: пользователь уже прошёл
+    tyHoldUntil = 0;                     // и печать тоже
     if (f) { f(); return; }
     if (voWaitMs > 0) {                  // сцена уже стоит, ждём только голос
       clearTimeout(voTimer); voTimer = null; voWaitMs = 0;
@@ -1429,6 +1445,55 @@
   }
 
   let starting = false, pendingGo = null;
+  // ---------- вход из меню: сначала в темноту, потом в свет ----------
+  // Иван 2026-12-11 (страница 1 «Седьмого ноября»): «слишком быстро грузится,
+  // глотается часть слова седьмого… паузу секунды 2 с фейд-ином… а может даже
+  // сначала в темноту из меню, а из неё в свет».
+  // Темнота идёт ПОВЕРХ заставки (меню уходит в темноту), сцена ставится в темноте,
+  // потом медленно приходит свет — и только тогда начинаются текст и голос.
+  // Сумма от клика до первого слова: 520 + 350 + 880 = 1.75 с, голос — 2.00 с
+  // (Иван 2026-12-11: «паузу секунды 2 с фейд-ином»). Печать стартует только когда
+  // свет уже почти пришёл, а голос — на четверть секунды позже текста: тогда первые
+  // буквы «Седьмого» видны ДО речи (жалоба «глотается часть слова»).
+  const CT = { dark: 520, hold: 350, light: 1000, type: 880, vo: 1130 };
+  function startCurtain(enter) {
+    if (INSTANT || SHOT || !transEl) { enter(); return; }
+    transT.forEach(clearTimeout); transT = [];
+    transActive = true;                    // тап по экрану пропустит переход (finishBreak)
+    const at = (ms, fn) => transT.push(setTimeout(fn, ms));
+    stopVoice();
+    hideScreens();                         // меню уходит в темноту (свой фейд .5 с)
+    stage.classList.add("curt");           // тулбар тоже гаснет
+    transEl.classList.add("curt");
+    transEl.classList.add("on");            // заставка уходит в темноту
+    // Тап по экрану во время входа = сразу в свет (finishBreak): сцену всё равно
+    // надо поставить, иначе игра осталась бы без кадра.
+    let entered = false;
+    const put = () => {
+      if (entered) return;
+      entered = true;
+      brkCb = null;
+      enter();
+    };
+    brkCb = put;
+    at(CT.dark, () => {
+      tyDelay = CT.hold + CT.type;          // текст ждёт свет
+      voDelay = CT.hold + CT.vo;            // и голос тоже
+      put();
+    });
+    at(CT.dark + CT.hold, () => {
+      stage.classList.remove("curt");       // кнопки возвращаются вместе со светом
+      transEl.classList.add("up");          // свет приходит медленно
+      transEl.classList.remove("on");
+    });
+    at(CT.dark + CT.hold + CT.light + 80, () => {
+      transEl.classList.remove("up");
+      transEl.classList.remove("curt");
+      transActive = false;
+      transT = [];
+    });
+  }
+
   function start() {
     if (started) return;
     if (starting) {                       // повторный клик — не ждать загрузку
@@ -1442,13 +1507,17 @@
       if (started) return;
       started = true; starting = false; pendingGo = null;
       btn.textContent = "Начать";
-      hideScreens();
       tryFullscreen();                 // клик = жест: можно сразу во весь экран
       wakeOn();                        // и экран больше не гаснет
       if (music.src && musicOn) music.play().catch(() => {});
-      if (progMax > 0 && !progDone()) { enterPos(progMax, true); return; }   // «Продолжить» — туда, где остановились
+      const resume = progMax > 0 && !progDone();
       const zn = NODES.findIndex((n) => n && n.t === "znak");
-      if (zn >= 0) enterZnak(NODES[zn]); else enterPos(0);   // без видео-значка сразу первая страница
+      const enter = () => {
+        if (resume) { enterPos(progMax, true); return; }   // «Продолжить» — туда, где остановились
+        if (zn >= 0) enterZnak(NODES[zn]); else enterPos(0);   // без видео-значка сразу первая страница
+      };
+      // видео-значок сам служит входом — темноту поверх него не кладём
+      if (zn >= 0 && !resume) { hideScreens(); enter(); } else startCurtain(enter);
     };
     if (PRELOAD_OFF) return go();
     // ждём только КРИТИЧНОЕ (значок + S1 + его голос), не весь эп1
@@ -1844,7 +1913,6 @@
 
   // свайп (тач) — слушаем весь документ: в портрете текст живёт вне 16:9-сцены
   let sx = 0, sy = 0, sw = false, swipedAt = 0;
-  const stage = document.getElementById("stage");
   document.body.addEventListener("touchstart", (e) => {
     if (e.touches.length !== 1) return; sx = e.touches[0].clientX; sy = e.touches[0].clientY; sw = true;
   }, { passive: true });
