@@ -1,0 +1,30 @@
+{
+ "model": "gpt-image-2",
+ "provider": "network",
+ "requestedModel": "gpt-image-2",
+ "effectiveModel": "gpt-image-2:network",
+ "addressAs": "gpt-image-2:network",
+ "providerAlias": "network",
+ "status": "success",
+ "resultUrls": [
+  "https://plusvibeapi.ru/api/media/file/cmxjhd5vj004xzy01di1hjje4/0?sig=1797628287.f867b76480d36b831864dedbaafeac07"
+ ],
+ "resultsExpireAt": "2026-12-16T21:11:27.030Z",
+ "resultText": null,
+ "resultMeta": null,
+ "priceRub": 0.53,
+ "failMsg": null,
+ "errorCode": null,
+ "failReason": null,
+ "failReasonMessage": null,
+ "retryGuidance": null,
+ "stage": "completed",
+ "failure": null,
+ "effectiveOpts": {
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "mode": "text-to-image"
+ },
+ "jobId": "cmxjhd5vj004xzy01di1hjje4",
+ "name": "n25_garage_night"
+}

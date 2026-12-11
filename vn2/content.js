@@ -54,7 +54,7 @@ window.VN = {
    ]
   }
  ],
- "voVer": 3575767072,
+ "voVer": 2531534074,
  "avm": "media/teaser_v3.mp4",
  "music": {
   "vyhodnoy": "audio/stories_vyhodnoy5b.mp3",
@@ -1842,18 +1842,36 @@ window.VN = {
      "vwho": "kostya_narr"
     },
     {
+     "tx": "Мне было восемнадцать, и у меня не было ничего, кроме рук. У него были машина, квартира и деньги — и этого хватило. Я запомнил: второй раз я буду тем, кто может.",
+     "bg": "img/n25_garage_night.webp",
+     "vo": "audio/vo/uiti_10_0.mp3",
+     "vwho": "kostya_narr"
+    },
+    {
+     "tx": "Самолёты и машины я знал с детства, с них и начал: сначала чужие моторы, потом свои. Меня никто не благословлял — я просто работал, и работа шла.",
+     "bg": "img/n25_garage_night.webp",
+     "vo": "audio/vo/uiti_11_0.mp3",
+     "vwho": "kostya_narr"
+    },
+    {
+     "tx": "Оля не вникала в подробности. Знала только, что я возвращаюсь поздно и что деньги в доме есть. Не спрашивала — и я был ей за это благодарен.",
+     "bg": "img/n25_garage_night.webp",
+     "vo": "audio/vo/uiti_12_0.mp3",
+     "vwho": "kostya_narr"
+    },
+    {
      "tx": "Через год у нас с Олей родилась дочь. Её назвали Светой. Оля хотела, я не спорил.",
      "bg": "img/n11_daughter.webp",
-     "vo": "audio/vo/uiti_10_0.mp3",
+     "vo": "audio/vo/uiti_13_0.mp3",
      "vwho": "kostya_narr"
     },
     {
      "tx": "Иногда Оля говорила «Света вторая» — и сама не замечала, что говорит.",
      "bg": "img/n11_daughter.webp",
      "vo": [
-      "audio/vo/uiti_11_0.mp3",
-      "audio/vo/uiti_11_1.mp3",
-      "audio/vo/uiti_11_2.mp3"
+      "audio/vo/uiti_14_0.mp3",
+      "audio/vo/uiti_14_1.mp3",
+      "audio/vo/uiti_14_2.mp3"
      ],
      "vwho": [
       "kostya_narr",
@@ -1865,9 +1883,9 @@ window.VN = {
      "tx": "Годы прошли как-то сразу. Я раздобрел, закобанел, стал говорить «в наше время» — и всё реже спорил.",
      "bg": "img/n11_daughter.webp",
      "vo": [
-      "audio/vo/uiti_12_0.mp3",
-      "audio/vo/uiti_12_1.mp3",
-      "audio/vo/uiti_12_2.mp3"
+      "audio/vo/uiti_15_0.mp3",
+      "audio/vo/uiti_15_1.mp3",
+      "audio/vo/uiti_15_2.mp3"
      ],
      "vwho": [
       "kostya_narr",
@@ -1878,33 +1896,33 @@ window.VN = {
     {
      "tx": "У меня была новая большая машина. Я ставил её у подъезда и не боялся за неё и не гордился: просто вещь, чтобы ездить.",
      "bg": "img/n11_daughter.webp",
-     "vo": "audio/vo/uiti_13_0.mp3",
+     "vo": "audio/vo/uiti_16_0.mp3",
      "vwho": "kostya_narr"
     },
     {
      "tx": "Лет в пять дочь спросила, почему её так назвали. Мы рассказали как есть и повели на кладбище.",
      "bg": "img/n11_daughter.webp",
-     "vo": "audio/vo/uiti_14_0.mp3",
+     "vo": "audio/vo/uiti_17_0.mp3",
      "vwho": "kostya_narr"
     },
     {
      "tx": "Была весна, снег сошёл, и на могилах осталась старая листва и песок. Мы привезли две лопатки и скребли гранит, пока он не стал чистым.",
      "bg": "img/n12b_daughter_shovels.webp",
-     "vo": "audio/vo/uiti_15_0.mp3",
+     "vo": "audio/vo/uiti_18_0.mp3",
      "vwho": "kostya_narr"
     },
     {
      "tx": "Дочь стояла рядом с лопаткой в руках. Лицо у неё было совсем не детское — такое бывает у детей, которым сказали правду и не стали смягчать.",
      "bg": "img/n12b_daughter_shovels.webp",
-     "vo": "audio/vo/uiti_16_0.mp3",
+     "vo": "audio/vo/uiti_19_0.mp3",
      "vwho": "kostya_narr"
     },
     {
      "tx": "Два камня стоят рядом. На одном выбито золотом: «Аркадий, 06.08.1965 — 12.11.1996». На другом — большая золотая «С», а за ней мелкие буквы «вета», и весной их видно целиком: имя прочитаешь, только если уже знаешь, что читать. Так хотела её мама: «Пусть будет просто Света».",
      "bg": "img/n12b_daughter_shovels.webp",
      "vo": [
-      "audio/vo/uiti_17_0.mp3",
-      "audio/vo/uiti_17_1.mp3"
+      "audio/vo/uiti_20_0.mp3",
+      "audio/vo/uiti_20_1.mp3"
      ],
      "vwho": [
       "kostya_narr",
@@ -1914,43 +1932,43 @@ window.VN = {
     {
      "tx": "Дочь верит, что первая Света — её ангел-хранитель. Я не разубеждаю. Иногда и сам в это верю.",
      "bg": "img/n12b_daughter_shovels.webp",
-     "vo": "audio/vo/uiti_18_0.mp3",
+     "vo": "audio/vo/uiti_21_0.mp3",
      "vwho": "kostya_narr"
     },
     {
      "tx": "Света осталась молодой. Ей навсегда восемнадцать, и осень у неё навсегда та: девяносто шестой, мокрая листва на асфальте, дождь, двор — осень без конца и без зимы.",
      "bg": "img/n12_grave.webp",
-     "vo": "audio/vo/uiti_19_0.mp3",
+     "vo": "audio/vo/uiti_22_0.mp3",
      "vwho": "kostya_narr"
     },
     {
      "tx": "Иногда я ей завидую — и сразу стыжусь этого.",
      "bg": "img/n12_grave.webp",
-     "vo": "audio/vo/uiti_20_0.mp3",
+     "vo": "audio/vo/uiti_23_0.mp3",
      "vwho": "kostya_narr"
     },
     {
      "tx": "Она умерла в восемнадцать, когда у неё ещё не было ни одной ошибки, за которую надо платить. Мне досталось жить дальше — и за половину этих лет я уже успел расплатиться.",
      "bg": "img/n12_grave.webp",
-     "vo": "audio/vo/uiti_21_0.mp3",
+     "vo": "audio/vo/uiti_24_0.mp3",
      "vwho": "kostya_narr"
     },
     {
      "tx": "Сравнивать это нельзя, и завидовать тут нечему. Но иногда я думаю: ей не пришлось узнать, что бывает дальше. А я узнал.",
      "bg": "img/n12_grave.webp",
-     "vo": "audio/vo/uiti_22_0.mp3",
+     "vo": "audio/vo/uiti_25_0.mp3",
      "vwho": "kostya_narr"
     },
     {
      "tx": "Иногда я думаю, что весь смысл её жизни был в том, чтобы свести меня с Олей. Оля говорит, что это глупость.",
      "bg": "img/n12_grave.webp",
-     "vo": "audio/vo/uiti_23_0.mp3",
+     "vo": "audio/vo/uiti_26_0.mp3",
      "vwho": "kostya_narr"
     },
     {
      "tx": "Не знаю. Я всё равно так думаю.",
      "bg": "img/n12_grave.webp",
-     "vo": "audio/vo/uiti_24_0.mp3",
+     "vo": "audio/vo/uiti_27_0.mp3",
      "vwho": "kostya_narr"
     }
    ]
@@ -1959,5 +1977,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "https://github.com/piroman99/sveta-stories",
  "qrNote": "Исходники рассказа — по коду",
- "ver": 68354637
+ "ver": 156187464
 };

@@ -2070,7 +2070,11 @@
                    counts: () => TOC.map((c) => c.t + ":" + c.items.reduce((s, it) => s + nodePages(it[0]), 0)) };
   if (SHOT) {                      // режим скриншота: сразу к нужному узлу
     started = true;
-    const ni = parseInt(qp.get("node"), 10);
+    // ?node=uiti — узел по имени (сборник: имена узлов длиннее, номера едут)
+    let ni = parseInt(qp.get("node"), 10);
+    if (qp.get("node") && Number.isNaN(ni)) {
+      ni = NODES.findIndex((x) => x.id === qp.get("node"));
+    }
     const nd = NODES[ni];
     if (nd && nd.t === "scene") {
       const base = scriptStart[ni] || 0;
