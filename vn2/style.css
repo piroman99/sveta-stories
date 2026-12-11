@@ -274,6 +274,20 @@ button:active{transform:translateY(1px)}
   text-transform:uppercase; font-size:clamp(10px,1.5vmin,14px);
   text-shadow:0 2px 10px #000;
 }
+/* Название главы читается на любом кадре: тень плюс лёгкая тёмная плашка
+   под всей строкой (на светлом небе серый текст пропадал — замер 2026-12-11). */
+#chlabel{
+  color:#c9d3e4; text-shadow:0 1px 3px #000, 0 0 10px rgba(0,0,0,.75);
+}
+/* Номер страницы: сквозной, как в дампе сценария (#12 / 208). Мелким шрифтом
+   второй строкой под названием главы — не спорит с тулбаром в правом верхнем
+   углу и читается на телефоне. Цифры моноширинные: не «прыгают» при листании. */
+#pageno{
+  display:inline-block; margin:.55em 0 0 0; padding:.16em .62em;
+  color:#e6ecf7; letter-spacing:.12em; font-variant-numeric:tabular-nums;
+  border-radius:999px; background:rgba(8,10,16,.62);
+  text-shadow:0 1px 4px rgba(0,0,0,.8);
+}
 #box{
   position:absolute; left:5%; right:5%; bottom:4.5%;
   background:var(--box); backdrop-filter:blur(3px);
@@ -548,6 +562,11 @@ body.nofx #trans, body.nofx #trans .tlogo{transition:none}
      поэтому в портрете он свёрнут в ☰ (сам тумблер — в app.js).
      Пауза остаётся снаружи — иначе в авто-режиме её нечем нажать. */
   #tools{gap:.4em}
+
+  /* номер страницы в портрете — В ПОЛОСЕ МЕНЮ, одной строкой с названием главы:
+     в полотне кадра он ложился на светлое небо и читался плохо (замер 2026-12-11). */
+  #chapter{top:calc(env(safe-area-inset-top) + 8px); left:4vw; right:auto}
+  #pageno{display:inline-block; margin:0 0 0 .8em; padding:.1em .5em; font-size:.92em}
 }
 
 /* Совсем узкие экраны (320–380 px): ряд из восьми кнопок с книжкой не влезает

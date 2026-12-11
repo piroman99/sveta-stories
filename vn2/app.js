@@ -9,6 +9,7 @@
   const castEls = Array.from(document.querySelectorAll("#cast .sprite"));
   const propEl = document.querySelector("#props .prop");   // статичный предмет сцены (скамейка)
   const box = $("box"), nameEl = $("name"), textEl = $("text"), chapter = $("chapter");
+  const chLabel = $("chlabel"), pageno = $("pageno");   // глава + номер страницы
   const hud = $("hud"), title = $("title"), vlayer = $("vlayer"), znak = $("znak"), vskip = $("vskip");
   const music = $("music"), voice = $("voice");
   const cinema = $("cinema"), avm = $("avm"), skip = $("skip");
@@ -1198,7 +1199,11 @@
     clearTimeout(autoTimer);
     showHud(true);
     hideScreens();
-    chapter.textContent = nd.label ? nd.label : D.episode;
+    chLabel.textContent = nd.label ? nd.label : D.episode;
+    // номер сквозной по SCENES: тот же, что в дампе сценария (Иван называет правки
+    // номером страницы). В ветке «Уйти» номер перескакивает — это честная позиция
+    // в полном списке страниц, а не счётчик пути.
+    pageno.textContent = (i + 1) + " / " + SCENES.length;
     // сменили главу — догружаем кадры уже НОВОЙ главы, а не той, с которой начали
     if (curNode !== s.n) { curNode = s.n; plAllAt = 0; plWarmAll(); }
     // Тема музыки: страница может переопределить тему узла (pg.music) — нужно там,

@@ -1965,5 +1965,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "https://github.com/piroman99/sveta-stories",
  "qrNote": "Исходники рассказа — по коду",
- "ver": 4205999060
+ "ver": 3974607358
 };
