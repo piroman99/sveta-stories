@@ -1344,9 +1344,8 @@
   "voice": "Schedar",
   "file": "dvor_25_1_0.wav",
   "text": "Аркадий Александрович...",
-  "dur": 1.29,
-  "price": 0.14,
-  "rekeyed_from": "dvor_19_1"
+  "dur": 1.28,
+  "price": 0.07
  },
  "dvor_25_2": {
   "sha": "c95041caa58c7f6a",
@@ -1359,24 +1358,13 @@
   "rekeyed_from": "dvor_19_2"
  },
  "dvor_26_0": {
-  "sha": "99f80453d78d58b4",
+  "sha": "5dbbf48ceae097d4",
   "role": "narr",
   "voice": "Iapetus",
   "file": "dvor_26_0_0.wav",
-  "text": "Он узнал его сразу. Тот же человек, что вечером говорил с ним у клуба:",
-  "dur": 4.93,
-  "price": 0.2,
-  "rekeyed_from": "dvor_20_0"
- },
- "dvor_26_1": {
-  "sha": "d7c0be673d6bc7e7",
-  "role": "milic",
-  "voice": "Schedar",
-  "file": "dvor_26_1_0.wav",
-  "text": "А я думал, вы в отъезде",
-  "dur": 1.86,
-  "price": 0.07,
-  "rekeyed_from": "dvor_20_1"
+  "text": "Милиционер узнал его сразу. Тот самый, что весь вечер топтался у соседнего дома.",
+  "dur": 5.46,
+  "price": 0.23
  },
  "dvor_27_0": {
   "sha": "06045f759ca6007c",

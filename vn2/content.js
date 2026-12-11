@@ -54,7 +54,7 @@ window.VN = {
    ]
   }
  ],
- "voVer": 2049541230,
+ "voVer": 3575767072,
  "avm": "media/teaser_v3.mp4",
  "music": {
   "vyhodnoy": "audio/stories_vyhodnoy5b.mp3",
@@ -911,17 +911,11 @@ window.VN = {
      ]
     },
     {
-     "tx": "Он узнал его сразу. Тот же человек, что вечером говорил с ним у клуба: «А я думал, вы в отъезде».",
+     "tx": "Милиционер узнал его сразу. Тот самый, что весь вечер топтался у соседнего дома.",
      "fx": "migalki",
      "bg": "img/n06_police.webp",
-     "vo": [
-      "audio/vo/dvor_26_0.mp3",
-      "audio/vo/dvor_26_1.mp3"
-     ],
-     "vwho": [
-      "narr",
-      "milic"
-     ]
+     "vo": "audio/vo/dvor_26_0.mp3",
+     "vwho": "narr"
     },
     {
      "tx": "Потом поднял голову: «А это кто?»",
@@ -1965,5 +1959,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "https://github.com/piroman99/sveta-stories",
  "qrNote": "Исходники рассказа — по коду",
- "ver": 38688879
+ "ver": 68354637
 };
