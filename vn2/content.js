@@ -54,7 +54,7 @@ window.VN = {
    ]
   }
  ],
- "voVer": 3220301979,
+ "voVer": 2049541230,
  "avm": "media/teaser_v3.mp4",
  "music": {
   "vyhodnoy": "audio/stories_vyhodnoy5b.mp3",
@@ -276,13 +276,13 @@ window.VN = {
      "vwho": "narr"
     },
     {
-     "tx": "Только проиграла она не Косте.",
+     "tx": "Только проиграла не Костю.",
      "bg": "img/n02c_theatre_buffet.webp",
      "vo": "audio/vo/chetverg_21_0.mp3",
      "vwho": "narr"
     },
     {
-     "tx": "Своему же испытанию: она хотела проверить, останется ли он, и он не остался. И это было честнее всего, что случилось за вечер.",
+     "tx": "Себя. Она ведь сама устроила проверку — останется ли он. Он не остался. И это было честнее всего, что случилось за вечер.",
      "bg": "img/n02c_theatre_buffet.webp",
      "vo": "audio/vo/chetverg_22_0.mp3",
      "vwho": "narr"
@@ -1965,5 +1965,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "https://github.com/piroman99/sveta-stories",
  "qrNote": "Исходники рассказа — по коду",
- "ver": 3377008716
+ "ver": 38688879
 };
