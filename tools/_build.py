@@ -69,7 +69,7 @@ TEASERS = {'vn': os.path.join(ROOT, 'out', 'stories_teaser_buden_v3.mp4'),
 TEASER = TEASERS['vn']
 # Эффекты КОДОМ поверх кадра (без генерации, 0 ₽): строка «@fx ключ» в тексте.
 # migalki — синий/красный отсвет мигалок по снегу; svet — тёплый свет в конце коридора.
-FX_KEYS = ('migalki', 'svet', 'puls', 'off')
+FX_KEYS = ('migalki', 'svet', 'puls', 'vspyshka', 'off')
 MEDIA = os.path.join(VN, 'media')
 
 # Название истории 1 — формулировка Ивана 2026-12-01. Две половины: первая в <h1>,

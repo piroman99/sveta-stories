@@ -1056,8 +1056,8 @@ window.VN = {
     },
     {
      "tx": "Потом одна белая вспышка, запах хлорки и чужая ладонь на запястье. И снова провал.",
-     "fx": "puls",
-     "bg": "img/n13_coma_voda.webp",
+     "fx": "vspyshka",
+     "bg": "img/n13_coma_vspyshka.webp",
      "vo": "audio/vo/ostatsya_06_0.mp3",
      "vwho": "sveta_narr"
     },
@@ -1105,21 +1105,21 @@ window.VN = {
     {
      "tx": "Сразу после — Кипр. Синее море, белая терраса, вино, у него загар и волосы, растрёпанные ветром.",
      "fx": "puls",
-     "bg": "img/n14_coma_swadba.webp",
+     "bg": "img/n14_coma_kipr.webp",
      "vo": "audio/vo/ostatsya_12_0.mp3",
      "vwho": "sveta_narr"
     },
     {
      "tx": "В раю была одна трещина: я хотела его сфотографировать и не могла. На полароидном снимке было только море, его в кадре не было. Я отогнала эту мысль, и сон вернул мне счастливую картинку.",
      "fx": "puls",
-     "bg": "img/n14_coma_swadba.webp",
+     "bg": "img/n14_coma_polaroid.webp",
      "vo": "audio/vo/ostatsya_13_0.mp3",
      "vwho": "sveta_narr"
     },
     {
      "tx": "И ещё: у вина был странный привкус, будто спирт. Я не стала думать, откуда он.",
      "fx": "puls",
-     "bg": "img/n14_coma_swadba.webp",
+     "bg": "img/n14_coma_kipr.webp",
      "vo": "audio/vo/ostatsya_14_0.mp3",
      "vwho": "sveta_narr"
     },
@@ -1977,5 +1977,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "https://github.com/piroman99/sveta-stories",
  "qrNote": "Исходники рассказа — по коду",
- "ver": 2705067542
+ "ver": 710032018
 };

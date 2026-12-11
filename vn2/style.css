@@ -124,11 +124,16 @@ body{
   opacity:.42; mix-blend-mode:screen; filter:drop-shadow(0 0 6px rgba(55,224,122,.5));
   animation:fxpulsmove 2.6s linear infinite}
 @keyframes fxpulsmove{from{background-position-x:0} to{background-position-x:-420px}}
+/* белая вспышка: кадр уходит в белое и возвращается (Иван 2026-12-12: #102) */
+#fx.fx-vspyshka{background:#fff; opacity:0; mix-blend-mode:normal;
+  animation:fxvsp 1.8s ease-out both}
+@keyframes fxvsp{0%{opacity:0} 19%{opacity:1} 26%{opacity:1} 100%{opacity:0}}
 #fx.fx-off{opacity:0}
 @media (prefers-reduced-motion: reduce){
   #fx.fx-migalki{animation:none}
   #fx.fx-svet{animation:none; opacity:1; transform:none}
   #fx.fx-puls{animation:none}
+  #fx.fx-vspyshka{animation:none; opacity:0}
 }
 
 /* ---------- ТИТР-СЛОЙ КАДРА (pg.ovl) ----------
