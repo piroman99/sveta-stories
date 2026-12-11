@@ -62,7 +62,10 @@ FFMPEG = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(HERE))),
 # В репо едет готовый файл (out/ в .gitignore), кнопка «Тизер» живёт по D.avm.
 # У каждой папки сборки свой тизер: нет файла — кнопки скрыты (движок прячет их по пустому avm).
 TEASERS = {'vn': os.path.join(ROOT, 'out', 'stories_teaser_buden_v3.mp4'),
-           'vn2': os.path.join(ROOT, 'out', 'stories2_teaser.mp4')}
+           # история 2: тизер линии «девушка в темноте» (0 ₽, собран _px_alive_anon.py);
+           # Иван 2026-12-11: «втыкай вместо старого тизера» (был stories2_teaser.mp4
+           # с выстрелами/милицией — снят из сборки).
+           'vn2': os.path.join(ROOT, 'out', 'sveta_anon_alive_16x9.mp4')}
 TEASER = TEASERS['vn']
 # Эффекты КОДОМ поверх кадра (без генерации, 0 ₽): строка «@fx ключ» в тексте.
 # migalki — синий/красный отсвет мигалок по снегу; svet — тёплый свет в конце коридора.
