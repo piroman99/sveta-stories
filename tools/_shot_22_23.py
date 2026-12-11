@@ -17,7 +17,7 @@ from _cdp import Browser                          # noqa: E402
 from PIL import Image                             # noqa: E402
 
 BASE = 'https://piroman99.github.io/sveta-stories/vn2/'
-Q = '?age=0&credits=0&instant=1&voice=0&music=0'
+Q = '?age=0&credits=0&instant=1&voice=0&music=0&auto=0'
 OUT = os.path.join(ROOT, '_shots')
 PAGES = [(20, 'p22'), (21, 'p23')]
 
