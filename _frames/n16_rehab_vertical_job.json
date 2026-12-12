@@ -1,0 +1,30 @@
+{
+ "model": "gpt-image-2",
+ "provider": "white",
+ "requestedModel": "gpt-image-2",
+ "effectiveModel": "gpt-image-2:white",
+ "addressAs": "gpt-image-2:white",
+ "providerAlias": "white",
+ "status": "success",
+ "resultUrls": [
+  "https://plusvibeapi.ru/api/media/file/cmxc1auad00swzy01moqp55cz/0?sig=1797178056.68624e316ed4f6c246c49be729a82e7d"
+ ],
+ "resultsExpireAt": "2026-12-11T16:07:36.082Z",
+ "resultText": null,
+ "resultMeta": null,
+ "priceRub": 2.7,
+ "failMsg": null,
+ "errorCode": null,
+ "failReason": null,
+ "failReasonMessage": null,
+ "retryGuidance": null,
+ "stage": "completed",
+ "failure": null,
+ "effectiveOpts": {
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "mode": "text-to-image"
+ },
+ "jobId": "cmxc1auad00swzy01moqp55cz",
+ "name": "n16_rehab_vertical"
+}

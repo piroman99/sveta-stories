@@ -1,0 +1,31 @@
+{
+ "model": "gpt-image-2",
+ "provider": "network",
+ "requestedModel": "gpt-image-2",
+ "effectiveModel": "gpt-image-2:network",
+ "addressAs": "gpt-image-2:network",
+ "providerAlias": "network",
+ "status": "success",
+ "resultUrls": [
+  "https://plusvibeapi.ru/media/r/2026-12-12/cmxksktu500qkzy01wi58pwet_80657e2c96bb2b47248cb134/0.png"
+ ],
+ "resultsExpireAt": "2026-12-17T19:13:14.867Z",
+ "resultText": null,
+ "resultMeta": null,
+ "priceRub": 0.53,
+ "failMsg": null,
+ "errorCode": null,
+ "failReason": null,
+ "failReasonMessage": null,
+ "retryGuidance": null,
+ "stage": "completed",
+ "failure": null,
+ "effectiveOpts": {
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "mode": "image-to-image",
+  "image_url": "https://plusvibeapi.ru/api/studio/upload/6992fffbfdb77e593cf6e2fa12f232db/upload.png"
+ },
+ "jobId": "cmxksktu500qkzy01wi58pwet",
+ "name": "n16c_rehab_doctor"
+}

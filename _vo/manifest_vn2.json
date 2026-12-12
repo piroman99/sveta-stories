@@ -2119,12 +2119,12 @@
  },
  "ostatsya_50_0": {
   "sha": "99ca042a59cf5f6d",
-  "role": "vrach",
-  "voice": "Orus",
+  "role": "vrach_uzi",
+  "voice": "Matilda",
   "file": "ostatsya_50_0_0.wav",
   "text": "Мальчик",
-  "dur": 1.01,
-  "price": 0.04
+  "dur": 1.04,
+  "price": 0.08
  },
  "ostatsya_50_1": {
   "sha": "a8ce4ef336909813",
@@ -2136,13 +2136,13 @@
   "price": 0.08
  },
  "ostatsya_50_2": {
-  "sha": "1801e541529d73db",
-  "role": "vrach",
-  "voice": "Orus",
+  "sha": "8943f57d0b4f4cee",
+  "role": "vrach_uzi",
+  "voice": "Matilda",
   "file": "ostatsya_50_2_0.wav",
-  "text": "Срок, середина июля",
-  "dur": 2.32,
-  "price": 0.11
+  "text": "Срок, двенадцать недель",
+  "dur": 2.24,
+  "price": 0.25
  },
  "ostatsya_51_0": {
   "sha": "9f2d39934ae2a92c",

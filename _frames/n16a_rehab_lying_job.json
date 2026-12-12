@@ -1,0 +1,31 @@
+{
+ "model": "gpt-image-2",
+ "provider": "network",
+ "requestedModel": "gpt-image-2",
+ "effectiveModel": "gpt-image-2:network",
+ "addressAs": "gpt-image-2:network",
+ "providerAlias": "network",
+ "status": "success",
+ "resultUrls": [
+  "https://plusvibeapi.ru/api/media/file/cmxkq8ofz006szy019o1d6hl7/0?sig=1797703664.95da6a6b68ca90fa6c5b0d27c59d6590"
+ ],
+ "resultsExpireAt": "2026-12-17T18:07:44.321Z",
+ "resultText": null,
+ "resultMeta": null,
+ "priceRub": 0.53,
+ "failMsg": null,
+ "errorCode": null,
+ "failReason": null,
+ "failReasonMessage": null,
+ "retryGuidance": null,
+ "stage": "completed",
+ "failure": null,
+ "effectiveOpts": {
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "mode": "image-to-image",
+  "image_url": "https://plusvibeapi.ru/api/studio/upload/15f336ef1c72d921944354c989d82a6d/upload.png"
+ },
+ "jobId": "cmxkq8ofz006szy019o1d6hl7",
+ "name": "n16a_rehab_lying"
+}

@@ -54,7 +54,7 @@ window.VN = {
    ]
   }
  ],
- "voVer": 2429302482,
+ "voVer": 3386288992,
  "avm": "media/teaser_v3.mp4",
  "music": {
   "vyhodnoy": "audio/stories_vyhodnoy5b.mp3",
@@ -1356,14 +1356,14 @@ window.VN = {
     {
      "tx": "Потом была неврология. Уже без аппарата, голос хриплый, рук почти не чувствую.",
      "fx": "off",
-     "bg": "img/n16_rehab_vertical.webp",
+     "bg": "img/n16a_rehab_lying.webp",
      "vo": "audio/vo/ostatsya_39_0.mp3",
      "vwho": "sveta_narr"
     },
     {
      "tx": "Невролог сказал буднично: «Попробуем вертикализировать. Руками, без аппарата».",
      "fx": "off",
-     "bg": "img/n16_rehab_vertical.webp",
+     "bg": "img/n16c_rehab_doctor.webp",
      "vo": [
       "audio/vo/ostatsya_40_0.mp3",
       "audio/vo/ostatsya_40_1.mp3"
@@ -1376,7 +1376,7 @@ window.VN = {
     {
      "tx": "Меня посадили на край кровати — это уже была победа. Потом две медсестры и мама подняли меня под мышки и под талию.",
      "fx": "off",
-     "bg": "img/n16b_rehab_sit.webp",
+     "bg": "img/n16d_rehab_team.webp",
      "vo": "audio/vo/ostatsya_41_0.mp3",
      "vwho": "sveta_narr"
     },
@@ -1397,7 +1397,7 @@ window.VN = {
     {
      "tx": "«Завтра попробуем снова», — сказал врач.",
      "fx": "off",
-     "bg": "img/n16_rehab_vertical.webp",
+     "bg": "img/n16d_rehab_team.webp",
      "vo": [
       "audio/vo/ostatsya_44_0.mp3",
       "audio/vo/ostatsya_44_1.mp3"
@@ -1410,7 +1410,7 @@ window.VN = {
     {
      "tx": "Мама села рядом и крепко взяла меня за руку: «Ты стояла. Хоть десять секунд».",
      "fx": "off",
-     "bg": "img/n16b_rehab_sit.webp",
+     "bg": "img/n16e_rehab_mama.webp",
      "vo": [
       "audio/vo/ostatsya_45_0.mp3",
       "audio/vo/ostatsya_45_1.mp3"
@@ -1423,14 +1423,14 @@ window.VN = {
     {
      "tx": "«Я ничего не чувствую, — прошептала я. — Как будто меня нет».",
      "fx": "off",
-     "bg": "img/n16b_rehab_sit.webp",
+     "bg": "img/n16e_rehab_mama.webp",
      "vo": "audio/vo/ostatsya_46_0.mp3",
      "vwho": "sveta"
     },
     {
      "tx": "Мама положила ладонь мне на колено: «Чувствуй вот это. Ты здесь».",
      "fx": "off",
-     "bg": "img/n16b_rehab_sit.webp",
+     "bg": "img/n16f_rehab_hand.webp",
      "vo": [
       "audio/vo/ostatsya_47_0.mp3",
       "audio/vo/ostatsya_47_1.mp3"
@@ -1443,7 +1443,7 @@ window.VN = {
     {
      "tx": "И снова — тихий шёпот: «Мама». Я вздрогнула и ничего не сказала.",
      "fx": "off",
-     "bg": "img/n16b_rehab_sit.webp",
+     "bg": "img/n16f_rehab_hand.webp",
      "vo": [
       "audio/vo/ostatsya_48_0.mp3",
       "audio/vo/ostatsya_48_1.mp3",
@@ -1464,24 +1464,24 @@ window.VN = {
      "vwho": "sveta_narr"
     },
     {
-     "tx": "«Мальчик, — сказала врач. — Срок — середина июля».",
+     "tx": "«Мальчик, — сказала врач. — Срок — двенадцать недель».",
      "fx": "off",
-     "bg": "img/n16b_rehab_sit.webp",
+     "bg": "img/n16g_uzi.webp",
      "vo": [
       "audio/vo/ostatsya_50_0.mp3",
       "audio/vo/ostatsya_50_1.mp3",
       "audio/vo/ostatsya_50_2.mp3"
      ],
      "vwho": [
-      "vrach",
+      "vrach_uzi",
       "sveta_narr",
-      "vrach"
+      "vrach_uzi"
      ]
     },
     {
      "tx": "Я лежала и считала: ноябрь, декабрь, январь. Всё это время внутри шла своя, отдельная жизнь, и её никто не заметил.",
      "fx": "off",
-     "bg": "img/n16b_rehab_sit.webp",
+     "bg": "img/n16h_rehab_count.webp",
      "vo": "audio/vo/ostatsya_51_0.mp3",
      "vwho": "sveta_narr"
     },
@@ -1977,5 +1977,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "https://github.com/piroman99/sveta-stories",
  "qrNote": "Исходники рассказа — по коду",
- "ver": 3491350410
+ "ver": 2043179246
 };

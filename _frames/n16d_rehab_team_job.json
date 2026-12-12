@@ -1,0 +1,31 @@
+{
+ "model": "gpt-image-2",
+ "provider": "network",
+ "requestedModel": "gpt-image-2",
+ "effectiveModel": "gpt-image-2:network",
+ "addressAs": "gpt-image-2:network",
+ "providerAlias": "network",
+ "status": "success",
+ "resultUrls": [
+  "https://plusvibeapi.ru/media/r/2026-12-12/cmxksw4ga0126zy01pkbxp2jr_7a3c50ada87e3e936ea899cc/0.png"
+ ],
+ "resultsExpireAt": "2026-12-17T19:22:00.199Z",
+ "resultText": null,
+ "resultMeta": null,
+ "priceRub": 0.53,
+ "failMsg": null,
+ "errorCode": null,
+ "failReason": null,
+ "failReasonMessage": null,
+ "retryGuidance": null,
+ "stage": "completed",
+ "failure": null,
+ "effectiveOpts": {
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "mode": "image-to-image",
+  "image_url": "https://plusvibeapi.ru/api/studio/upload/b8a47e85ab850a1264ce3e9af9d9a72f/upload.png"
+ },
+ "jobId": "cmxksw4ga0126zy01pkbxp2jr",
+ "name": "n16d_rehab_team"
+}

@@ -1,0 +1,31 @@
+{
+ "model": "gpt-image-2",
+ "provider": "network",
+ "requestedModel": "gpt-image-2",
+ "effectiveModel": "gpt-image-2:network",
+ "addressAs": "gpt-image-2:network",
+ "providerAlias": "network",
+ "status": "success",
+ "resultUrls": [
+  "https://plusvibeapi.ru/api/media/file/cmxkqg8vw00ikzy015udgmsk2/0?sig=1797703999.dd076a75a10e9c1bb9f1e4c21f71807c"
+ ],
+ "resultsExpireAt": "2026-12-17T18:13:19.717Z",
+ "resultText": null,
+ "resultMeta": null,
+ "priceRub": 0.53,
+ "failMsg": null,
+ "errorCode": null,
+ "failReason": null,
+ "failReasonMessage": null,
+ "retryGuidance": null,
+ "stage": "completed",
+ "failure": null,
+ "effectiveOpts": {
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "mode": "image-to-image",
+  "image_url": "https://plusvibeapi.ru/api/studio/upload/9fde887a2fece557835b33f9bd099528/upload.png"
+ },
+ "jobId": "cmxkqg8vw00ikzy015udgmsk2",
+ "name": "n16h_rehab_count"
+}

@@ -1,0 +1,31 @@
+{
+ "model": "gpt-image-2",
+ "provider": "network",
+ "requestedModel": "gpt-image-2",
+ "effectiveModel": "gpt-image-2:network",
+ "addressAs": "gpt-image-2:network",
+ "providerAlias": "network",
+ "status": "success",
+ "resultUrls": [
+  "https://plusvibeapi.ru/media/s3/results/2026-12-12/cmxkqf2y400ewzy01xxhdvpwg_7c59c1b235561f8e00f5c21e/0.png"
+ ],
+ "resultsExpireAt": "2026-12-17T18:12:49.007Z",
+ "resultText": null,
+ "resultMeta": null,
+ "priceRub": 0.53,
+ "failMsg": null,
+ "errorCode": null,
+ "failReason": null,
+ "failReasonMessage": null,
+ "retryGuidance": null,
+ "stage": "completed",
+ "failure": null,
+ "effectiveOpts": {
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "mode": "image-to-image",
+  "image_url": "https://plusvibeapi.ru/api/studio/upload/dff8a6b3c7c95cc2f857edb42dd78857/upload.png"
+ },
+ "jobId": "cmxkqf2y400ewzy01xxhdvpwg",
+ "name": "n16g_uzi"
+}

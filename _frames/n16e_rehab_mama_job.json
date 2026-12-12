@@ -1,0 +1,31 @@
+{
+ "model": "gpt-image-2",
+ "provider": "network",
+ "requestedModel": "gpt-image-2",
+ "effectiveModel": "gpt-image-2:network",
+ "addressAs": "gpt-image-2:network",
+ "providerAlias": "network",
+ "status": "success",
+ "resultUrls": [
+  "https://plusvibeapi.ru/media/r/2026-12-12/cmxkt0oai017mzy01jr60ooev_489cd36ac90e659026172913/0.png"
+ ],
+ "resultsExpireAt": "2026-12-17T19:25:15.383Z",
+ "resultText": null,
+ "resultMeta": null,
+ "priceRub": 0.53,
+ "failMsg": null,
+ "errorCode": null,
+ "failReason": null,
+ "failReasonMessage": null,
+ "retryGuidance": null,
+ "stage": "completed",
+ "failure": null,
+ "effectiveOpts": {
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "mode": "image-to-image",
+  "image_url": "https://plusvibeapi.ru/api/studio/upload/aac1a288f3030eb1c024595d0a839c7b/upload.png"
+ },
+ "jobId": "cmxkt0oai017mzy01jr60ooev",
+ "name": "n16e_rehab_mama"
+}

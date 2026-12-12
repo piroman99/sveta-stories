@@ -1,0 +1,31 @@
+{
+ "model": "gpt-image-2",
+ "provider": "network",
+ "requestedModel": "gpt-image-2",
+ "effectiveModel": "gpt-image-2:network",
+ "addressAs": "gpt-image-2:network",
+ "providerAlias": "network",
+ "status": "success",
+ "resultUrls": [
+  "https://plusvibeapi.ru/api/media/file/cmxkqe3nm00dnzy01fj8fyb25/0?sig=1797703909.1967315c5c7ade73a246cbc606d7e08a"
+ ],
+ "resultsExpireAt": "2026-12-17T18:11:49.136Z",
+ "resultText": null,
+ "resultMeta": null,
+ "priceRub": 0.53,
+ "failMsg": null,
+ "errorCode": null,
+ "failReason": null,
+ "failReasonMessage": null,
+ "retryGuidance": null,
+ "stage": "completed",
+ "failure": null,
+ "effectiveOpts": {
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "mode": "image-to-image",
+  "image_url": "https://plusvibeapi.ru/api/studio/upload/01cc05cee710ab317dd28168fcbeab71/upload.png"
+ },
+ "jobId": "cmxkqe3nm00dnzy01fj8fyb25",
+ "name": "n16f_rehab_hand"
+}

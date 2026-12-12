@@ -1,0 +1,28 @@
+{
+ "model": "gpt-image-2:white",
+ "provider": "white",
+ "requestedModel": "gpt-image-2:white",
+ "effectiveModel": "gpt-image-2:white",
+ "addressAs": "gpt-image-2:white",
+ "providerAlias": "white",
+ "status": "success",
+ "resultUrls": [
+  "https://plusvibeapi.ru/api/media/file/cmxf3g9v007jczy01k05znv5y/0?sig=1797363133.c5d2ea8497f0ec738a6d497cd1e96bca"
+ ],
+ "resultsExpireAt": "2026-12-13T19:32:10.547Z",
+ "resultText": null,
+ "resultMeta": null,
+ "priceRub": 2.7,
+ "failMsg": null,
+ "errorCode": null,
+ "failReason": null,
+ "failReasonMessage": null,
+ "retryGuidance": null,
+ "stage": "completed",
+ "failure": null,
+ "effectiveOpts": {
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "mode": "text-to-image"
+ }
+}
