@@ -1436,29 +1436,29 @@
  "koridor_02_1": {
   "sha": "546c8a56482fc6b7",
   "role": "vrach",
-  "voice": "Orus",
+  "voice": "Daniel",
   "file": "koridor_02_1_0.wav",
   "text": "Давление падает",
-  "dur": 1.39,
-  "price": 0.09
+  "dur": 1.68,
+  "price": 0.17
  },
  "koridor_02_2": {
   "sha": "95e7f59bcaac3113",
-  "role": "vrach",
-  "voice": "Orus",
+  "role": "vrach3",
+  "voice": "George",
   "file": "koridor_02_2_0.wav",
   "text": "Ещё раз",
-  "dur": 1.2,
-  "price": 0.04
+  "dur": 0.96,
+  "price": 0.08
  },
  "koridor_02_3": {
   "sha": "1f46ea9877dd0f5b",
-  "role": "vrach",
-  "voice": "Orus",
+  "role": "vrach2",
+  "voice": "Liam",
   "file": "koridor_02_3_0.wav",
   "text": "Раз, два, три",
-  "dur": 3.14,
-  "price": 0.08
+  "dur": 2.0,
+  "price": 0.15
  },
  "koridor_03_0": {
   "sha": "41eaa872e886eeb4",
@@ -1751,11 +1751,11 @@
  "ostatsya_25_1": {
   "sha": "43ddd7d389216afa",
   "role": "vrach",
-  "voice": "Orus",
+  "voice": "Daniel",
   "file": "ostatsya_25_1_0.wav",
   "text": "тихо, тихо, всё, всё",
-  "dur": 2.16,
-  "price": 0.12
+  "dur": 2.96,
+  "price": 0.22
  },
  "ostatsya_26_0": {
   "sha": "31b07cbc6f197205",
@@ -1768,12 +1768,12 @@
  },
  "ostatsya_26_1": {
   "sha": "ccab6a7163b70223",
-  "role": "vrach",
-  "voice": "Orus",
+  "role": "meds",
+  "voice": "Alice",
   "file": "ostatsya_26_1_0.wav",
   "text": "Она дышит!",
-  "dur": 1.4,
-  "price": 0.06
+  "dur": 1.52,
+  "price": 0.11
  },
  "ostatsya_26_2": {
   "sha": "390ff8e40ee12d4b",

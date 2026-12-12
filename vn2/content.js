@@ -54,7 +54,7 @@ window.VN = {
    ]
   }
  ],
- "voVer": 2531534074,
+ "voVer": 3977773228,
  "avm": "media/teaser_v3.mp4",
  "music": {
   "vyhodnoy": "audio/stories_vyhodnoy5b.mp3",
@@ -976,8 +976,8 @@ window.VN = {
      "vwho": [
       "narr",
       "vrach",
-      "vrach",
-      "vrach"
+      "vrach3",
+      "vrach2"
      ]
     },
     {
@@ -1225,7 +1225,7 @@ window.VN = {
      ],
      "vwho": [
       "sveta_narr",
-      "vrach",
+      "meds",
       "sveta_narr"
      ]
     },
@@ -1977,5 +1977,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "https://github.com/piroman99/sveta-stories",
  "qrNote": "Исходники рассказа — по коду",
- "ver": 710032018
+ "ver": 911318469
 };

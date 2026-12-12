@@ -37,8 +37,44 @@
    "style": "Мужской голос, милиционер на службе. Говорит негромко, коротко, служебно, без угрозы и без подобострастия."
   },
   "vrach": {
-   "voice": "Orus",
-   "style": "Мужской голос, врач лет пятидесяти. Говорит ровно, буднично, профессионально, без сочувствия в голосе и без холода."
+   "voice": "Daniel",
+   "model": "elevenlabs-v4-tts",
+   "opts": {
+    "engine": "v4",
+    "language_code": "ru",
+    "stability": 0.3,
+    "similarity_boost": 0.8
+   }
+  },
+  "vrach2": {
+   "voice": "Liam",
+   "model": "elevenlabs-v4-tts",
+   "opts": {
+    "engine": "v4",
+    "language_code": "ru",
+    "stability": 0.3,
+    "similarity_boost": 0.8
+   }
+  },
+  "vrach3": {
+   "voice": "George",
+   "model": "elevenlabs-v4-tts",
+   "opts": {
+    "engine": "v4",
+    "language_code": "ru",
+    "stability": 0.3,
+    "similarity_boost": 0.8
+   }
+  },
+  "meds": {
+   "voice": "Alice",
+   "model": "elevenlabs-v4-tts",
+   "opts": {
+    "engine": "v4",
+    "language_code": "ru",
+    "stability": 0.35,
+    "similarity_boost": 0.8
+   }
   },
   "otec": {
    "voice": "Sadaltager",
@@ -1259,11 +1295,11 @@
      "text": "Давление падает"
     },
     {
-     "role": "vrach",
+     "role": "vrach3",
      "text": "Ещё раз"
     },
     {
-     "role": "vrach",
+     "role": "vrach2",
      "text": "Раз, два, три"
     }
    ]
@@ -1583,7 +1619,7 @@
      "text": "И последнее вплетение:"
     },
     {
-     "role": "vrach",
+     "role": "meds",
      "text": "Она дышит!"
     },
     {

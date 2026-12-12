@@ -54,6 +54,12 @@ VOAUD = os.path.join(AUD, 'vo')
 # Глухо, как через дверь: правка 11 — голоса в коридоре «Свет в конце».
 # Фильтр применяется к сегментам узла при сборке, кэш — _vo/mp3_fx/<узел>/.
 MUFFLE = {'koridor': 'lowpass=f=3400,volume=-10dB'}
+# Голоса врачей за стеной звучат СБОКУ (его вопрос 2026-12-12): в тексте
+# «голоса шли сбоку». Моно→стерео, источник справа; закадр остаётся в центре.
+# Плюс +4 дБ к приглушённому слою: без этого команды тонут под фильтром.
+PAN_ROLE = {('koridor', 'vrach'): 'volume=4dB,pan=stereo|c0=0.35*c0|c1=1.0*c0',
+            ('koridor', 'vrach2'): 'volume=4dB,pan=stereo|c0=0.30*c0|c1=1.0*c0',
+            ('koridor', 'vrach3'): 'volume=4dB,pan=stereo|c0=0.45*c0|c1=0.9*c0'}
 VO_FX = os.path.join(ROOT, '_vo', 'mp3_fx')
 FFMPEG = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(HERE))),
                       '.probe', '.lib', 'imageio_ffmpeg', 'binaries',
@@ -379,12 +385,13 @@ def _muffled(src, node, chain):
     os.makedirs(d, exist_ok=True)
     dst = os.path.join(d, os.path.basename(src))
     stamp = dst + '.src'
-    sig = '%d:%d' % (os.path.getsize(src), int(os.path.getmtime(src)))
+    sig = '%d:%d:%s' % (os.path.getsize(src), int(os.path.getmtime(src)), chain)
     if os.path.exists(dst) and os.path.exists(stamp):
         if open(stamp, encoding='utf-8').read().strip() == sig:
             return dst
     r = subprocess.run([FFMPEG, '-y', '-i', src, '-af', chain,
-                        '-ar', '44100', '-ac', '1', '-b:a', '96k', dst],
+                        '-ar', '44100', '-ac', '2' if 'pan=' in chain else '1',
+                        '-b:a', '96k', dst],
                        capture_output=True, text=True)
     if r.returncode != 0:
         raise RuntimeError('ffmpeg (muffle): ' + r.stderr[-300:])
@@ -418,8 +425,14 @@ def ensure_vo():
                 break
             dst = os.path.join(VOAUD, key + '.mp3')
             src = os.path.join(VO_MP3, os.path.splitext(m['file'])[0] + '.mp3')
-            if rec['node'] in MUFFLE and os.path.exists(src):
-                src = _muffled(src, rec['node'], MUFFLE[rec['node']])
+            chain = []
+            if rec['node'] in MUFFLE:
+                chain.append(MUFFLE[rec['node']])
+            pan = PAN_ROLE.get((rec['node'], seg['role']))
+            if pan:
+                chain.append(pan)
+            if chain and os.path.exists(src):
+                src = _muffled(src, rec['node'], ','.join(chain))
             if os.path.exists(src):
                 # Сравнивать по содержимому, а не по mtime: mtimе-проверка
                 # пропускала подмену файла старой раскладкой (2026-12-05,
