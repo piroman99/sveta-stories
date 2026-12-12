@@ -1706,7 +1706,7 @@ window.VN = {
     {
      "tx": "Сначала он ездил на отцовской «шестёрке». Потом взял свою — старую, но ухоженную: мыл её во дворе и разговаривал с ней, как с живой.",
      "fx": "off",
-     "bg": "img/n23_kostya_tlc.webp",
+     "bg": "img/n23a_shestyorka_wash.webp",
      "vo": "audio/vo/ostatsya_78_0.mp3",
      "vwho": "sveta_narr"
     },
@@ -1977,5 +1977,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "https://github.com/piroman99/sveta-stories",
  "qrNote": "Исходники рассказа — по коду",
- "ver": 2673998531
+ "ver": 3545119284
 };
