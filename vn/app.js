@@ -886,8 +886,11 @@
     sfxName = src;
     sfx.src = plAud.get(src) || src;
     sfx.volume = 1.0;
+    // Уровень приглушения — на страницу: @sfx sirena_skoraya 0.72 оставляет музыку
+    // почти на месте (тихий фон за стеной), выстрел по умолчанию валит её до 30 %.
+    const duck = pg.sfxDuck ? pg.sfxDuck : SFX_DUCK;
     sfxDucked = true;
-    duckTo(SFX_DUCK, SFX_DUCK_IN);
+    duckTo(duck, SFX_DUCK_IN);
     sfx.play().catch(sfxRestore);
     sfx.onended = sfxRestore;
   }

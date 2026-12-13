@@ -112,6 +112,69 @@ def main():
             else:
                 fail.append('#101 писк не играет или не 8.6 с')
 
+            # 4. сирена скорой за стеной: старт на #91 (до фраз бригады), продолжение
+            # на #92 и снятие на #93. ?page=N — СМЕЩЕНИЕ внутри узла (0-based):
+            # koridor page=1 = #91, page=2 = #92, page=3 = #93
+            go(b, 4, 1)
+            s5 = sfx(b)
+            m5 = music(b)
+            print('== #91 скорая: src=%s paused=%s t=%.2f dur=%.2f ducked=%s  музыка duck=%.2f'
+                  % (s5.get('src'), s5.get('paused'), s5.get('t', 0), s5.get('dur') or 0,
+                     s5.get('ducked'), m5.get('duck', 1)))
+            if 'sirena_skoraya.mp3' in (s5.get('src') or '') and not s5.get('paused') \
+                    and abs((s5.get('dur') or 0) - 18.0) < 0.2 \
+                    and abs(m5.get('duck', 1) - 0.50) < 0.02:
+                ok += 1
+            else:
+                fail.append('#91 скорая не играет или dur/duck не те')
+            t91 = s5.get('t', 0)
+
+            click(b)
+            p = b.js(PROBE_P)
+            s6 = sfx(b)
+            m6 = music(b)
+            print('== #92 (pos=%s): src=%s paused=%s t=%.2f ducked=%s  музыка duck=%.2f'
+                  % (p, s6.get('src'), s6.get('paused'), s6.get('t', 0), s6.get('ducked'),
+                     m6.get('duck', 1)))
+            if 'sirena_skoraya.mp3' in (s6.get('src') or '') and not s6.get('paused') \
+                    and s6.get('t', 0) > t91 + 0.3:
+                print('   ПРОДОЛЖЕНИЕ через фразы бригады: t %.2f -> %.2f'
+                      % (t91, s6.get('t', 0)))
+                ok += 1
+            else:
+                fail.append('#92 сирена не продолжилась (t %.2f -> %.2f)'
+                            % (t91, s6.get('t', 0)))
+
+            click(b)
+            p = b.js(PROBE_P)
+            s7 = sfx(b)
+            m7 = music(b)
+            print('== #93 (pos=%s): src=%s paused=%s t=%.2f  музыка duck=%.2f'
+                  % (p, s7.get('src') or '—', s7.get('paused'), s7.get('t', 0),
+                     m7.get('duck', 1)))
+            if 'sirena_skoraya.mp3' in (s7.get('src') or '') and not s7.get('paused'):
+                print('   сирена живёт до конца файла (страницы её не снимают)')
+                ok += 1
+            else:
+                fail.append('#93 сирена оборвалась раньше конца файла')
+
+            # 5. файл кончился — музыка возвращается сама
+            t_end = 0.0
+            while t_end < 22.0:
+                s8 = sfx(b)
+                m8 = music(b)
+                if s8.get('paused') and m8.get('vol', 1) > 0.9:
+                    break
+                time.sleep(0.5)
+                t_end += 0.5
+            print('== конец файла через %.1f с: paused=%s  музыка vol=%.2f'
+                  % (t_end, s8.get('paused'), m8.get('vol', 1)))
+            if s8.get('paused') and m8.get('vol', 1) > 0.9:
+                print('   музыка вернулась')
+                ok += 1
+            else:
+                fail.append('после конца сирены музыка не вернулась')
+
             errs = [e for e in b.errors() if 'favicon' not in e]
             print('== JS-ошибок: %d' % len(errs))
             for e in errs[:5]:

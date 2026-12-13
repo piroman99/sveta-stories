@@ -965,12 +965,16 @@ window.VN = {
     {
      "tx": "Коридор был длинный, белый, без единой двери, и в конце его стоял свет.",
      "fx": "svet",
+     "sfx": "audio/sfx/sirena_skoraya.mp3",
+     "sfxDuck": 0.5,
      "vo": "audio/vo/koridor_01_0.mp3",
      "vwho": "narr"
     },
     {
      "tx": "Голоса шли сбоку, приглушённые, будто через стену: «Давление падает». — «Ещё раз». — «Раз, два, три».",
      "fx": "svet",
+     "sfx": "audio/sfx/sirena_skoraya.mp3",
+     "sfxDuck": 0.5,
      "vo": [
       "audio/vo/koridor_02_0.mp3",
       "audio/vo/koridor_02_1.mp3",
@@ -1982,5 +1986,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "https://github.com/piroman99/sveta-stories",
  "qrNote": "Исходники рассказа — по коду",
- "ver": 2902007566
+ "ver": 942428425
 };

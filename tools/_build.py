@@ -125,15 +125,17 @@ def parse_script(path):
     music = []          # [(ключ, файл)] из строк "# music: ключ | файл.mp3"
     forks = {}          # узел -> [{'t': подпись, 'node': куда}] из строк "# fork: ..."
     meta = {}           # "# end: Конец второй серии" и подобное
-    state = {'bg': None, 'music': None, 'fx': None, 'sfx': None}
+    state = {'bg': None, 'music': None, 'fx': None, 'sfx': None, 'sfx_duck': None}
 
     def flush():
         nonlocal buf
         text = '\n'.join(buf).strip()
         if cur is not None and text:
             cur['pages'].append({'tx': text, 'bg': state['bg'], 'fx': state['fx'],
-                                 'music': state['music'], 'sfx': state['sfx']})
+                                 'music': state['music'], 'sfx': state['sfx'],
+                                 'sfx_duck': state['sfx_duck']})
             state['sfx'] = None     # @sfx — ОДИН звук на ОДНУ страницу (не тянется дальше)
+            state['sfx_duck'] = None
         buf = []
 
     with open(path, encoding='utf-8') as fh:
@@ -152,6 +154,7 @@ def parse_script(path):
                     state['bg'] = None      # @bg живёт до следующего @bg, но не через узел
                     state['fx'] = None      # эффект кодом — только на своих страницах
                     state['sfx'] = None     # звук сцены — только на своей странице
+                    state['sfx_duck'] = None
                     state['music'] = None   # тема страницы — до следующего @music/узла
                 elif body.startswith('music:'):
                     parts = [p.strip() for p in body[len('music:'):].split('|')]
@@ -196,13 +199,25 @@ def parse_script(path):
             if line.strip().startswith('@sfx '):
                 # звук сцены из assets/sfx/<ключ>.mp3 — ОДИН на страницу:
                 # @sfx vystrely_dvor. Следующая страница без @sfx его не получит.
+                # Второй аргумент — до какой доли глушить музыку (по умолчанию 0.30):
+                # @sfx sirena_skoraya 0.72 — тихий фон, музыку почти не трогаем.
                 flush()
-                key = line.strip()[len('@sfx '):].strip()
+                parts = line.strip()[len('@sfx '):].split()
+                key = parts[0] if parts else ''
                 if not key:
                     sys.exit('пустой @sfx: %r' % line)
                 if not os.path.exists(os.path.join(ROOT, 'assets', 'sfx', key + '.mp3')):
                     sys.exit('@sfx %r: нет файла assets/sfx/%s.mp3' % (key, key))
                 state['sfx'] = key
+                state['sfx_duck'] = None
+                if len(parts) > 1:
+                    try:
+                        duck = float(parts[1])
+                    except ValueError:
+                        sys.exit('@sfx %s: глушение %r не число' % (key, parts[1]))
+                    if not 0.0 < duck <= 1.0:
+                        sys.exit('@sfx %s: глушение %s вне (0, 1]' % (key, duck))
+                    state['sfx_duck'] = duck
                 continue
             if not line.strip():
                 flush()
@@ -569,6 +584,8 @@ def main():
                 prev_music = pm
             if page.get('sfx'):
                 out['sfx'] = ensure_sfx(page['sfx'])
+                if page.get('sfx_duck') is not None:
+                    out['sfxDuck'] = round(float(page['sfx_duck']), 3)
             if page['bg']:
                 pbg = ensure_frame(page['bg'], frames)
                 if pbg is None:
