@@ -13,7 +13,7 @@ window.VN = {
     "nanobot 🐈"
    ],
    "notes": [
-    "Сюжет, правки и отбор кадров — Иван; текст, кадры и сборка — nanobot"
+    "Сюжет, правки и отбор кадров — Иван; текст, кадры, голоса и сборка — nanobot"
    ]
   },
   {
@@ -26,13 +26,33 @@ window.VN = {
    ]
   },
   {
-   "h": "Кадры и музыка",
+   "h": "Кадры",
    "rows": [
-    "Иллюстрации|gpt-image-2",
-    "Тема|lyria-3-5"
+    "Иллюстрации|gpt-image-2"
    ],
    "notes": [
-    "Кадры 16:9 по промптам из data/frames.json; две темы — выходной и будень"
+    "Кадры 16:9 по промптам из data/frames.json; без дорисовок и коллажей"
+   ]
+  },
+  {
+   "h": "Голоса",
+   "rows": [
+    "Закадр и герои|gemini-3.8-flash-tts",
+    "Врачи и медсёстры|elevenlabs-v4-tts"
+   ],
+   "notes": [
+    "Семнадцать голосов, озвучка постранично"
+   ]
+  },
+  {
+   "h": "Музыка и звуки",
+   "rows": [
+    "«Выходной», «Будень», «После — пусто»|lyria-3-5",
+    "«После — жизнь» и музыка тизера|suno v6",
+    "Звуки сцены|elevenlabs-sound-effects-v3"
+   ],
+   "notes": [
+    "Пять тем на два финала; выстрелы, осечка, сирена и писк монитора — отдельными файлами"
    ]
   },
   {
@@ -41,7 +61,7 @@ window.VN = {
     "Движок|«Зарянка» · веб-новелла"
    ],
    "notes": [
-    "Москва, октябрь 1996. Все персонажи вымышлены."
+    "Москва, ноябрь 1996. Все персонажи вымышлены."
    ]
   },
   {
@@ -54,13 +74,15 @@ window.VN = {
    ]
   }
  ],
+ "crMusic": "cr",
  "voVer": 2500344476,
  "avm": "media/teaser_v3.mp4",
  "music": {
   "vyhodnoy": "audio/stories_vyhodnoy5b.mp3",
   "buden": "audio/stories_buden.mp3",
   "pusto": "audio/stories_posle_pusto.mp3",
-  "zhizn": "audio/stories_posle_zhizn.mp3"
+  "zhizn": "audio/stories_posle_zhizn.mp3",
+  "cr": "audio/stories_teaser_cue_a_0.mp3"
  },
  "chars": {},
  "chapters": [
@@ -1986,5 +2008,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "https://github.com/piroman99/sveta-stories",
  "qrNote": "Исходники рассказа — по коду",
- "ver": 1991224360
+ "ver": 3875479041
 };

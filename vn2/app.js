@@ -1826,11 +1826,31 @@
     crList.style.animationDelay = "";
     crList.style.animationPlayState = "";
   }
+  // ---------- музыка титров ----------
+  // Ролл идёт со СВОЕЙ темой — музыка тизера (ключ D.crMusic в D.music), а не с
+  // темой последней страницы (Иван 2026-12-13: «звучащую музыку добавим в титры»).
+  // Нет D.crMusic (история 1) — титры идут как раньше, под тему сцены.
+  let crPrevMusic = null;
+  function crMusicStart() {
+    if (!D.crMusic || !started || !musicOn || crPrevMusic !== null) return;
+    if (!D.music || !D.music[D.crMusic]) return;
+    crPrevMusic = musicKey;
+    duckTo(1, 200);                 // титры — без приглушения от сцены
+    setMusic(D.crMusic);
+    if (music.paused) music.play().catch(() => {});
+  }
+  function crMusicEnd() {
+    if (crPrevMusic === null) return;
+    const back = crPrevMusic;
+    crPrevMusic = null;
+    if (back && back !== musicKey) setMusic(back);
+  }
   function openCredits() {
     renderCredits();
     endScr.classList.remove("show");        // титры — поверх пустого кадра, не поверх кнопок
     creditsEl.classList.add("show");
     creditsEl.setAttribute("aria-hidden", "false");
+    crMusicStart();
     runRoll();
   }
   function finishCredits() {
@@ -1842,6 +1862,7 @@
     creditsEl.classList.remove("show");
     creditsEl.setAttribute("aria-hidden", "true");
     stopRoll();
+    crMusicEnd();
   }
   if (crList) crList.addEventListener("animationend", (e) => {
     if (e.animationName === "crUp") finishCredits();
@@ -2085,6 +2106,10 @@
     if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
   }
   // отладочные хуки для автотестов движка (без влияния на работу)
+  // отладочный вход для снимков титров (?credits=1 и проверка музыки) — не UI
+  window.__CR = { open: openCredits, close: closeCredits,
+                  state: () => ({ open: crOpen(), src: music.src, paused: music.paused,
+                                  vol: music.volume, key: musicKey }) };
   window.__PL = { img: plImg, aud: plAud, vid: plVid, miss: plMiss,
                   queue: () => plQ.length, off: () => PRELOAD_OFF,
                   // память: сколько декодированных байт держим и каков потолок
