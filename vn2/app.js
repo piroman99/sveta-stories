@@ -839,18 +839,22 @@
     }
     return nd.music || "";
   }
-  function setMusic(key) {
+  // msOut/msIn — длина фейда; по умолчанию короткий (смена темы внутри сцены),
+  // на стыке «картинка -> титры» передаётся длинный (Иван 2026-12-13: «через fade»).
+  function setMusic(key, msOut, msIn) {
     if (key === musicKey) return;
     musicKey = key;
+    // тема титров закольцована: после ролла она остаётся на экране конца серии
+    music.loop = !!(D.crMusic && key === D.crMusic);
     const src = assetUrl(D.music[key]);
     if (!src) return;
     const swap = () => {
       music.src = plAud.get(src) || src;   // предзагруженный blob — стартует мгновенно
       music.volume = 0;
       if (musicOn && started) music.play().catch(() => {});
-      fadeTo(duck, 700);
+      fadeTo(duck, msIn || 700);
     };
-    if (musicOn && started && !music.paused) fadeTo(0, PACE * 380, swap);
+    if (musicOn && started && !music.paused) fadeTo(0, msOut || PACE * 380, swap);
     else { swap(); music.volume = 1; }
   }
 
@@ -1440,6 +1444,7 @@
     showHud(false); hideScreens();
     setBg("");
     music.pause(); stopVoice();
+    music.loop = false;              // закольцованная тема титров не должна тянуться в меню
     musicKey = null;                 // иначе setMusic() на рестарте решит «уже играет»
     title.classList.add("show");
     autoOn = AUTO_DEFAULT; syncToggles();
@@ -1830,20 +1835,26 @@
   // Ролл идёт со СВОЕЙ темой — музыка тизера (ключ D.crMusic в D.music), а не с
   // темой последней страницы (Иван 2026-12-13: «звучащую музыку добавим в титры»).
   // Нет D.crMusic (история 1) — титры идут как раньше, под тему сцены.
-  let crPrevMusic = null;
+  // Стык последняя страница -> титры делается ДЛИННЫМ фейдом: картинка уходит в
+  // чёрное, музыка гаснет вместе с ней (1.6 с), тема тизера входит из тишины
+  // (1.8 с). Короткий фейд 0.38/0.7 с читался как обрыв (Иван 2026-12-13).
+  const CR_FADE_OUT = 1600;
+  const CR_FADE_IN = 1800;
+  let crMusicOn = false;
   function crMusicStart() {
-    if (!D.crMusic || !started || !musicOn || crPrevMusic !== null) return;
+    if (!D.crMusic || !started || !musicOn || crMusicOn) return;
     if (!D.music || !D.music[D.crMusic]) return;
-    crPrevMusic = musicKey;
+    crMusicOn = true;
     duckTo(1, 200);                 // титры — без приглушения от сцены
-    setMusic(D.crMusic);
+    setMusic(D.crMusic, CR_FADE_OUT, CR_FADE_IN);
     if (music.paused) music.play().catch(() => {});
   }
   function crMusicEnd() {
-    if (crPrevMusic === null) return;
-    const back = crPrevMusic;
-    crPrevMusic = null;
-    if (back && back !== musicKey) setMusic(back);
+    // Обратно на тему сцены НЕ возвращаемся: тема тизера закольцована и живёт
+    // на экране конца серии (Иван 2026-12-13: «надо бы закольцевать музыку»).
+    if (!crMusicOn) return;
+    crMusicOn = false;
+    if (D.crMusic && musicKey === D.crMusic) music.loop = true;
   }
   function openCredits() {
     renderCredits();
