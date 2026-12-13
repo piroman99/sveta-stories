@@ -11,7 +11,7 @@
   const box = $("box"), nameEl = $("name"), textEl = $("text"), chapter = $("chapter");
   const chLabel = $("chlabel"), pageno = $("pageno");   // глава + номер страницы
   const hud = $("hud"), title = $("title"), vlayer = $("vlayer"), znak = $("znak"), vskip = $("vskip");
-  const music = $("music"), voice = $("voice");
+  const music = $("music"), voice = $("voice"), sfx = $("sfx");
   const cinema = $("cinema"), avm = $("avm"), skip = $("skip");
   const endScr = $("end"), prevBtn = $("prev"), nextBtn = $("next");
   const creditsEl = $("credits"), crList = $("crlist");   // титры (ролл)
@@ -614,6 +614,7 @@
       out.push(charUrl(c[0], "neutral"));
     });
     voList(pg, nd).forEach((u) => out.push(u));   // голос — тоже часть «окна»
+    if (pg.sfx) out.push(assetUrl(pg.sfx));        // звук сцены — рядом, стартует сразу
     return out;
   }
   function plNode(ni, prio) {
@@ -851,6 +852,38 @@
     };
     if (musicOn && started && !music.paused) fadeTo(0, PACE * 380, swap);
     else { swap(); music.volume = 1; }
+  }
+
+  // ---------- звуки сцены (@sfx) ----------
+  // Второй канал: короткий звук на страницу (выстрелы, щелчок, дверь). Один
+  // <audio> на все, звуки не накладываются: новая страница = новый звук.
+  // Музыка под звуком уходит до 30 % и возвращается сама — иначе выстрел
+  // звучит «из-за стены» (музыка −17.8 LUFS против пика −1.3 у звука).
+  const SFX_DUCK = 0.30;
+  const SFX_DUCK_IN = 250;
+  const SFX_DUCK_OUT = 900;
+  let sfxDucked = false;
+  function sfxRestore() {
+    if (!sfxDucked) return;
+    sfxDucked = false;
+    duckTo(1, SFX_DUCK_OUT);
+  }
+  function stopSfx() {
+    if (!sfx.paused) sfx.pause();
+    sfx.removeAttribute("src");
+    sfx.onended = null;
+    sfxRestore();
+  }
+  function playSfx(pg) {
+    const src = pg && pg.sfx ? assetUrl(pg.sfx) : "";
+    stopSfx();
+    if (!src || !voiceOn) return;   // выключен «Голос» — сцена без звуков
+    sfx.src = plAud.get(src) || src;
+    sfx.volume = 1.0;
+    sfxDucked = true;
+    duckTo(SFX_DUCK, SFX_DUCK_IN);
+    sfx.play().catch(sfxRestore);
+    sfx.onended = sfxRestore;
   }
 
   // ---------- голос (постранично, может быть НЕСКОЛЬКО сегментов) ----------
@@ -1243,6 +1276,7 @@
     if (pg.name) { nameEl.style.visibility = "visible"; nameEl.textContent = pg.name; }
     else nameEl.style.visibility = "hidden";
     playVoice(pg, nd);
+    playSfx(pg);
     const lastOfNode = (s.p === nd.pages.length - 1);
     typeText(pg.tx, function () {
       scheduleAuto();
@@ -1349,6 +1383,7 @@
   function enterEnd() {
     clearTimeout(autoTimer);
     playToken++;
+    stopSfx();              // звук сцены не тянем на финальный экран
     const kick = $("e-kicker");
     if (kick && D.endKicker) kick.textContent = D.endKicker;
     curNode = -1;
@@ -1622,8 +1657,8 @@
   $("t-text").onclick = (e) => { e.stopPropagation(); textOn = !textOn; syncToggles(); };
   $("t-voice").onclick = (e) => {
     e.stopPropagation(); voiceOn = !voiceOn; syncToggles();
-    if (!voiceOn) voice.pause();
-    else { const s = SCENES[pos]; if (s) { const nd = NODES[s.n]; playVoice(nd.pages[s.p], nd); } }
+    if (!voiceOn) { voice.pause(); stopSfx(); }
+    else { const s = SCENES[pos]; if (s) { const nd = NODES[s.n]; playVoice(nd.pages[s.p], nd); playSfx(nd.pages[s.p]); } }
     if (autoOn) scheduleAuto();
   };
   $("t-music").onclick = (e) => {
@@ -2063,7 +2098,12 @@
                    get voice() { return { paused: voice.paused, t: voice.currentTime,
                                           dur: voice.duration, q: voQ.length,
                                           who: curVo, files: voQ.slice(),
-                                          src: (voice.currentSrc || "").split("/").pop() }; } };
+                                          src: (voice.currentSrc || "").split("/").pop() }; },
+                   // звук сцены (@sfx) — для проверки «звук есть, музыка приглушена»
+                   get sfx() { return { paused: sfx.paused, t: sfx.currentTime,
+                                        dur: sfx.duration, vol: sfx.volume,
+                                        ducked: sfxDucked,
+                                        src: (sfx.currentSrc || "").split("/").pop() }; } };
   window.__TOC = { open: tocOpen, close: tocClose, jump: tocJump, reset: resetProg,
                    render: renderToc, get max() { return progMax; },
                    get shown() { return tocShown; },

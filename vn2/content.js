@@ -819,6 +819,7 @@ window.VN = {
     },
     {
      "tx": "Три выстрела прозвучали буднично, без эха: два в него, один в неё.",
+     "sfx": "audio/sfx/vystrely_dvor.mp3",
      "bg": "img/n04b_pov_vystrel.webp",
      "vo": "audio/vo/dvor_13_0.mp3",
      "vwho": "narr"
@@ -843,6 +844,7 @@ window.VN = {
     },
     {
      "tx": "Четвёртый не случился. Щелчок — и тишина. Пистолет он опустил не сразу: постоял, посмотрел, как они лежат.",
+     "sfx": "audio/sfx/osechka.mp3",
      "bg": "img/n04_yard_shots.webp",
      "vo": "audio/vo/dvor_17_0.mp3",
      "vwho": "narr"
@@ -1977,5 +1979,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "https://github.com/piroman99/sveta-stories",
  "qrNote": "Исходники рассказа — по коду",
- "ver": 3545119284
+ "ver": 294819452
 };

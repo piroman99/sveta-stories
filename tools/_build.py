@@ -125,14 +125,15 @@ def parse_script(path):
     music = []          # [(ключ, файл)] из строк "# music: ключ | файл.mp3"
     forks = {}          # узел -> [{'t': подпись, 'node': куда}] из строк "# fork: ..."
     meta = {}           # "# end: Конец второй серии" и подобное
-    state = {'bg': None, 'music': None, 'fx': None}
+    state = {'bg': None, 'music': None, 'fx': None, 'sfx': None}
 
     def flush():
         nonlocal buf
         text = '\n'.join(buf).strip()
         if cur is not None and text:
             cur['pages'].append({'tx': text, 'bg': state['bg'], 'fx': state['fx'],
-                                 'music': state['music']})
+                                 'music': state['music'], 'sfx': state['sfx']})
+            state['sfx'] = None     # @sfx — ОДИН звук на ОДНУ страницу (не тянется дальше)
         buf = []
 
     with open(path, encoding='utf-8') as fh:
@@ -150,6 +151,7 @@ def parse_script(path):
                     nodes.append(cur)
                     state['bg'] = None      # @bg живёт до следующего @bg, но не через узел
                     state['fx'] = None      # эффект кодом — только на своих страницах
+                    state['sfx'] = None     # звук сцены — только на своей странице
                     state['music'] = None   # тема страницы — до следующего @music/узла
                 elif body.startswith('music:'):
                     parts = [p.strip() for p in body[len('music:'):].split('|')]
@@ -190,6 +192,17 @@ def parse_script(path):
                     sys.exit('неизвестный эффект @fx %r (есть: %s)'
                              % (key, ', '.join(FX_KEYS)))
                 state['fx'] = key
+                continue
+            if line.strip().startswith('@sfx '):
+                # звук сцены из assets/sfx/<ключ>.mp3 — ОДИН на страницу:
+                # @sfx vystrely_dvor. Следующая страница без @sfx его не получит.
+                flush()
+                key = line.strip()[len('@sfx '):].strip()
+                if not key:
+                    sys.exit('пустой @sfx: %r' % line)
+                if not os.path.exists(os.path.join(ROOT, 'assets', 'sfx', key + '.mp3')):
+                    sys.exit('@sfx %r: нет файла assets/sfx/%s.mp3' % (key, key))
+                state['sfx'] = key
                 continue
             if not line.strip():
                 flush()
@@ -276,6 +289,24 @@ def ensure_engine():
         if fixed != html:
             open(idx, 'w', encoding='utf-8').write(fixed)
             print('  движок %-19s <title> возвращён: %s' % ('', want))
+
+
+def ensure_sfx(key):
+    """assets/sfx/<key>.mp3 -> <папка>/audio/sfx/<key>.mp3. Путь для content.js.
+
+    Звуки короткие (20-60 КБ), поэтому копируются целиком и лежат рядом с
+    озвучкой; версия файла — общий D.ver, в него входит размер и mtime.
+    """
+    src = os.path.join(ROOT, 'assets', 'sfx', key + '.mp3')
+    if not os.path.exists(src):
+        sys.exit('звук %r: нет файла assets/sfx/%s.mp3' % (key, key))
+    dst_dir = os.path.join(AUD, 'sfx')
+    os.makedirs(dst_dir, exist_ok=True)
+    dst = os.path.join(dst_dir, key + '.mp3')
+    if not os.path.exists(dst) or os.path.getmtime(src) > os.path.getmtime(dst):
+        with open(src, 'rb') as fi, open(dst, 'wb') as fo:
+            fo.write(fi.read())
+    return 'audio/sfx/%s.mp3' % key
 
 
 def ensure_music(key, fname):
@@ -536,6 +567,8 @@ def main():
             if pm != prev_music:
                 out['music'] = pm   # только точка СМЕНЫ темы внутри узла
                 prev_music = pm
+            if page.get('sfx'):
+                out['sfx'] = ensure_sfx(page['sfx'])
             if page['bg']:
                 pbg = ensure_frame(page['bg'], frames)
                 if pbg is None:
