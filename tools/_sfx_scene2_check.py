@@ -57,7 +57,7 @@ def check(name, duck_win):
 
 def main():
     check('sirena_scena.mp3', (11.5, 20.0))     # страница #80 начинается ~11.5 с
-    check('monitor_scena.mp3', (8.5, 15.0))      # писк стартует с страницы #101 (~8.5 с)
+    check('monitor_scena.mp3', (8.5, 17.2))      # писк 8.6 с с страницы #101 (~8.5 с)
     return 0
 
 

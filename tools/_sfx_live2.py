@@ -107,10 +107,10 @@ def main():
                   % (s4.get('src'), s4.get('paused'), s4.get('t', 0), s4.get('dur') or 0,
                      s4.get('ducked'), m4.get('duck', 1)))
             if 'monitor_pisk.mp3' in (s4.get('src') or '') and not s4.get('paused') \
-                    and abs((s4.get('dur') or 0) - 6.0) < 0.15:
+                    and abs((s4.get('dur') or 0) - 8.6) < 0.2:
                 ok += 1
             else:
-                fail.append('#101 писк не играет или не 6.0 с')
+                fail.append('#101 писк не играет или не 8.6 с')
 
             errs = [e for e in b.errors() if 'favicon' not in e]
             print('== JS-ошибок: %d' % len(errs))
