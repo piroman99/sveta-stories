@@ -858,6 +858,7 @@ window.VN = {
     {
      "tx": "И тут же из-за угла ударила сирена. Он выругался сквозь зубы, сунул пистолет под пальто и побежал — уже не торопясь, а быстро.",
      "fx": "migalki",
+     "sfx": "audio/sfx/sirena.mp3",
      "bg": "img/n04_yard_shots.webp",
      "vo": "audio/vo/dvor_19_0.mp3",
      "vwho": "narr"
@@ -865,6 +866,7 @@ window.VN = {
     {
      "tx": "Его ждали. Из другого конца двора выскочила машина с мигалкой и перекрыла выезд, и снег под ней стал синим, потом красным.",
      "fx": "migalki",
+     "sfx": "audio/sfx/sirena.mp3",
      "bg": "img/n04_yard_shots.webp",
      "vo": "audio/vo/dvor_20_0.mp3",
      "vwho": "narr"
@@ -1052,6 +1054,7 @@ window.VN = {
     {
      "tx": "Из мира прорываются только звуки: писк монитора я слышу как далёкий колокол, ровный, как метроном, и чей-то голос — как из-под толщи воды, где слова теряют согласные.",
      "fx": "puls",
+     "sfx": "audio/sfx/monitor_pisk.mp3",
      "bg": "img/n13_coma_voda.webp",
      "vo": "audio/vo/ostatsya_05_0.mp3",
      "vwho": "sveta_narr"
@@ -1979,5 +1982,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "https://github.com/piroman99/sveta-stories",
  "qrNote": "Исходники рассказа — по коду",
- "ver": 294819452
+ "ver": 4023753802
 };

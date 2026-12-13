@@ -863,6 +863,7 @@
   const SFX_DUCK_IN = 250;
   const SFX_DUCK_OUT = 900;
   let sfxDucked = false;
+  let sfxName = "";      // какой звук играет сейчас — чтобы продолжать его на след. странице
   function sfxRestore() {
     if (!sfxDucked) return;
     sfxDucked = false;
@@ -872,12 +873,17 @@
     if (!sfx.paused) sfx.pause();
     sfx.removeAttribute("src");
     sfx.onended = null;
+    sfxName = "";
     sfxRestore();
   }
   function playSfx(pg) {
     const src = pg && pg.sfx ? assetUrl(pg.sfx) : "";
+    // Тот же звук на следующей странице — продолжаем с того же места, а не
+    // начинаем заново: сирена звучит две страницы подряд (@sfx на каждой).
+    if (src && src === sfxName && !sfx.paused && voiceOn) return;
     stopSfx();
     if (!src || !voiceOn) return;   // выключен «Голос» — сцена без звуков
+    sfxName = src;
     sfx.src = plAud.get(src) || src;
     sfx.volume = 1.0;
     sfxDucked = true;
