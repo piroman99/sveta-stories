@@ -1,0 +1,31 @@
+{
+ "model": "gpt-image-2",
+ "provider": "network",
+ "requestedModel": "gpt-image-2",
+ "effectiveModel": "gpt-image-2:network",
+ "addressAs": "gpt-image-2:network",
+ "providerAlias": "network",
+ "status": "success",
+ "resultUrls": [
+  "https://plusvibeapi.ru/media/s3/results/2026-12-12/cmxkyxod506zizy0176gx5lzq_15417120b0d60fe4a5f75c84/0.png"
+ ],
+ "resultsExpireAt": "2026-12-17T22:10:57.433Z",
+ "resultText": null,
+ "resultMeta": null,
+ "priceRub": 0.53,
+ "failMsg": null,
+ "errorCode": null,
+ "failReason": null,
+ "failReasonMessage": null,
+ "retryGuidance": null,
+ "stage": "completed",
+ "failure": null,
+ "effectiveOpts": {
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "mode": "image-to-image",
+  "image_url": "https://plusvibeapi.ru/api/studio/upload/071083ad049ef828d8536b2307be28b6/upload.png"
+ },
+ "jobId": "cmxkyxod506zizy0176gx5lzq",
+ "name": "n23b_dacha_tlc"
+}
