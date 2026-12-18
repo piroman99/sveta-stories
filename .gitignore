@@ -32,6 +32,12 @@ assets/music/stories_posle_pusto_0*
 assets/music/stories_posle_zhizn_0*
 assets/music/stories_posle_zhizn2*
 assets/music/stories_posle_zhizn3*
+# черновые тейки «Нового года» (история 3) — в репо едет только выбранная тема
+assets/music/ny_31_dekabrya_0*
+assets/music/ny_31_dekabrya_1*
+assets/music/ny_31_dekabrya_m_1*
+assets/music/ny_dom_*
+assets/music/ny_posle_*
 
 # временные файлы сборки
 *.tmp

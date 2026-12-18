@@ -89,9 +89,11 @@ MEDIA = os.path.join(VN, 'media')
 TITLE = 'Как Света провела выходной'
 # <title> вкладки для каждой папки сборки (у историй он свой, см. ensure_engine).
 TITLE_TAB = {'vn': 'Как Света провела выходной и что из этого вышло — истории про Свету',
-             'vn2': 'Как Света осталась — истории про Свету'}
+             'vn2': 'Как Света осталась — истории про Свету',
+             'vn3': 'Как Света встретила Новый год — истории про Свету'}
 EPISODE = 'и что из этого вышло'
 BYLINE = 'Москва, 1996'
+BYLINES = {'vn': 'Москва, 1996', 'vn2': 'Москва, 1996', 'vn3': 'Москва, 1997'}
 # Титры — по историям: модели у них разные (у второй добавились elevenlabs-v4
 # на голосах, suno v6 на двух темах и sound-effects на звуках сцены).
 # Иван 2026-12-13: «устарели титры, там моделей добавилось, надо переделать».
@@ -661,7 +663,7 @@ def main():
         'story': 'stories' if OUT == 'vn' else 'stories_' + OUT,
         'episode': meta.get('episode', EPISODE),
         'endKicker': meta.get('end', ''),
-        'byline': BYLINE,
+        'byline': BYLINES.get(OUT, BYLINE),
         'credits': CREDITS.get(OUT, CREDITS['vn']),
         'crMusic': cr_music,
         'voVer': vo_ver,
