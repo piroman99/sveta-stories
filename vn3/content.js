@@ -59,7 +59,8 @@ window.VN = {
  "voVer": 0,
  "avm": "",
  "music": {
-  "dekabr": "audio/ny_31_dekabrya_m_0.mp3"
+  "dekabr": "audio/ny_31_dekabrya_m_0.mp3",
+  "dom": "audio/ny_dom_n_0.mp3"
  },
  "chars": {},
  "chapters": [
@@ -397,7 +398,7 @@ window.VN = {
    "id": "dom",
    "t": "scene",
    "label": "Дом",
-   "music": "dekabr",
+   "music": "dom",
    "bg": "img/ng04_prihozhaya.webp",
    "pages": [
     {
@@ -875,5 +876,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "https://github.com/piroman99/sveta-stories",
  "qrNote": "Исходники рассказа — по коду",
- "ver": 996675312
+ "ver": 2303617616
 };
