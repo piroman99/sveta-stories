@@ -60,7 +60,8 @@ window.VN = {
  "avm": "",
  "music": {
   "dekabr": "audio/ny_31_dekabrya_m_0.mp3",
-  "dom": "audio/ny_dom_n_0.mp3"
+  "dom": "audio/ny_dom_n_0.mp3",
+  "posle": "audio/ny_posle_0.mp3"
  },
  "chars": {},
  "chapters": [
@@ -703,7 +704,7 @@ window.VN = {
    "id": "noch",
    "t": "scene",
    "label": "Ночь",
-   "music": "dekabr",
+   "music": "posle",
    "bg": "img/ng07_koridor_noch.webp",
    "pages": [
     {
@@ -876,5 +877,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "https://github.com/piroman99/sveta-stories",
  "qrNote": "Исходники рассказа — по коду",
- "ver": 2303617616
+ "ver": 1039094466
 };
