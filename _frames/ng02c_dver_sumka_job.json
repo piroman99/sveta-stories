@@ -1,0 +1,31 @@
+{
+ "model": "gpt-image-2",
+ "provider": "network",
+ "requestedModel": "gpt-image-2",
+ "effectiveModel": "gpt-image-2:network",
+ "addressAs": "gpt-image-2:network",
+ "providerAlias": "network",
+ "status": "success",
+ "resultUrls": [
+  "https://plusvibeapi.ru/media/r/2026-12-22/cmxz3d36y0efazy012d3j27l8_7656385db6c88f8015757bba/0.png"
+ ],
+ "resultsExpireAt": "2026-12-27T19:23:32.886Z",
+ "resultText": null,
+ "resultMeta": null,
+ "priceRub": 0.53,
+ "failMsg": null,
+ "errorCode": null,
+ "failReason": null,
+ "failReasonMessage": null,
+ "retryGuidance": null,
+ "stage": "completed",
+ "failure": null,
+ "effectiveOpts": {
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "mode": "image-to-image",
+  "image_url": "https://plusvibeapi.ru/api/studio/upload/2c1bef4d95c22af3f7e445956fa074ca/upload.png"
+ },
+ "jobId": "cmxz3d36y0efazy012d3j27l8",
+ "name": "ng02c_dver_sumka"
+}

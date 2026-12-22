@@ -1,0 +1,31 @@
+{
+ "model": "gpt-image-2",
+ "provider": "network",
+ "requestedModel": "gpt-image-2",
+ "effectiveModel": "gpt-image-2:network",
+ "addressAs": "gpt-image-2:network",
+ "providerAlias": "network",
+ "status": "success",
+ "resultUrls": [
+  "https://plusvibeapi.ru/media/s3/results/2026-12-22/cmxz43gr10fgkzy01vjid8x73_eb44cfad2bbd6992a8bbc8a6/0.png"
+ ],
+ "resultsExpireAt": "2026-12-27T19:44:10.147Z",
+ "resultText": null,
+ "resultMeta": null,
+ "priceRub": 0.53,
+ "failMsg": null,
+ "errorCode": null,
+ "failReason": null,
+ "failReasonMessage": null,
+ "retryGuidance": null,
+ "stage": "completed",
+ "failure": null,
+ "effectiveOpts": {
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "mode": "image-to-image",
+  "image_url": "https://plusvibeapi.ru/api/studio/upload/e7486758c1556846d9f9f80aa9c8d263/upload.png"
+ },
+ "jobId": "cmxz43gr10fgkzy01vjid8x73",
+ "name": "ng01c_telefon"
+}

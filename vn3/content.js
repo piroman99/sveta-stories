@@ -211,19 +211,19 @@ window.VN = {
     },
     {
      "tx": "Затрещал телефон на стене. Оля — запыхавшаяся, ещё из сада, в костюме: «Свет, мы отыграли! Отец Аркадия нас сам позвал с Костей, чтоб молодёжи не скучно. Мы костюмы снимем — и туда».",
-     "bg": "img/ng01b_kvartira_papka.webp"
+     "bg": "img/ng01c_telefon.webp"
     },
     {
      "tx": "— Мы уже собраны, — сказала Света. — За нами заедут.",
-     "bg": "img/ng01b_kvartira_papka.webp"
+     "bg": "img/ng01c_telefon.webp"
     },
     {
      "tx": "— Вот и ладно. Догоняем!",
-     "bg": "img/ng01b_kvartira_papka.webp"
+     "bg": "img/ng01c_telefon.webp"
     },
     {
      "tx": "Света повесила трубку и ещё раз посмотрела на сумку у двери. Всё было решено ещё утром.",
-     "bg": "img/ng01b_kvartira_papka.webp"
+     "bg": "img/ng01c_telefon.webp"
     }
    ]
   },
@@ -285,7 +285,7 @@ window.VN = {
     },
     {
      "tx": "Отец Аркадия усмехнулся. Взял у неё сумку и отступил от двери — стал ждать, пока она оденет сына.",
-     "bg": "img/ng02b_podezd_dver.webp"
+     "bg": "img/ng02c_dver_sumka.webp"
     }
    ]
   },
@@ -533,23 +533,23 @@ window.VN = {
     },
     {
      "tx": "В прихожей остались Света и Костя.",
-     "bg": "img/ng04_prihozhaya.webp"
+     "bg": "img/ng04d_prihozhaya_dvoe.webp"
     },
     {
      "tx": "Он переминался с ноги на ногу и вертел шапку в руках.\n— Света. Здравствуй.",
-     "bg": "img/ng04_prihozhaya.webp"
+     "bg": "img/ng04d_prihozhaya_dvoe.webp"
     },
     {
      "tx": "— Здравствуй, Костя.",
-     "bg": "img/ng04_prihozhaya.webp"
+     "bg": "img/ng04d_prihozhaya_dvoe.webp"
     },
     {
      "tx": "Он не подошёл. Она не отвернулась.",
-     "bg": "img/ng04_prihozhaya.webp"
+     "bg": "img/ng04d_prihozhaya_dvoe.webp"
     },
     {
      "tx": "— Хорошо, что ты здесь, — сказал он просто.",
-     "bg": "img/ng04_prihozhaya.webp"
+     "bg": "img/ng04d_prihozhaya_dvoe.webp"
     },
     {
      "tx": "И пошёл в гостиную — и на середине прихожей остановился.",
@@ -677,55 +677,55 @@ window.VN = {
     },
     {
      "tx": "Мать Аркадия подняла бокал последней и посмотрела на Свету через стол:",
-     "bg": "img/ng06b_girlyanda.webp"
+     "bg": "img/ng06d_tost_mat.webp"
     },
     {
      "tx": "— Ну, с Новым годом. И чтоб у Аркаши всё было… И у тебя, Света.",
-     "bg": "img/ng06b_girlyanda.webp"
+     "bg": "img/ng06d_tost_mat.webp"
     },
     {
      "tx": "За столом стало тихо, как бывает после таких слов. Света кивнула и отпила из своего бокала — там был лимонад. Мама смотрела на неё и ничего не сказала.",
-     "bg": "img/ng06b_girlyanda.webp"
+     "bg": "img/ng06d_tost_mat.webp"
     },
     {
      "tx": "Отец Аркадия кивнул на бумажки, что лежали рядом с оливье:",
-     "bg": "img/ng06b_girlyanda.webp"
+     "bg": "img/ng06d_tost_mat.webp"
     },
     {
      "tx": "— С завтрашнего дня это уже не деньги. Тысяча станет рублём.",
-     "bg": "img/ng06b_girlyanda.webp"
+     "bg": "img/ng06d_tost_mat.webp"
     },
     {
      "tx": "— Мы вчера успели, — сказала мама Светы. — Успели, — согласился он. — А кто не успел, тот с утра пойдёт считать.",
-     "bg": "img/ng06b_girlyanda.webp"
+     "bg": "img/ng06d_tost_mat.webp"
     },
     {
      "tx": "Он пересадил Аркашу поближе к ёлке, и тот вдруг потянулся к гирлянде — всей рукой, не дотягиваясь.",
-     "bg": "img/ng06b_girlyanda.webp"
+     "bg": "img/ng06d_tost_mat.webp"
     },
     {
      "tx": "— Ой, — сказала мать Аркадия. — Смотри-ка.",
-     "bg": "img/ng06b_girlyanda.webp"
+     "bg": "img/ng06d_tost_mat.webp"
     },
     {
      "tx": "Разговоры смолкли сами. Отец Аркадия подвинул внука ближе, и Аркаша ухватил лампочку в кулак.",
-     "bg": "img/ng06b_girlyanda.webp"
+     "bg": "img/ng06d_tost_mat.webp"
     },
     {
      "tx": "— Не обожгись, — сказала Света, но он уже держал, и лампочка светилась сквозь его ладонь красным. — Ничего, — тихо сказал отец Аркадия. — Пусть держит.",
-     "bg": "img/ng06b_girlyanda.webp"
+     "bg": "img/ng06d_tost_mat.webp"
     },
     {
      "tx": "На другом конце стола Костя наклонился к Оле:",
-     "bg": "img/ng06b_girlyanda.webp"
+     "bg": "img/ng06d_tost_mat.webp"
     },
     {
      "tx": "— Смотри, она улыбается. — Я же говорила, — сказала Оля.",
-     "bg": "img/ng06b_girlyanda.webp"
+     "bg": "img/ng06d_tost_mat.webp"
     },
     {
      "tx": "Он не подошёл и ничего не сказал. Он сидел на своём конце стола и радовался — и Света видела, что радуется по-настоящему.",
-     "bg": "img/ng06b_girlyanda.webp"
+     "bg": "img/ng06d_tost_mat.webp"
     },
     {
      "tx": "За окном разом захлопало — во дворе и дальше, над крышами. Света стояла у стекла, и в нём отражались и ёлка, и Аркаша с лампочкой в кулаке.",
@@ -806,23 +806,23 @@ window.VN = {
     },
     {
      "tx": "На пороге мама уже стояла, в его халате поверх ночной рубашки:",
-     "bg": "img/ng07c_sveta_odna.webp"
+     "bg": "img/ng07e_mama_porog.webp"
     },
     {
      "tx": "— Я сама. Спи.",
-     "bg": "img/ng07c_sveta_odna.webp"
+     "bg": "img/ng07e_mama_porog.webp"
     },
     {
      "tx": "Света хотела сказать, что он не заснёт, что его надо на руках, но мама уже закрывала дверь, и из-за двери было слышно, как она забормотала то же самое, что говорила ей когда-то.",
-     "bg": "img/ng07c_sveta_odna.webp"
+     "bg": "img/ng07e_mama_porog.webp"
     },
     {
      "tx": "Света постояла в коридоре, вернулась и легла. Дверь в детской закрылась, дом постоял и затих.",
-     "bg": "img/ng07c_sveta_odna.webp"
+     "bg": "img/ng07e_mama_porog.webp"
     },
     {
      "tx": "Утром она проснулась оттого, что было светло.",
-     "bg": "img/ng07c_sveta_odna.webp"
+     "bg": "img/ng07e_mama_porog.webp"
     }
    ]
   },
@@ -914,7 +914,7 @@ window.VN = {
     },
     {
      "tx": "На стуле у веранды лежала забытая борода Деда Мороза, белая, с резинкой. Света смотрела на неё и на снег за стеклом.",
-     "bg": "img/ng08c_veranda.webp"
+     "bg": "img/ng08d_boroda_stul.webp"
     }
    ]
   }
@@ -922,5 +922,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "https://github.com/piroman99/sveta-stories",
  "qrNote": "Исходники рассказа — по коду",
- "ver": 3315122516
+ "ver": 3941011999
 };
