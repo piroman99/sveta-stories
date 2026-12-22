@@ -581,7 +581,7 @@ window.VN = {
    "id": "stol",
    "t": "scene",
    "label": "За столом",
-   "music": "dekabr",
+   "music": "dom",
    "bg": "img/ng05_stol.webp",
    "pages": [
     {
@@ -654,7 +654,7 @@ window.VN = {
    "id": "polnoch",
    "t": "scene",
    "label": "Полночь",
-   "music": "dekabr",
+   "music": "dom",
    "bg": "img/ng06_stol_polnoch.webp",
    "pages": [
     {
@@ -830,7 +830,7 @@ window.VN = {
    "id": "utro",
    "t": "scene",
    "label": "Утро",
-   "music": "dekabr",
+   "music": "posle",
    "bg": "img/ng08_kuhnya_utro.webp",
    "pages": [
     {
@@ -922,5 +922,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "https://github.com/piroman99/sveta-stories",
  "qrNote": "Исходники рассказа — по коду",
- "ver": 3941011999
+ "ver": 1578189232
 };
