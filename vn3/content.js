@@ -176,7 +176,7 @@ window.VN = {
     },
     {
      "tx": "— С Новым годом, — сказала мама.\nСвета загадала одно: чтобы следующий Новый год был дома — с ёлкой и мандаринами.",
-     "bg": "img/ng00b_rehab_night.webp"
+     "bg": "img/ng00c_rehab_midnight.webp"
     },
     {
      "tx": "Год спустя.",
@@ -922,5 +922,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "https://github.com/piroman99/sveta-stories",
  "qrNote": "Исходники рассказа — по коду",
- "ver": 369806793
+ "ver": 3315122516
 };
