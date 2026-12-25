@@ -36,6 +36,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)                      # novella/sveta_stories
 sys.path.insert(0, os.path.dirname(ROOT))         # novella/ — общий модуль версии
 import _vn_cache as _cache                        # noqa: E402
+import _vn_seo as _seo                            # noqa: E402
+# SEO-блок в <head>: папка сборки → имя страницы на сайте (novella/_vn_seo.py).
+SEO_KEY = {'vn': 'vyhodnoy', 'vn2': 'ostalas', 'vn3': 'vn3'}
 SCRIPT = os.path.join(ROOT, 'assets', 'script.txt')
 FRAMES = os.path.join(ROOT, 'data', 'frames.json')
 SRC = os.path.join(ROOT, '_frames')
@@ -686,6 +689,9 @@ def main():
         fh.write(body)
         fh.write(';\n')
     stamp_index(ver)
+    seo = SEO_KEY.get(os.path.basename(VN))
+    if seo:
+        _seo.apply(VN, seo)
     print('content.js -> %d узлов / %d страниц' % (len(out_nodes), total))
     if music_map:
         print('  музыка: default %s (%s)' % (music_key, ', '.join(music_map.values())))
