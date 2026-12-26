@@ -59,6 +59,16 @@
 <!-- стили шлюза 18+ (age.js); отдельным файлом, чтобы движок и сборник
      держали свои концы style.css -->
 <link rel="stylesheet" href="age.css?v=3390300148">
+<style>
+/* ссылка «Все истории» на витрину: как у ghost-кнопки (button{} ссылку не покрывает).
+   Абсолютный адрес — чтобы работала и на sveta1996.ru, и в ZIP для itch.io,
+   где рядом нет корня сайта. */
+a.ghost.back-link{display:inline-block; text-decoration:none; white-space:nowrap;
+  margin-top:.9em; padding:.7em 2.4em; border-radius:999px;
+  font-family:inherit; font-size:clamp(15px,2.2vmin,22px); letter-spacing:.04em}
+#end a.ghost.back-link{margin-top:.9em; align-self:center; line-height:1.6}
+@media (max-height:520px){a.ghost.back-link{padding:.45em 1.7em; margin-top:.6em}}
+</style>
 </head>
 <body>
   <div id="stage">
@@ -119,6 +129,7 @@
         <p class="ep" id="tep">и что из этого вышло</p>
         <button id="start">Начать</button>
         <button id="toc-open" class="ghost">Оглавление</button>
+        <a class="ghost back-link" id="back-stories" href="https://sveta1996.ru/">&#8249; Все истории</a>
         <div id="pl" class="pl"><div id="plbar"></div></div>
         <p id="pltext" class="pltext"></p>
         <button id="teaser" class="ghost" hidden>▶ Тизер</button>
@@ -216,6 +227,7 @@
         <div class="endbtns">
           <button id="e-menu">В меню</button>
           <button id="e-credits" class="ghost">Титры</button>
+          <a class="ghost back-link" id="e-back" href="https://sveta1996.ru/">&#8249; Все истории</a>
           <button id="e-teaser" class="ghost" hidden>▶ Тизер</button>
         </div>
         <p class="by" id="e-byline"></p>
