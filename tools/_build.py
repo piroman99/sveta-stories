@@ -77,7 +77,11 @@ TEASERS = {'vn': os.path.join(ROOT, 'out', 'stories_teaser_buden_v3.mp4'),
            # для тизера» — до него стоял sveta_anon_alive_16x9.mp4 с темой
            # «После — пусто». Карточка 18+ в игру НЕ идёт: шлюз 18+ есть у самой
            # страницы (age.js), внутри файла карточка только для ВК (_c18).
-           'vn2': os.path.join(ROOT, 'out', 'sveta_anon_alive_16x9_cue_a0.mp4')}
+           'vn2': os.path.join(ROOT, 'out', 'sveta_anon_alive_16x9_cue_a0.mp4'),
+           # история 3: тизер v5 (2026-12-27, «идеально»), без карточки 18+ —
+           # шлюз есть у самой страницы (age.js), версия _c18 только для ВК.
+           # Сборщик workspace/_ng3_teaser_v2.py, план parallax/plan_teaser_ng3_v5.json.
+           'vn3': os.path.join(ROOT, 'out', 'sveta_ng3_teaser5_16x9.mp4')}
 TEASER = TEASERS['vn']
 # Музыка титров: ключ в D.music + файл из assets/music. У истории 1 титры идут
 # под тему сцены (своей темы нет — там один финал и трек тот же, что играет).

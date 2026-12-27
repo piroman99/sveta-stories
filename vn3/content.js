@@ -57,7 +57,7 @@ window.VN = {
  ],
  "crMusic": "",
  "voVer": 0,
- "avm": "",
+ "avm": "media/teaser_v3.mp4",
  "music": {
   "dekabr": "audio/ny_31_dekabrya_m_0.mp3",
   "dom": "audio/ny_dom_n_0.mp3",
@@ -863,5 +863,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "https://github.com/piroman99/sveta-stories",
  "qrNote": "Исходники рассказа — по коду",
- "ver": 3390300148
+ "ver": 3863267415
 };
