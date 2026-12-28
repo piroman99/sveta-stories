@@ -43,6 +43,7 @@ SCRIPT = os.path.join(ROOT, 'assets', 'script.txt')
 FRAMES = os.path.join(ROOT, 'data', 'frames.json')
 SRC = os.path.join(ROOT, '_frames')
 MUSDIR = os.path.join(ROOT, 'assets', 'music')
+ANIMDIR = os.path.join(ROOT, 'assets', 'anim')         # живые кадры-лупы (webm/mp4)
 VN_HOME = os.path.join(ROOT, 'vn')                    # папка истории 1 (и движка)
 OUT = 'vn'                                            # текущая папка сборки
 PREVIEW = False                                       # --preview: кадры-заглушки для читки текста
@@ -423,6 +424,37 @@ def placeholder_frame(name):
     return im
 
 
+def ensure_anim(name):
+    """assets/anim/<имя>.webm -> <папка сборки>/img/anim/<имя>.webm.
+
+    Необязательный «живой кадр»: зацикленное видео поверх статичного кадра
+    (снег за стеклом, вспышки салюта) — процедурный оверлей, см. workspace
+    `_vn3_alive.py`. Есть файл — страница получит `anim`, нет — сборка молчит.
+    Возвращает относительный путь 'img/anim/<имя>.webm' или None.
+    """
+    if not name:
+        return None
+    src = os.path.join(ANIMDIR, name + '.webm')
+    if not os.path.exists(src):
+        return None
+    dst_dir = os.path.join(IMG, 'anim')
+    dst = os.path.join(dst_dir, name + '.webm')
+    if not os.path.exists(dst) or os.path.getmtime(src) > os.path.getmtime(dst):
+        os.makedirs(dst_dir, exist_ok=True)
+        with open(src, 'rb') as fi, open(dst, 'wb') as fo:
+            fo.write(fi.read())
+        print('  луп   %-24s %d КБ' % (name, os.path.getsize(dst) // 1024))
+    # запасной .mp4 рядом — для Safari без VP9 (движок переключается на него)
+    src4 = os.path.join(ANIMDIR, name + '.mp4')
+    if os.path.exists(src4):
+        dst4 = os.path.join(dst_dir, name + '.mp4')
+        if not os.path.exists(dst4) or os.path.getmtime(src4) > os.path.getmtime(dst4):
+            os.makedirs(dst_dir, exist_ok=True)
+            with open(src4, 'rb') as fi, open(dst4, 'wb') as fo:
+                fo.write(fi.read())
+    return 'img/anim/%s.webm' % name
+
+
 def ensure_frame(name, frames):
     """_frames/<name>_0.png -> vn/img/<name>.webp.
 
@@ -645,6 +677,10 @@ def main():
                 if pbg is None:
                     sys.exit('кадр страницы %s не снят' % page['bg'])
                 out['bg'] = 'img/%s.webp' % pbg
+            # живой кадр: луп есть — играет поверх статичного кадра
+            anim = ensure_anim(page['bg'] or nd['bg'])
+            if anim:
+                out['anim'] = anim
             v = vo.get((nd['id'], pi))
             if v:
                 out['vo'], out['vwho'] = v

@@ -670,11 +670,13 @@ window.VN = {
     },
     {
      "tx": "За окном разом захлопало — во дворе и дальше, над крышами. Света стояла у стекла, и в нём отражались и ёлка, и Аркаша с лампочкой в кулаке.",
-     "bg": "img/ng06c_okno_salyut.webp"
+     "bg": "img/ng06c_okno_salyut.webp",
+     "anim": "img/anim/ng06c_okno_salyut.webm"
     },
     {
      "tx": "Салют был далеко, глухой. Она смотрела и не вздрагивала.",
-     "bg": "img/ng06c_okno_salyut.webp"
+     "bg": "img/ng06c_okno_salyut.webp",
+     "anim": "img/anim/ng06c_okno_salyut.webm"
     },
     {
      "tx": "— Света, садись, оливье стынет! — позвала мать Аркадия.",
@@ -863,5 +865,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "https://github.com/piroman99/sveta-stories",
  "qrNote": "Исходники рассказа — по коду",
- "ver": 3863267415
+ "ver": 2231903184
 };

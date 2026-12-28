@@ -5,7 +5,7 @@
 (function () {
   const D = window.VN;
   const $ = (id) => document.getElementById(id);
-  const bgA = $("bg-a"), bgB = $("bg-b");
+  const bgA = $("bg-a"), bgB = $("bg-b"), bgv = $("bgv");
   const castEls = Array.from(document.querySelectorAll("#cast .sprite"));
   const propEl = document.querySelector("#props .prop");   // статичный предмет сцены (скамейка)
   const box = $("box"), nameEl = $("name"), textEl = $("text"), chapter = $("chapter");
@@ -725,6 +725,54 @@
     [bgActive, other] = [other, bgActive];
   }
 
+  // ---------- живой кадр (луп) ----------
+  // Страница может задать pg.anim = "img/anim/<кадр>.webm": поверх статичного
+  // кадра играет зацикленное видео (снег за стеклом, вспышки салюта). Грузится
+  // только когда страница реально показана (preload="none"), поэтому на старте
+  // лишних мегабайт нет. Не загрузилось/нет элемента — остаётся статичный кадр.
+  let curAnim = "";
+  const ANIM_OFF = !!(window.matchMedia
+    && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  function setAnim(url) {
+    url = url ? assetUrl(url) : "";
+    if (url === curAnim) return;
+    curAnim = url;
+    if (!bgv) return;
+    if (!url || ANIM_OFF) {
+      bgv.classList.remove("on");
+      try { bgv.pause(); } catch (e) {}
+      return;
+    }
+    const want = url;
+    if (bgv.dataset.src !== want) {
+      bgv.dataset.src = want;
+      bgv.dataset.mp4 = "";
+      bgv.classList.remove("on");
+      bgv.src = want;
+      try { bgv.load(); } catch (e) {}
+    }
+    const go = () => {
+      if (curAnim !== want) return;
+      bgv.classList.add("on");
+      const p = bgv.play();
+      if (p && p.catch) p.catch(() => {});
+    };
+    if (bgv.readyState >= 2) go();
+    else bgv.addEventListener("loadeddata", go, { once: true });
+  }
+  // Safari без VP9: тот же луп лежит рядом в .mp4 — берём его, если webm не пошёл
+  if (bgv) {
+    bgv.addEventListener("error", () => {
+      const u = bgv.dataset.src || "";
+      if (!u || !/\.webm(\?|$)/.test(u) || bgv.dataset.mp4) return;
+      bgv.dataset.mp4 = "1";
+      bgv.src = u.replace(/\.webm(\?|$)/, ".mp4$1");
+      try { bgv.load(); } catch (e) {}
+      const p = bgv.play();
+      if (p && p.catch) p.catch(() => {});
+    });
+  }
+
   // ---------- камера: «наезд» = ДВУХБИТ ОДНИМ КАДРОМ (широкий → врезка) ----------
   // pg.cam = {from,to,x,y,hold,dur}: start wide, then push in to (x,y) over dur s.
   let camTimer = null;
@@ -1306,6 +1354,7 @@
     // страницу можно перекрыть своим кадром (CG): pg.bg важнее фона сцены
     const wantBg = pg.bg || nd.bg;
     if (wantBg !== curBg) setBg(wantBg);
+    setAnim(pg.anim);                // живой кадр (луп) — только если он есть у страницы
     applyProp(pg.cg ? null : nd.prop);   // CG = кадр целиком, предмет сцены не нужен
     renderCast(pg.cast);
     applyCam(pg);

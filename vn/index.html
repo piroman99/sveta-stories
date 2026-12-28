@@ -54,11 +54,11 @@
      родительского контроля (RTA — веб-аналог нашего 18+). -->
 <meta name="rating" content="RTA-5042-1996-1400-1577-RTA">
 <meta name="age-rating" content="18+">
-<link rel="icon" href="img/logo.png?v=2836077446">
-<link rel="stylesheet" href="style.css?v=2836077446">
+<link rel="icon" href="img/logo.png?v=411691534">
+<link rel="stylesheet" href="style.css?v=411691534">
 <!-- стили шлюза 18+ (age.js); отдельным файлом, чтобы движок и сборник
      держали свои концы style.css -->
-<link rel="stylesheet" href="age.css?v=2836077446">
+<link rel="stylesheet" href="age.css?v=411691534">
 <style>
 /* ссылка «Все истории» на витрину: как у ghost-кнопки (button{} ссылку не покрывает).
    Абсолютный адрес — чтобы работала и на sveta1996.ru, и в ZIP для itch.io,
@@ -74,6 +74,11 @@ a.ghost.back-link{display:inline-block; text-decoration:none; white-space:nowrap
   <div id="stage">
     <div id="bg-a" class="bg"></div>
     <div id="bg-b" class="bg"></div>
+    <!-- ЖИВОЙ КАДР (луп из самого кадра: снег за стеклом, огни, вспышки). Ставится
+         ПО СТРАНИЦАМ: pg.anim = "img/anim/<кадр>.webm" в content.js. Лежит над
+         статичным кадром и под персонажами, клики не перехватывает. Файла нет —
+         слой пустой, движок его не показывает (обычная страница не меняется). -->
+    <video id="bgv" muted loop playsinline preload="none" aria-hidden="true"></video>
     <!-- ПРЕДМЕТЫ СЦЕНЫ (статичные): скамейка под сидящим персонажем и т.п.
          Отдельный слой именно для того, чтобы предмет НЕ дышал вместе со спрайтом
          (правка Ивана 2026-11-05: «скамейка не должна вибрировать вместе с поэтом»).
@@ -256,9 +261,9 @@ a.ghost.back-link{display:inline-block; text-decoration:none; white-space:nowrap
   <audio id="voice" preload="auto"></audio>
   <!-- звуки сцены (@sfx): второй канал, музыка под ними приглушается -->
   <audio id="sfx" preload="auto"></audio>
-  <script src="content.js?v=2836077446"></script>
+  <script src="content.js?v=411691534"></script>
   <!-- шлюз 18+ (маркировка ФЗ-436): до движка, чтобы заставка не успела мелькнуть -->
-  <script src="age.js?v=2836077446"></script>
-  <script src="app.js?v=2836077446"></script>
+  <script src="age.js?v=411691534"></script>
+  <script src="app.js?v=411691534"></script>
 </body>
 </html>
