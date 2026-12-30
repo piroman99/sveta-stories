@@ -651,6 +651,10 @@ window.VN = {
      "bg": "img/ng06d_tost_mat.webp"
     },
     {
+     "tx": "— Он как Аркаша в этом возрасте, — добавил отец Аркадия. — Так же за всё хватался.",
+     "bg": "img/ng06d_tost_mat.webp"
+    },
+    {
      "tx": "На другом конце стола Костя наклонился к Оле:",
      "bg": "img/ng06d_tost_mat.webp"
     },
@@ -859,5 +863,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "https://github.com/piroman99/sveta-stories",
  "qrNote": "Исходники рассказа — по коду",
- "ver": 1222271988
+ "ver": 1727574283
 };
