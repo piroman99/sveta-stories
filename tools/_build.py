@@ -89,7 +89,10 @@ TEASERS = {'vn': os.path.join(ROOT, 'out', 'stories_teaser_buden_v3.mp4'),
            # v8 (2026-12-29): в кадре «полночь за столом» стрелка часов шла назад —
            # новый кадр ng06e_stol_polnoch_nw (без часов на стене) и новый тейк
            # Wan I2V по нему; план parallax/plan_teaser_ng3_v8.json.
-           'vn3': os.path.join(ROOT, 'out', 'sveta_ng3_teaser8_16x9.mp4')}
+           # v10 (2026-12-30): последний кадр — переснятый мастер ng08e_kuhnya_utro
+           # (европейское лицо мамы Светы) и его тейк Wan I2V (seed 510104);
+           # план parallax/plan_teaser_ng3_v10.json.
+           'vn3': os.path.join(ROOT, 'out', 'sveta_ng3_teaser10_16x9.mp4')}
 TEASER = TEASERS['vn']
 # Музыка титров: ключ в D.music + файл из assets/music. У истории 1 титры идут
 # под тему сцены (своей темы нет — там один финал и трек тот же, что играет).

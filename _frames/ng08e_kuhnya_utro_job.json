@@ -1,0 +1,31 @@
+{
+ "model": "gpt-image-2",
+ "provider": "network",
+ "requestedModel": "gpt-image-2",
+ "effectiveModel": "gpt-image-2:network",
+ "addressAs": "gpt-image-2:network",
+ "providerAlias": "network",
+ "status": "success",
+ "resultUrls": [
+  "https://plusvibeapi.ru/media/r/2026-12-29/cmy99ra77033rzy0119kd1msl_1d3446aeee46115a09bc8baa/0.png"
+ ],
+ "resultsExpireAt": "2027-01-03T22:20:21.199Z",
+ "resultText": null,
+ "resultMeta": null,
+ "priceRub": 0.53,
+ "failMsg": null,
+ "errorCode": null,
+ "failReason": null,
+ "failReasonMessage": null,
+ "retryGuidance": null,
+ "stage": "completed",
+ "failure": null,
+ "effectiveOpts": {
+  "aspect_ratio": "16:9",
+  "resolution": "1K",
+  "mode": "image-to-image",
+  "image_url": "https://plusvibeapi.ru/api/studio/upload/0ed3cbfcc5ad40e22a94be1965092c99/upload.png"
+ },
+ "jobId": "cmy99ra77033rzy0119kd1msl",
+ "name": "ng08e_kuhnya_utro"
+}
