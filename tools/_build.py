@@ -39,6 +39,8 @@ import _vn_cache as _cache                        # noqa: E402
 import _vn_seo as _seo                            # noqa: E402
 # SEO-блок в <head>: папка сборки → имя страницы на сайте (novella/_vn_seo.py).
 SEO_KEY = {'vn': 'vyhodnoy', 'vn2': 'ostalas', 'vn3': 'vn3'}
+# новогоднее убранство титров (гирлянда + салют) — только у новогодней истории
+CR_DECOR = {'vn3': True}
 SCRIPT = os.path.join(ROOT, 'assets', 'script.txt')
 FRAMES = os.path.join(ROOT, 'data', 'frames.json')
 SRC = os.path.join(ROOT, '_frames')
@@ -751,6 +753,7 @@ def main():
         'byline': BYLINES.get(OUT, BYLINE),
         'credits': CREDITS.get(OUT, CREDITS['vn']),
         'nextLine': NEXT_LINE.get(OUT, ''),
+        'crDecor': CR_DECOR.get(OUT, False),
         'crMusic': cr_music,
         'voVer': vo_ver,
         'avm': teaser or '',

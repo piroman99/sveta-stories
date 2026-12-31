@@ -83,6 +83,7 @@ window.VN = {
   }
  ],
  "nextLine": "",
+ "crDecor": true,
  "crMusic": "",
  "voVer": 2156041789,
  "avm": "media/teaser_v3.mp4",
@@ -1519,5 +1520,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "https://github.com/piroman99/sveta-stories",
  "qrNote": "Исходники рассказа — по коду",
- "ver": 2483668830
+ "ver": 885002515
 };

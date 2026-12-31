@@ -2085,8 +2085,10 @@
     endScr.classList.remove("show");        // титры — поверх пустого кадра, не поверх кнопок
     creditsEl.classList.add("show");
     creditsEl.setAttribute("aria-hidden", "false");
-    crGarland();                            // новогодняя гирлянда (Иван 2026-12-31)
-    salutStart();                           // и салют за текстом
+    if (D.crDecor) {                        // новогоднее убранство — только у новогодней
+      crGarland();                          // гирлянда лампочек
+      salutStart();                         // и салют за текстом
+    }
     crMusicStart();
     runRoll();
   }
