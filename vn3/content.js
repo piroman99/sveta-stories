@@ -988,7 +988,7 @@ window.VN = {
     },
     {
      "tx": "Рядом с папкой, у ножки ёлки, лежал мешок с подарками.",
-     "bg": "img/ng05_stol.webp",
+     "bg": "img/ng05e_meshok.webp",
      "vo": "audio/vo/stol_18_0.mp3",
      "vwho": "narr"
     }
@@ -1491,5 +1491,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "https://github.com/piroman99/sveta-stories",
  "qrNote": "Исходники рассказа — по коду",
- "ver": 107260493
+ "ver": 971114430
 };
