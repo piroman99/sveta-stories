@@ -56,7 +56,7 @@ window.VN = {
   }
  ],
  "crMusic": "",
- "voVer": 3379558387,
+ "voVer": 2156041789,
  "avm": "media/teaser_v3.mp4",
  "music": {
   "dekabr": "audio/ny_31_dekabrya_m_0.mp3",
@@ -1002,43 +1002,38 @@ window.VN = {
    "bg": "img/ng06_stol_polnoch.webp",
    "pages": [
     {
-     "tx": "К двенадцати за столом стало тише. Телевизор в гостиной смотрел синим, диктор говорил что-то бодрое, и его никто не слушал. Часы показывали без пяти, и мама Светы отставила вилку.",
+     "tx": "К двенадцати за столом стало тише. Телевизор смотрел синим, его никто не слушал. Часы показывали без пяти.",
+     "bg": "img/ng06e_stol_polnoch_nw.webp",
      "vo": "audio/vo/polnoch_00_0.mp3",
      "vwho": "narr"
     },
     {
      "tx": "За окном уже запускали первое — в стекле отразились красные и зелёные точки.",
+     "bg": "img/ng06e_stol_polnoch_nw.webp",
      "vo": "audio/vo/polnoch_01_0.mp3",
      "vwho": "narr"
     },
     {
-     "tx": "— Тише! — сказала мать Аркадия. — Сейчас будут бить. Отец Аркадия поднял Аркашу с дивана и перехватил удобнее.",
-     "bg": "img/ng06b_girlyanda.webp",
-     "anim": "img/anim/ng06b_girlyanda.webm",
+     "tx": "— Тише! Сейчас будут бить. Отец Аркадия поднял Аркашу с дивана и перехватил удобнее.",
+     "bg": "img/ng06f_kuranty.webp",
      "vo": [
       "audio/vo/polnoch_02_0.mp3",
-      "audio/vo/polnoch_02_1.mp3",
-      "audio/vo/polnoch_02_2.mp3",
-      "audio/vo/polnoch_02_3.mp3"
+      "audio/vo/polnoch_02_1.mp3"
      ],
      "vwho": [
-      "mater",
-      "narr",
       "mater",
       "narr"
      ]
     },
     {
-     "tx": "Куранты ударили. Двенадцать раз, с паузами, и каждый удар отдавался в стекле.",
-     "bg": "img/ng06b_girlyanda.webp",
-     "anim": "img/anim/ng06b_girlyanda.webm",
+     "tx": "Куранты ударили. Двенадцать раз, с паузами.",
+     "bg": "img/ng06f_kuranty.webp",
      "vo": "audio/vo/polnoch_03_0.mp3",
      "vwho": "narr"
     },
     {
-     "tx": "— С Новым годом! — крикнула Оля раньше всех и засмеялась. По телевизору погасло и зажглось: три нуля. Пробка ушла в потолок.",
-     "bg": "img/ng06b_girlyanda.webp",
-     "anim": "img/anim/ng06b_girlyanda.webm",
+     "tx": "— С Новым годом! — крикнула Оля раньше всех. Пробка ушла в потолок.",
+     "bg": "img/ng06f_kuranty.webp",
      "vo": [
       "audio/vo/polnoch_04_0.mp3",
       "audio/vo/polnoch_04_1.mp3"
@@ -1049,7 +1044,7 @@ window.VN = {
      ]
     },
     {
-     "tx": "Мать Аркадия подняла бокал последней и посмотрела на Свету через стол:",
+     "tx": "Мать Аркадия подняла бокал последней:",
      "bg": "img/ng06d_tost_mat.webp",
      "vo": "audio/vo/polnoch_05_0.mp3",
      "vwho": "narr"
@@ -1061,20 +1056,22 @@ window.VN = {
      "vwho": "mater"
     },
     {
-     "tx": "За столом стало тихо, как бывает после таких слов. Света кивнула и отпила из своего бокала — там был лимонад. Мама смотрела на неё и ничего не сказала.",
+     "tx": "За столом стало тихо. Света кивнула и отпила из бокала — там был лимонад. Мама смотрела на неё и ничего не сказала.",
      "bg": "img/ng06d_tost_mat.webp",
      "vo": "audio/vo/polnoch_07_0.mp3",
      "vwho": "narr"
     },
     {
-     "tx": "Отец Аркадия пересадил Аркашу поближе к ёлке, и тот вдруг потянулся к гирлянде — всей рукой, не дотягиваясь.",
-     "bg": "img/ng06d_tost_mat.webp",
+     "tx": "Отец Аркадия пересадил Аркашу поближе к ёлке, и тот потянулся к гирлянде — не дотягиваясь.",
+     "bg": "img/ng06b_girlyanda.webp",
+     "anim": "img/anim/ng06b_girlyanda.webm",
      "vo": "audio/vo/polnoch_08_0.mp3",
      "vwho": "narr"
     },
     {
      "tx": "— Ой, — сказала мать Аркадия. — Смотри-ка.",
-     "bg": "img/ng06d_tost_mat.webp",
+     "bg": "img/ng06b_girlyanda.webp",
+     "anim": "img/anim/ng06b_girlyanda.webm",
      "vo": [
       "audio/vo/polnoch_09_0.mp3",
       "audio/vo/polnoch_09_1.mp3",
@@ -1087,14 +1084,16 @@ window.VN = {
      ]
     },
     {
-     "tx": "Разговоры смолкли сами. Отец Аркадия подвинул внука ближе, и Аркаша ухватил лампочку в кулак.",
-     "bg": "img/ng06d_tost_mat.webp",
+     "tx": "Разговоры смолкли. Отец Аркадия подвинул внука ближе, и Аркаша ухватил лампочку в кулак.",
+     "bg": "img/ng06b_girlyanda.webp",
+     "anim": "img/anim/ng06b_girlyanda.webm",
      "vo": "audio/vo/polnoch_10_0.mp3",
      "vwho": "narr"
     },
     {
-     "tx": "— Не обожгись, — сказала Света, но он уже держал, и лампочка светилась сквозь его ладонь красным. — Ничего, — тихо сказал отец Аркадия. — Пусть держит.",
-     "bg": "img/ng06d_tost_mat.webp",
+     "tx": "— Не обожгись, — сказала Света. Лампочка светилась сквозь его ладонь красным. — Ничего, — тихо сказал отец Аркадия. — Пусть держит.",
+     "bg": "img/ng06b_girlyanda.webp",
+     "anim": "img/anim/ng06b_girlyanda.webm",
      "vo": [
       "audio/vo/polnoch_11_0.mp3",
       "audio/vo/polnoch_11_1.mp3",
@@ -1111,28 +1110,21 @@ window.VN = {
      ]
     },
     {
-     "tx": "— Он как Аркаша в этом возрасте, — добавил отец Аркадия. — Так же за всё хватался.",
-     "bg": "img/ng06d_tost_mat.webp",
-     "vo": [
-      "audio/vo/polnoch_12_0.mp3",
-      "audio/vo/polnoch_12_1.mp3",
-      "audio/vo/polnoch_12_2.mp3"
-     ],
-     "vwho": [
-      "otec",
-      "narr",
-      "otec"
-     ]
+     "tx": "— Он как Аркаша в этом возрасте. Так же за всё хватался.",
+     "bg": "img/ng06b_girlyanda.webp",
+     "anim": "img/anim/ng06b_girlyanda.webm",
+     "vo": "audio/vo/polnoch_12_0.mp3",
+     "vwho": "otec"
     },
     {
      "tx": "На другом конце стола Костя наклонился к Оле:",
-     "bg": "img/ng06d_tost_mat.webp",
+     "bg": "img/ng06g_kostya_olya.webp",
      "vo": "audio/vo/polnoch_13_0.mp3",
      "vwho": "narr"
     },
     {
      "tx": "— Смотри, она улыбается. — Я же говорила, — сказала Оля.",
-     "bg": "img/ng06d_tost_mat.webp",
+     "bg": "img/ng06g_kostya_olya.webp",
      "vo": [
       "audio/vo/polnoch_14_0.mp3",
       "audio/vo/polnoch_14_1.mp3",
@@ -1145,13 +1137,13 @@ window.VN = {
      ]
     },
     {
-     "tx": "Он не подошёл и ничего не сказал. Он сидел на своём конце стола и радовался — и Света видела, что радуется по-настоящему.",
-     "bg": "img/ng06d_tost_mat.webp",
+     "tx": "Он не подошёл и ничего не сказал. Просто сидел и радовался — и Света видела, что по-настоящему.",
+     "bg": "img/ng06g_kostya_olya.webp",
      "vo": "audio/vo/polnoch_15_0.mp3",
      "vwho": "narr"
     },
     {
-     "tx": "За окном разом захлопало — во дворе и дальше, над крышами. Света стояла у стекла, и в нём отражались и ёлка, и Аркаша с лампочкой в кулаке.",
+     "tx": "За окном разом захлопало — во дворе и дальше, над крышами. Света стояла у стекла.",
      "bg": "img/ng06c_okno_salyut.webp",
      "anim": "img/anim/ng06c_okno_salyut.webm",
      "vo": "audio/vo/polnoch_16_0.mp3",
@@ -1166,7 +1158,7 @@ window.VN = {
     },
     {
      "tx": "— Света, садись, оливье стынет! — позвала мать Аркадия.",
-     "bg": "img/ng06_stol_polnoch.webp",
+     "bg": "img/ng06h_sveta_saditsya.webp",
      "vo": [
       "audio/vo/polnoch_18_0.mp3",
       "audio/vo/polnoch_18_1.mp3"
@@ -1177,8 +1169,8 @@ window.VN = {
      ]
     },
     {
-     "tx": "Она вернулась к столу и села, и улыбка не сошла с её лица, пока она шла.",
-     "bg": "img/ng06_stol_polnoch.webp",
+     "tx": "Она вернулась к столу и села, и улыбка не сошла с её лица.",
+     "bg": "img/ng06h_sveta_saditsya.webp",
      "vo": "audio/vo/polnoch_19_0.mp3",
      "vwho": "narr"
     }
@@ -1499,5 +1491,5 @@ window.VN = {
  "qr": "",
  "qrUrl": "https://github.com/piroman99/sveta-stories",
  "qrNote": "Исходники рассказа — по коду",
- "ver": 3285676418
+ "ver": 317308865
 };
