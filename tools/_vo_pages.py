@@ -47,10 +47,11 @@ def iter_quotes(tx):
 def main():
     story = 'vn'
     for a in sys.argv[1:]:
-        if a in ('vn', 'vn2'):
+        if a in ('vn', 'vn2', 'vn3'):
             story = a
     script = (_build.SCRIPT if story == 'vn'
-              else os.path.join(ROOT, 'assets', 'script2.txt'))
+              else os.path.join(ROOT, 'assets',
+                                'script2.txt' if story == 'vn2' else 'script3.txt'))
     out = (OUT if story == 'vn'
            else os.path.join(ROOT, 'data', 'vo_pages_%s.json' % story))
     nodes, _music, _forks = _build.parse_script(script)

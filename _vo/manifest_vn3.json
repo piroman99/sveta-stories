@@ -1,0 +1,2126 @@
+{
+ "prolog_00_0": {
+  "sha": "40714625617f0073",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "prolog_00_0_0.wav",
+  "text": "Тридцать первого декабря в неврологии было тихо. За окном шёл снег, ровный, без ветра. Ноябрь она уже отлежала, декабрь кончался сегодня.",
+  "dur": 12.67,
+  "price": 0.78
+ },
+ "prolog_01_0": {
+  "sha": "1878bfddbc765b32",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "prolog_01_0_0.wav",
+  "text": "Утром её снова ставили на ноги. Две медсестры держали под мышки, мама стояла рядом и не дышала. Она простояла десять секунд, и ноги подогнулись сами.",
+  "dur": 12.33,
+  "price": 0.85
+ },
+ "prolog_01_1": {
+  "sha": "d3b47d8b5d2f7390",
+  "role": "vrach",
+  "voice": "Daniel",
+  "file": "prolog_01_1_0.wav",
+  "text": "Завтра попробуем снова",
+  "dur": 1.8,
+  "price": 0.24
+ },
+ "prolog_01_2": {
+  "sha": "a744ad0b41875bb9",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "prolog_01_2_0.wav",
+  "text": "сказал врач.",
+  "dur": 1.09,
+  "price": 0.07
+ },
+ "prolog_02_0": {
+  "sha": "188dc6ce79b34ab6",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "prolog_02_0_0.wav",
+  "text": "Под вечер пришла мама, с мороза, с сумкой. Села рядом на край кровати и долго держала Свету за руку. Потом достала из сумки мандарин и маленькую ёлочку в банке, поставила на тумбочку, рядом с кружкой., Пусть постоит, сказала она., Пахнет ведь. Ёлка пахла. Мама посидела ещё, поглядела на часы и стала собираться, ей было ещё добираться. У двери обернулась:, Ну, с наступающим. И ушла, притворив за собой дверь.",
+  "dur": 36.35,
+  "price": 2.32
+ },
+ "prolog_03_0": {
+  "sha": "3638e41696fb4f07",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "prolog_03_0_0.wav",
+  "text": "В половине двенадцатого в коридоре включили телевизор. Дверь в палату была приоткрыта, и оттуда доносилось то музыка, то смех, то голос диктора.",
+  "dur": 11.94,
+  "price": 0.82
+ },
+ "prolog_04_0": {
+  "sha": "342518ffe19d1c35",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "prolog_04_0_0.wav",
+  "text": "Потом там стало тихо, и Света услышала, как в палатах и в коридоре вслух отсчитывают последние секунды. Часы ударили двенадцать. Она лежала и считала: ноябрь, декабрь... январь. Январь наступил, она его досчитала.",
+  "dur": 19.76,
+  "price": 1.21
+ },
+ "prolog_05_0": {
+  "sha": "4d2f5f76d021cb6f",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "prolog_05_0_0.wav",
+  "text": "Её никто не поздравлял. Она сказала в темноту, сама себе:",
+  "dur": 5.13,
+  "price": 0.33
+ },
+ "prolog_05_1": {
+  "sha": "1792b4a3a396c3d2",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "prolog_05_1_0.wav",
+  "text": "С Новым годом",
+  "dur": 0.91,
+  "price": 0.08
+ },
+ "prolog_05_2": {
+  "sha": "195dde0df301b7ed",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "prolog_05_2_0.wav",
+  "text": "Света загадала одно: чтобы я вылечилась и ходила. И чтобы жизнь была простая и понятная, как у людей.",
+  "dur": 7.9,
+  "price": 0.58
+ },
+ "kvartira_00_0": {
+  "sha": "1725538977c4281d",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "kvartira_00_0_0.wav",
+  "text": "Год спустя. Тридцать первого декабря в квартире пахло ёлкой и молоком.",
+  "dur": 6.61,
+  "price": 0.4
+ },
+ "kvartira_01_0": {
+  "sha": "8611a88a1d5d0a13",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "kvartira_01_0_0.wav",
+  "text": "Ёлка стояла на столе, в стеклянной банке: маленькая, в два ряда мишуры. Света нарядила её, пока Аркаша спал. У двери ждала собранная сумка, в ней, деньги на дорогу и на гостинцы.",
+  "dur": 13.99,
+  "price": 1.01
+ },
+ "kvartira_02_0": {
+  "sha": "9b3d9022cd899158",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "kvartira_02_0_0.wav",
+  "text": "На стене висела фотография Аркадия: костюм, смеётся, не глядя в объектив. Под ней, папка с её тетрадями: конспекты, вырезки, листы в клетку. Света не убирала её с осени.",
+  "dur": 14.03,
+  "price": 0.96
+ },
+ "kvartira_03_0": {
+  "sha": "41579fc222f43b8f",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "kvartira_03_0_0.wav",
+  "text": "Света давала Аркаше прикорм с ложечки. Он тянулся к мишуре, она отвела его руку:",
+  "dur": 6.77,
+  "price": 0.46
+ },
+ "kvartira_03_1": {
+  "sha": "0f8d78a372530c08",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "kvartira_03_1_0.wav",
+  "text": "Нельзя, золотой",
+  "dur": 1.72,
+  "price": 0.09
+ },
+ "kvartira_04_0": {
+  "sha": "b3e925e18a837592",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "kvartira_04_0_0.wav",
+  "text": "За окном хлопнуло. Света вздрогнула, прижала Аркашу к себе, и сама над собой засмеялась: петарды.",
+  "dur": 8.26,
+  "price": 0.55
+ },
+ "kvartira_05_0": {
+  "sha": "ec3ad867c556ac31",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "kvartira_05_0_0.wav",
+  "text": "Затрещал телефон на стене. Оля, запыхавшаяся, ещё из сада, в костюме:",
+  "dur": 8.26,
+  "price": 0.4
+ },
+ "kvartira_05_1": {
+  "sha": "e69da729a2f22c0e",
+  "role": "olya",
+  "voice": "Leda",
+  "file": "kvartira_05_1_0.wav",
+  "text": "Свет, мы отыграли! Отец Аркадия нас сам позвал с Костей, чтоб молодёжи не скучно. Мы костюмы снимем, и туда",
+  "dur": 6.62,
+  "price": 0.61
+ },
+ "kvartira_06_0": {
+  "sha": "128b3bf0d25605f1",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "kvartira_06_0_0.wav",
+  "text": "Мы уже собраны",
+  "dur": 1.58,
+  "price": 0.08
+ },
+ "kvartira_06_1": {
+  "sha": "efaec350e09fcba2",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "kvartira_06_1_0.wav",
+  "text": "сказала Света.",
+  "dur": 1.25,
+  "price": 0.08
+ },
+ "kvartira_06_2": {
+  "sha": "c96384eb609c2b4e",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "kvartira_06_2_0.wav",
+  "text": "За нами заедут.",
+  "dur": 1.44,
+  "price": 0.09
+ },
+ "kvartira_07_0": {
+  "sha": "2e573a7ea5015d7b",
+  "role": "olya",
+  "voice": "Leda",
+  "file": "kvartira_07_0_0.wav",
+  "text": "Вот и ладно. Догоняем!",
+  "dur": 2.15,
+  "price": 0.13
+ },
+ "kvartira_08_0": {
+  "sha": "b0feab350bb8112e",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "kvartira_08_0_0.wav",
+  "text": "Света повесила трубку и ещё раз посмотрела на сумку у двери. Всё было решено ещё утром.",
+  "dur": 7.88,
+  "price": 0.5
+ },
+ "podezd_00_0": {
+  "sha": "fe9663be1ad2668f",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "podezd_00_0_0.wav",
+  "text": "Снег шёл мокрый, ложился на асфальт серой кашей. Света отодвинула занавеску: у подъезда замерла машина, дверца открыта, и отец Аркадия выходил из-за руля, в пальто, шапку держал в руке.",
+  "dur": 15.92,
+  "price": 1.05
+ },
+ "podezd_01_0": {
+  "sha": "30a222b20e97f42f",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "podezd_01_0_0.wav",
+  "text": "Она узнала его сразу. От окна отшатнулась, одёрнула кофту и пошла к Аркаше.",
+  "dur": 6.02,
+  "price": 0.43
+ },
+ "podezd_02_0": {
+  "sha": "f8df0cba31778e9c",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "podezd_02_0_0.wav",
+  "text": "На лестнице пахло сыростью и чужим ужином. Шаги поднимались неспешно, с остановкой на площадке.",
+  "dur": 8.11,
+  "price": 0.54
+ },
+ "podezd_03_0": {
+  "sha": "042e6edb67436505",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "podezd_03_0_0.wav",
+  "text": "Она открыла дверь с Аркашей на руках. Отец Аркадия стоял на площадке с шапкой в руке и через порог не шагнул.",
+  "dur": 8.78,
+  "price": 0.62
+ },
+ "podezd_04_0": {
+  "sha": "cbf3a4f211ab14e8",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "podezd_04_0_0.wav",
+  "text": "Здравствуйте.",
+  "dur": 0.89,
+  "price": 0.08
+ },
+ "podezd_05_0": {
+  "sha": "aa03a3d9777f7bef",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "file": "podezd_05_0_0.wav",
+  "text": "Здравствуй, Света. Деда Саша приехал вот.",
+  "dur": 2.87,
+  "price": 0.24
+ },
+ "podezd_05_1": {
+  "sha": "d2ca88e0a3a67aed",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "podezd_05_1_0.wav",
+  "text": "Он шагнул ближе, заглянул в лицо внуку.",
+  "dur": 3.16,
+  "price": 0.23
+ },
+ "podezd_05_2": {
+  "sha": "0d7cee00b3682012",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "file": "podezd_05_2_0.wav",
+  "text": "А это кто у нас? Аркаша!",
+  "dur": 2.92,
+  "price": 0.14
+ },
+ "podezd_06_0": {
+  "sha": "89e222816d104fae",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "podezd_06_0_0.wav",
+  "text": "Аркаша завозился у неё на руках, потянулся к нему и загулил, узнал.",
+  "dur": 6.55,
+  "price": 0.38
+ },
+ "podezd_07_0": {
+  "sha": "1d724f7a5ec12367",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "podezd_07_0_0.wav",
+  "text": "Он не входил и не торопил, стоял и смотрел, как внук тянется к нему с чужих рук.",
+  "dur": 6.83,
+  "price": 0.46
+ },
+ "podezd_08_0": {
+  "sha": "671686ae3de28525",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "file": "podezd_08_0_0.wav",
+  "text": "Жена днём уехала, стол накрыла. Я за вами.",
+  "dur": 3.34,
+  "price": 0.24
+ },
+ "podezd_09_0": {
+  "sha": "8ca30345bcc646b3",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "podezd_09_0_0.wav",
+  "text": "Мы готовы.",
+  "dur": 0.81,
+  "price": 0.06
+ },
+ "podezd_10_0": {
+  "sha": "607728bd9540d4c0",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "file": "podezd_10_0_0.wav",
+  "text": "Готовы...",
+  "dur": 0.64,
+  "price": 0.06
+ },
+ "podezd_10_1": {
+  "sha": "1b40962f80376ac8",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "podezd_10_1_0.wav",
+  "text": "Он переложил шапку из руки в руку.",
+  "dur": 2.45,
+  "price": 0.2
+ },
+ "podezd_10_2": {
+  "sha": "fe69f07213844baf",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "file": "podezd_10_2_0.wav",
+  "text": "Я не за сыном приехал. За тобой.",
+  "dur": 2.98,
+  "price": 0.19
+ },
+ "podezd_11_0": {
+  "sha": "24cf4135b9490df1",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "podezd_11_0_0.wav",
+  "text": "Света держала сумку двумя руками.",
+  "dur": 3.11,
+  "price": 0.19
+ },
+ "podezd_12_0": {
+  "sha": "033e6cc562136541",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "podezd_12_0_0.wav",
+  "text": "Я не хочу, чтобы Аркаша рос у вас на горбу. Что ему надо, я сама заработаю.",
+  "dur": 4.4,
+  "price": 0.43
+ },
+ "podezd_13_0": {
+  "sha": "4120738e11a743ab",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "podezd_13_0_0.wav",
+  "text": "Отец Аркадия усмехнулся. Взял у неё сумку и отступил от двери, стал ждать, пока она оденет сына.",
+  "dur": 8.4,
+  "price": 0.55
+ },
+ "shesterka_00_0": {
+  "sha": "7f67ee24a43d7300",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "shesterka_00_0_0.wav",
+  "text": "В шестёрке было холодно. Печка дула еле тёплым, и стекло оттаивало двумя полукружьями над дворниками.",
+  "dur": 8.58,
+  "price": 0.58
+ },
+ "shesterka_01_0": {
+  "sha": "80b4f1e3908c93da",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "shesterka_01_0_0.wav",
+  "text": "Костя сидел за рулём в красной шубе поверх свитера, бороду сдвинул на подбородок, шапку положил на торпеду. От шубы в машине пахло нафталином.",
+  "dur": 10.44,
+  "price": 0.81
+ },
+ "shesterka_02_0": {
+  "sha": "356ebcfb4d78ad72",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "shesterka_02_0_0.wav",
+  "text": "Оля рядом, в голубом платье Снегурочки поверх пальто, косички растрёпались, на коленях термос, зажатый двумя руками.",
+  "dur": 9.97,
+  "price": 0.66
+ },
+ "shesterka_03_0": {
+  "sha": "b35af5ffcd5f74ea",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "shesterka_03_0_0.wav",
+  "text": "Сзади на сиденье лежал мешок с остатками подарков, мишура и белый парик.",
+  "dur": 7.21,
+  "price": 0.41
+ },
+ "shesterka_04_0": {
+  "sha": "902450b432639307",
+  "role": "olya",
+  "voice": "Leda",
+  "file": "shesterka_04_0_0.wav",
+  "text": "Всё",
+  "dur": 0.88,
+  "price": 0.02
+ },
+ "shesterka_04_1": {
+  "sha": "65df2894036d1da4",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "shesterka_04_1_0.wav",
+  "text": "сказала Оля.",
+  "dur": 1.72,
+  "price": 0.07
+ },
+ "shesterka_04_2": {
+  "sha": "20a2c40b1d391e4d",
+  "role": "olya",
+  "voice": "Leda",
+  "file": "shesterka_04_2_0.wav",
+  "text": "Больше никаких ёлок. Я Снегурочкой на всю жизнь наелась.",
+  "dur": 3.71,
+  "price": 0.32
+ },
+ "shesterka_05_0": {
+  "sha": "0e94bc0caddc78d1",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "shesterka_05_0_0.wav",
+  "text": "А мне понравилось",
+  "dur": 1.73,
+  "price": 0.1
+ },
+ "shesterka_05_1": {
+  "sha": "db5bcd5e0bd9aee0",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "shesterka_05_1_0.wav",
+  "text": "сказал Костя.",
+  "dur": 1.16,
+  "price": 0.08
+ },
+ "shesterka_05_2": {
+  "sha": "f23c724556d816a1",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "shesterka_05_2_0.wav",
+  "text": "Дети верят.",
+  "dur": 1.12,
+  "price": 0.07
+ },
+ "shesterka_06_0": {
+  "sha": "a9aac05108be3df0",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "shesterka_06_0_0.wav",
+  "text": "Зал был маленький, с низким потолком, и гирлянда пахла горячей пылью. Снежинки из бумаги на нитках поворачивались от сквозняка.",
+  "dur": 11.24,
+  "price": 0.72
+ },
+ "shesterka_07_0": {
+  "sha": "2cdfc8abff393268",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "shesterka_07_0_0.wav",
+  "text": "Здравствуйте, ребята! Я Дедушка Мороз!",
+  "dur": 4.71,
+  "price": 0.22
+ },
+ "shesterka_07_1": {
+  "sha": "a7d620a67758d2e7",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "shesterka_07_1_0.wav",
+  "text": "сказал Костя басом и сам услышал, что голос сел.",
+  "dur": 3.94,
+  "price": 0.28
+ },
+ "shesterka_08_0": {
+  "sha": "1ddc482af7d2ef0f",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "shesterka_08_0_0.wav",
+  "text": "Мальчик лет шести вышел из ряда, потянул его за полу шубы:",
+  "dur": 4.47,
+  "price": 0.33
+ },
+ "shesterka_08_1": {
+  "sha": "392c1c9e907a7e0a",
+  "role": "malchik",
+  "voice": "Leda",
+  "file": "shesterka_08_1_0.wav",
+  "text": "Дедушка Мороз, а ты настоящий?",
+  "dur": 2.49,
+  "price": 0.17
+ },
+ "shesterka_09_0": {
+  "sha": "c0ea6fd69199629c",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "shesterka_09_0_0.wav",
+  "text": "Настоящий",
+  "dur": 0.93,
+  "price": 0.06
+ },
+ "shesterka_09_1": {
+  "sha": "39c7ab242abbab9f",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "shesterka_09_1_0.wav",
+  "text": "сказал Костя и присел, чтобы быть с ним одного роста.",
+  "dur": 4.4,
+  "price": 0.3
+ },
+ "shesterka_09_2": {
+  "sha": "8c71f014b532a916",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "shesterka_09_2_0.wav",
+  "text": "Просто устал немного.",
+  "dur": 3.16,
+  "price": 0.12
+ },
+ "shesterka_10_0": {
+  "sha": "538e1a5d9e123e03",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "shesterka_10_0_0.wav",
+  "text": "В машине опять стало слышно, как тарахтит мотор и как под колёсами хлюпает снег.",
+  "dur": 5.68,
+  "price": 0.46
+ },
+ "shesterka_11_0": {
+  "sha": "abe93316c3a7e443",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "shesterka_11_0_0.wav",
+  "text": "Костя кивнул на заднее сиденье:",
+  "dur": 2.05,
+  "price": 0.18
+ },
+ "shesterka_12_0": {
+  "sha": "b35e0814b8c0f914",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "shesterka_12_0_0.wav",
+  "text": "Подарки остались. Отдадим Аркаше.",
+  "dur": 4.12,
+  "price": 0.19
+ },
+ "shesterka_13_0": {
+  "sha": "16a7624776104d10",
+  "role": "olya",
+  "voice": "Leda",
+  "file": "shesterka_13_0_0.wav",
+  "text": "Отдадим",
+  "dur": 0.67,
+  "price": 0.04
+ },
+ "shesterka_13_1": {
+  "sha": "65df2894036d1da4",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "shesterka_13_1_0.wav",
+  "text": "сказала Оля.",
+  "dur": 0.9,
+  "price": 0.07
+ },
+ "shesterka_14_0": {
+  "sha": "2fbf874227ab7138",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "shesterka_14_0_0.wav",
+  "text": "У неё застыли руки на термосе. Костя снял рукавицу, взял её ладонь, не чтобы согреть красиво, а потому что у неё в самом деле были ледяные пальцы.",
+  "dur": 11.85,
+  "price": 0.83
+ },
+ "shesterka_15_0": {
+  "sha": "e9241e15a0377cbc",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "shesterka_15_0_0.wav",
+  "text": "Согреется.",
+  "dur": 0.87,
+  "price": 0.06
+ },
+ "shesterka_16_0": {
+  "sha": "6718053eda852fb9",
+  "role": "olya",
+  "voice": "Leda",
+  "file": "shesterka_16_0_0.wav",
+  "text": "Уже.",
+  "dur": 0.59,
+  "price": 0.03
+ },
+ "shesterka_17_0": {
+  "sha": "c228498f365141c1",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "shesterka_17_0_0.wav",
+  "text": "Он поцеловал её коротко, как ставят точку. Сзади загорелся зелёный, и кто-то посигналил, вежливо, один раз.",
+  "dur": 9.38,
+  "price": 0.61
+ },
+ "shesterka_18_0": {
+  "sha": "0ecb7213f93eac4c",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "shesterka_18_0_0.wav",
+  "text": "Костя отпустил её руку, включил передачу и поехал.",
+  "dur": 4.39,
+  "price": 0.29
+ },
+ "shesterka_19_0": {
+  "sha": "572e76e0bbe14de8",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "shesterka_19_0_0.wav",
+  "text": "Дом родителей Аркадия стоял в глубине двора: два этажа кирпича, высокие окна, за глухим забором. Двор был расчищен до асфальта.",
+  "dur": 9.97,
+  "price": 0.72
+ },
+ "shesterka_20_0": {
+  "sha": "6b5dfcbc8dc37aed",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "shesterka_20_0_0.wav",
+  "text": "У крыльца стоял большой тёмный джип, ещё тёплый, снег на капоте подтаивал. На заднем сиденье за стеклом, детское кресло, пристёгнутое лицом назад, на ремешке висит погремушка: Аркашу привезли минуты три назад.",
+  "dur": 16.34,
+  "price": 1.19
+ },
+ "shesterka_21_0": {
+  "sha": "b4e42a593adc28a3",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "shesterka_21_0_0.wav",
+  "text": "Костя поставил шестёрку в стороне, у сугроба, и заглушил мотор. Дворники замерли посередине стекла.",
+  "dur": 8.73,
+  "price": 0.57
+ },
+ "shesterka_22_0": {
+  "sha": "04156e80b73a7145",
+  "role": "olya",
+  "voice": "Leda",
+  "file": "shesterka_22_0_0.wav",
+  "text": "Нам бы так",
+  "dur": 0.92,
+  "price": 0.06
+ },
+ "shesterka_22_1": {
+  "sha": "02d86a719f0e3b65",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "shesterka_22_1_0.wav",
+  "text": "сказала Оля, глядя на джип.",
+  "dur": 2.31,
+  "price": 0.16
+ },
+ "shesterka_23_0": {
+  "sha": "eaecc1d72ac9c1b0",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "shesterka_23_0_0.wav",
+  "text": "Нам и так нормально",
+  "dur": 2.28,
+  "price": 0.11
+ },
+ "shesterka_23_1": {
+  "sha": "db5bcd5e0bd9aee0",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "shesterka_23_1_0.wav",
+  "text": "сказал Костя.",
+  "dur": 1.09,
+  "price": 0.08
+ },
+ "shesterka_24_0": {
+  "sha": "957b3a07868acffb",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "shesterka_24_0_0.wav",
+  "text": "Оля вышла, вытащила с заднего сиденья мешок за горловину и поставила на снег.",
+  "dur": 6.0,
+  "price": 0.44
+ },
+ "shesterka_25_0": {
+  "sha": "49dc8495b8bdc7d7",
+  "role": "olya",
+  "voice": "Leda",
+  "file": "shesterka_25_0_0.wav",
+  "text": "Подарки не замёрзли?",
+  "dur": 1.1,
+  "price": 0.12
+ },
+ "shesterka_26_0": {
+  "sha": "bd80eed7eb3c6c5d",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "shesterka_26_0_0.wav",
+  "text": "Не успели.",
+  "dur": 0.82,
+  "price": 0.06
+ },
+ "shesterka_27_0": {
+  "sha": "f27aa35437b719ec",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "shesterka_27_0_0.wav",
+  "text": "Она подняла мешок, Костя взял термос, и они пошли к дому, мимо тёплого джипа, к дверям, где горел свет.",
+  "dur": 9.36,
+  "price": 0.59
+ },
+ "dom_00_0": {
+  "sha": "6e112c948ab59f75",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dom_00_0_0.wav",
+  "text": "Прихожая была большая, в два света. Через арку виднелась ёлка, под самый потолок, в стеклянных шарах, и от неё шёл тёплый запах хвои, смешанный с горячим.",
+  "dur": 13.99,
+  "price": 0.88
+ },
+ "dom_01_0": {
+  "sha": "8d3d0714c0ef76f7",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dom_01_0_0.wav",
+  "text": "Света шагнула через порог и остановилась: дальше был дом, куда её позвали.",
+  "dur": 7.23,
+  "price": 0.42
+ },
+ "dom_02_0": {
+  "sha": "4ea41ddf2a621e97",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dom_02_0_0.wav",
+  "text": "Мать Аркадия вышла из кухни в фартуке, на ходу вытирая руки о полотенце:",
+  "dur": 5.07,
+  "price": 0.41
+ },
+ "dom_02_1": {
+  "sha": "9ee60f0f3de8c4f7",
+  "role": "mater",
+  "voice": "Gacrux",
+  "file": "dom_02_1_0.wav",
+  "text": "Ну наконец-то. Мы уж думали, не дождёмся.",
+  "dur": 3.59,
+  "price": 0.24
+ },
+ "dom_03_0": {
+  "sha": "b98162278f38cfa8",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dom_03_0_0.wav",
+  "text": "Она забрала Аркашу, уверенно, как берут своего, поцеловала в макушку и передала мужу.",
+  "dur": 7.58,
+  "price": 0.49
+ },
+ "dom_04_0": {
+  "sha": "b56769d2b5d2c505",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "dom_04_0_0.wav",
+  "text": "Мы приехали",
+  "dur": 1.06,
+  "price": 0.07
+ },
+ "dom_04_1": {
+  "sha": "efaec350e09fcba2",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dom_04_1_0.wav",
+  "text": "сказала Света.",
+  "dur": 1.34,
+  "price": 0.08
+ },
+ "dom_05_0": {
+  "sha": "802f77b805483c45",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dom_05_0_0.wav",
+  "text": "Отец Аркадия повесил её пальто и поправил плечики на вешалке:",
+  "dur": 4.62,
+  "price": 0.35
+ },
+ "dom_05_1": {
+  "sha": "ebbe0ddbeb047d88",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "file": "dom_05_1_0.wav",
+  "text": "Теперь все дома.",
+  "dur": 1.05,
+  "price": 0.1
+ },
+ "dom_06_0": {
+  "sha": "ddb049edfb5c605d",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dom_06_0_0.wav",
+  "text": "Звонок в дверь, короткий и настойчивый. Мать Аркадия пошла открывать и всплеснула руками:",
+  "dur": 7.8,
+  "price": 0.51
+ },
+ "dom_06_1": {
+  "sha": "bc92ab0ad6549b32",
+  "role": "mater",
+  "voice": "Gacrux",
+  "file": "dom_06_1_0.wav",
+  "text": "Ой, батюшки!",
+  "dur": 1.86,
+  "price": 0.07
+ },
+ "dom_07_0": {
+  "sha": "b5a99ded1e100d49",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dom_07_0_0.wav",
+  "text": "На пороге стоял Дед Мороз: красная шуба, борода сдвинута на подбородок, шапка в руке. Рядом, Снегурочка в голубом платье поверх пальто, с мешком за горловину.",
+  "dur": 12.4,
+  "price": 0.9
+ },
+ "dom_08_0": {
+  "sha": "1715f40f82dac543",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dom_08_0_0.wav",
+  "text": "Оба раскрасневшиеся с мороза, изо рта пар.",
+  "dur": 3.92,
+  "price": 0.24
+ },
+ "dom_09_0": {
+  "sha": "87416ca752bbcd77",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dom_09_0_0.wav",
+  "text": "Света узнала их сразу.",
+  "dur": 2.02,
+  "price": 0.13
+ },
+ "dom_10_0": {
+  "sha": "e556ce70b12b08b9",
+  "role": "olya",
+  "voice": "Leda",
+  "file": "dom_10_0_0.wav",
+  "text": "Здравствуйте!",
+  "dur": 1.06,
+  "price": 0.08
+ },
+ "dom_10_1": {
+  "sha": "f02ee18a558a39d2",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dom_10_1_0.wav",
+  "text": "бодро сказала Оля.",
+  "dur": 2.08,
+  "price": 0.11
+ },
+ "dom_10_2": {
+  "sha": "c4a4dc60c7304e36",
+  "role": "olya",
+  "voice": "Leda",
+  "file": "dom_10_2_0.wav",
+  "text": "Мы с халтуры. У нас подарки остались. Можно?",
+  "dur": 3.03,
+  "price": 0.25
+ },
+ "dom_11_0": {
+  "sha": "3f26a90215d12627",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "dom_11_0_0.wav",
+  "text": "Дед Мороз доставил",
+  "dur": 3.1,
+  "price": 0.11
+ },
+ "dom_11_1": {
+  "sha": "13c8766407ff09fb",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dom_11_1_0.wav",
+  "text": "сказал Костя и поправил бороду.",
+  "dur": 2.79,
+  "price": 0.18
+ },
+ "dom_11_2": {
+  "sha": "579f19f6fa5d00c9",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "dom_11_2_0.wav",
+  "text": "Снегурочка, при нём.",
+  "dur": 3.02,
+  "price": 0.12
+ },
+ "dom_12_0": {
+  "sha": "d4e6e97720285b5a",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dom_12_0_0.wav",
+  "text": "Оля поставила мешок у ёлки и оглянулась на Свету:",
+  "dur": 4.22,
+  "price": 0.28
+ },
+ "dom_13_0": {
+  "sha": "e66cc817cf90a684",
+  "role": "olya",
+  "voice": "Leda",
+  "file": "dom_13_0_0.wav",
+  "text": "Свет, привет. Ты всё-таки приехала.",
+  "dur": 2.31,
+  "price": 0.2
+ },
+ "dom_14_0": {
+  "sha": "c48c1fa309634f41",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "dom_14_0_0.wav",
+  "text": "Приехала",
+  "dur": 0.86,
+  "price": 0.05
+ },
+ "dom_14_1": {
+  "sha": "efaec350e09fcba2",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dom_14_1_0.wav",
+  "text": "сказала Света.",
+  "dur": 1.16,
+  "price": 0.08
+ },
+ "dom_15_0": {
+  "sha": "3daa963226069ff9",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dom_15_0_0.wav",
+  "text": "Оля подошла ближе и понизила голос:",
+  "dur": 3.02,
+  "price": 0.2
+ },
+ "dom_16_0": {
+  "sha": "ecd67fca84dd53f1",
+  "role": "olya",
+  "voice": "Leda",
+  "file": "dom_16_0_0.wav",
+  "text": "Я знала.",
+  "dur": 0.86,
+  "price": 0.05
+ },
+ "dom_17_0": {
+  "sha": "8836a70a57a98fc8",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dom_17_0_0.wav",
+  "text": "Мать Аркадия уже тянула её за рукав:",
+  "dur": 3.03,
+  "price": 0.21
+ },
+ "dom_17_1": {
+  "sha": "1303655ea561b258",
+  "role": "mater",
+  "voice": "Gacrux",
+  "file": "dom_17_1_0.wav",
+  "text": "Снегурочка! Иди сюда, расскажешь, как там дети верили.",
+  "dur": 5.56,
+  "price": 0.31
+ },
+ "dom_18_0": {
+  "sha": "fadd2c68c0950f41",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dom_18_0_0.wav",
+  "text": "В прихожей остались Света и Костя.",
+  "dur": 2.97,
+  "price": 0.2
+ },
+ "dom_19_0": {
+  "sha": "c8f4f6499766d1de",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dom_19_0_0.wav",
+  "text": "Он переминался с ноги на ногу и вертел шапку в руках.",
+  "dur": 5.22,
+  "price": 0.3
+ },
+ "dom_19_1": {
+  "sha": "57aa4dfca0b2ce4c",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "dom_19_1_0.wav",
+  "text": "Света. Здравствуй.",
+  "dur": 2.16,
+  "price": 0.11
+ },
+ "dom_20_0": {
+  "sha": "5a337b5a9b341506",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "dom_20_0_0.wav",
+  "text": "Здравствуй, Костя.",
+  "dur": 1.12,
+  "price": 0.11
+ },
+ "dom_21_0": {
+  "sha": "fe76f465c27b5df0",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dom_21_0_0.wav",
+  "text": "Он не подошёл. Она не отвернулась.",
+  "dur": 3.86,
+  "price": 0.2
+ },
+ "dom_22_0": {
+  "sha": "2d3b08db98ed8d23",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "dom_22_0_0.wav",
+  "text": "Хорошо, что ты здесь",
+  "dur": 2.49,
+  "price": 0.12
+ },
+ "dom_22_1": {
+  "sha": "b222699695a3c69c",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dom_22_1_0.wav",
+  "text": "сказал он просто.",
+  "dur": 1.31,
+  "price": 0.1
+ },
+ "dom_23_0": {
+  "sha": "4718c82243a2c81b",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dom_23_0_0.wav",
+  "text": "И пошёл в гостиную, но на середине прихожей остановился: пройти мимо Аркаши в шубе Деда Мороза было невозможно.",
+  "dur": 8.8,
+  "price": 0.63
+ },
+ "dom_24_0": {
+  "sha": "83fe134bfff2e5e3",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dom_24_0_0.wav",
+  "text": "Костя протянул руки, и отец Аркадия, усмехнувшись, отдал ему внука. Взял его бережно, обеими руками, будто своего.",
+  "dur": 10.7,
+  "price": 0.65
+ },
+ "dom_25_0": {
+  "sha": "0c7b5bbe6c86955a",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "dom_25_0_0.wav",
+  "text": "Здравствуй, Аркадий Аркадьевич",
+  "dur": 2.55,
+  "price": 0.17
+ },
+ "dom_25_1": {
+  "sha": "db5bcd5e0bd9aee0",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dom_25_1_0.wav",
+  "text": "сказал Костя.",
+  "dur": 1.36,
+  "price": 0.08
+ },
+ "dom_26_0": {
+  "sha": "dfcd3e2354d1994c",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dom_26_0_0.wav",
+  "text": "Аркаша ухватил его за бороду и потянул. Костя не отнял.",
+  "dur": 4.82,
+  "price": 0.32
+ },
+ "dom_27_0": {
+  "sha": "02b20da7cfede2ae",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "dom_27_0_0.wav",
+  "text": "Света стояла и смотрела. Говорить ничего не надо было. Из гостиной уже звали к столу.",
+  "dur": 6.03,
+  "price": 0.49
+ },
+ "stol_00_0": {
+  "sha": "209e355781075289",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "stol_00_0_0.wav",
+  "text": "За столом было шумно и тепло. Ёлка стояла в гостиной, до потолка, и от неё тянуло смолой и мандаринами.",
+  "dur": 8.15,
+  "price": 0.59
+ },
+ "stol_01_0": {
+  "sha": "9437ca88638cf85d",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "stol_01_0_0.wav",
+  "text": "Мама сидела рядом с матерью Аркадия. Обе молчали, но молчали одинаково, и от этого за столом было спокойно.",
+  "dur": 9.22,
+  "price": 0.61
+ },
+ "stol_02_0": {
+  "sha": "02b86e32785c3ba6",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "stol_02_0_0.wav",
+  "text": "Ещё в сентябре, за чаем, мать Аркадия обронила: нужен главный бухгалтер, а хорошего нет, кого ни возьмут, всё не то. Света тогда ничего не сказала, только кивнула.",
+  "dur": 14.34,
+  "price": 0.93
+ },
+ "stol_03_0": {
+  "sha": "afafc237c155ef7f",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "stol_03_0_0.wav",
+  "text": "И три месяца училась молча: курсы, модем, бухгалтерские форумы, всё по ночам, когда Аркаша уснёт.",
+  "dur": 9.69,
+  "price": 0.55
+ },
+ "stol_04_0": {
+  "sha": "a08714926c8462f1",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "stol_04_0_0.wav",
+  "text": "А в октябре мать Аркадия привезла накладные за лето и старые ведомости, всё, что в конторе так и лежало.",
+  "dur": 8.02,
+  "price": 0.59
+ },
+ "stol_04_1": {
+  "sha": "2223e452674319bd",
+  "role": "mater",
+  "voice": "Gacrux",
+  "file": "stol_04_1_0.wav",
+  "text": "Посмотри, разберись",
+  "dur": 2.1,
+  "price": 0.11
+ },
+ "stol_04_2": {
+  "sha": "3f2978fd543ecb5b",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "stol_04_2_0.wav",
+  "text": "сказала она.",
+  "dur": 1.25,
+  "price": 0.07
+ },
+ "stol_04_3": {
+  "sha": "ec988dd1146d4b18",
+  "role": "mater",
+  "voice": "Gacrux",
+  "file": "stol_04_3_0.wav",
+  "text": "А то у нас никто не разберётся",
+  "dur": 3.09,
+  "price": 0.17
+ },
+ "stol_04_4": {
+  "sha": "e8576ad589fe0874",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "stol_04_4_0.wav",
+  "text": "Света разобрала. К ноябрю она уже знала, где у них что не сходится.",
+  "dur": 5.52,
+  "price": 0.38
+ },
+ "stol_05_0": {
+  "sha": "c679cd82febe6d2e",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "stol_05_0_0.wav",
+  "text": "Теперь она достала свою папку и положила её на стол, перед отцом Аркадия.",
+  "dur": 5.66,
+  "price": 0.42
+ },
+ "stol_06_0": {
+  "sha": "41e1e1b55a95f73f",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "stol_06_0_0.wav",
+  "text": "Это не про вас",
+  "dur": 1.69,
+  "price": 0.08
+ },
+ "stol_06_1": {
+  "sha": "3f2978fd543ecb5b",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "stol_06_1_0.wav",
+  "text": "сказала она.",
+  "dur": 1.19,
+  "price": 0.07
+ },
+ "stol_06_2": {
+  "sha": "c6eb149f905c78ea",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "stol_06_2_0.wav",
+  "text": "Что разобрала за осень, что предлагаю дальше, и список того, что мне нужно посмотреть в первый месяц. Если возьмёте.",
+  "dur": 9.61,
+  "price": 0.66
+ },
+ "stol_07_0": {
+  "sha": "0208b35dd5962eab",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "stol_07_0_0.wav",
+  "text": "За столом стало тихо. Отец Аркадия отставил рюмку и посмотрел на неё долго, без усмешки.",
+  "dur": 9.37,
+  "price": 0.5
+ },
+ "stol_08_0": {
+  "sha": "cb2f65520c70f894",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "file": "stol_08_0_0.wav",
+  "text": "Света, ты не на собеседовании. Ты дома.",
+  "dur": 2.78,
+  "price": 0.23
+ },
+ "stol_08_1": {
+  "sha": "a64f78ab92b5100b",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "stol_08_1_0.wav",
+  "text": "Он помолчал.",
+  "dur": 1.89,
+  "price": 0.07
+ },
+ "stol_08_2": {
+  "sha": "3f56a2fa907dfc1a",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "file": "stol_08_2_0.wav",
+  "text": "Но раз принесла, покажи.",
+  "dur": 2.04,
+  "price": 0.14
+ },
+ "stol_09_0": {
+  "sha": "9af39d192ddec6a9",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "stol_09_0_0.wav",
+  "text": "Она открыла папку. Не отчёт, тетрадные листы в клетку: что сошлось, что не сошлось, и отдельная страница, что спросить в первую неделю.",
+  "dur": 11.81,
+  "price": 0.77
+ },
+ "stol_10_0": {
+  "sha": "9aa64df2110c6f08",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "stol_10_0_0.wav",
+  "text": "Он читал молча. Листал, возвращался назад, вёл пальцем по строчкам. Ни разу не переспросил.",
+  "dur": 8.97,
+  "price": 0.52
+ },
+ "stol_11_0": {
+  "sha": "3c87b9ed9e2b9768",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "file": "stol_11_0_0.wav",
+  "text": "Это ты сама?",
+  "dur": 1.47,
+  "price": 0.07
+ },
+ "stol_12_0": {
+  "sha": "88d910b77e783573",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "stol_12_0_0.wav",
+  "text": "Сама.",
+  "dur": 0.58,
+  "price": 0.03
+ },
+ "stol_13_0": {
+  "sha": "6ee664e559c81d37",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "stol_13_0_0.wav",
+  "text": "Он ещё полистал, потом закрыл папку и положил на неё ладонь.",
+  "dur": 5.72,
+  "price": 0.34
+ },
+ "stol_14_0": {
+  "sha": "072cd208573fbf67",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "file": "stol_14_0_0.wav",
+  "text": "С середины января. Не потому, что просила. Потому, что умеешь.",
+  "dur": 4.65,
+  "price": 0.36
+ },
+ "stol_15_0": {
+  "sha": "166b90cba0636a28",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "stol_15_0_0.wav",
+  "text": "Света кивнула. Сказать спасибо было бы лишним, и она не сказала.",
+  "dur": 5.66,
+  "price": 0.37
+ },
+ "stol_16_0": {
+  "sha": "8a73dfabe344f28f",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "stol_16_0_0.wav",
+  "text": "На другом конце стола Костя, без бороды, ел холодец и слушал Олю, которая что-то рассказывала маме Светы. Оля смеялась, мама тоже.",
+  "dur": 10.76,
+  "price": 0.74
+ },
+ "stol_17_0": {
+  "sha": "fee338f0332aca77",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "stol_17_0_0.wav",
+  "text": "Мать Аркадия смотрела на Свету через стол и улыбалась, коротко, одними глазами.",
+  "dur": 7.15,
+  "price": 0.45
+ },
+ "stol_18_0": {
+  "sha": "39b750a04c433b28",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "stol_18_0_0.wav",
+  "text": "Рядом с папкой, у ножки ёлки, лежал мешок с подарками. Работа и праздник, в одной комнате.",
+  "dur": 8.7,
+  "price": 0.51
+ },
+ "polnoch_00_0": {
+  "sha": "6dc46a427308ffd4",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "polnoch_00_0_0.wav",
+  "text": "К двенадцати за столом стало тише. Телевизор в гостиной смотрел синим, диктор говорил что-то бодрое, и его никто не слушал. Часы показывали без пяти, и мама Светы отставила вилку.",
+  "dur": 15.06,
+  "price": 1.02
+ },
+ "polnoch_01_0": {
+  "sha": "319e3970316d775d",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "polnoch_01_0_0.wav",
+  "text": "За окном уже запускали первое, в стекле отразились красные и зелёные точки.",
+  "dur": 6.35,
+  "price": 0.43
+ },
+ "polnoch_02_0": {
+  "sha": "8a9f874b37091fa4",
+  "role": "mater",
+  "voice": "Gacrux",
+  "file": "polnoch_02_0_0.wav",
+  "text": "Тише!",
+  "dur": 0.61,
+  "price": 0.03
+ },
+ "polnoch_02_1": {
+  "sha": "0b8c1415d9506424",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "polnoch_02_1_0.wav",
+  "text": "сказала мать Аркадия.",
+  "dur": 2.04,
+  "price": 0.12
+ },
+ "polnoch_02_2": {
+  "sha": "395b773bd777acc3",
+  "role": "mater",
+  "voice": "Gacrux",
+  "file": "polnoch_02_2_0.wav",
+  "text": "Сейчас будут бить.",
+  "dur": 1.37,
+  "price": 0.11
+ },
+ "polnoch_02_3": {
+  "sha": "6e30d415ae4d1bbc",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "polnoch_02_3_0.wav",
+  "text": "Отец Аркадия поднял Аркашу с дивана и перехватил удобнее.",
+  "dur": 4.92,
+  "price": 0.33
+ },
+ "polnoch_03_0": {
+  "sha": "9a3b618f26818757",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "polnoch_03_0_0.wav",
+  "text": "Куранты ударили. Двенадцать раз, с паузами, и каждый удар отдавался в стекле.",
+  "dur": 8.14,
+  "price": 0.44
+ },
+ "polnoch_04_0": {
+  "sha": "88944f159ad8a9e9",
+  "role": "olya",
+  "voice": "Leda",
+  "file": "polnoch_04_0_0.wav",
+  "text": "С Новым годом!",
+  "dur": 1.08,
+  "price": 0.08
+ },
+ "polnoch_04_1": {
+  "sha": "0176805808dad74f",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "polnoch_04_1_0.wav",
+  "text": "крикнула Оля раньше всех и засмеялась. По телевизору погасло и зажглось: три нуля. Пробка ушла в потолок.",
+  "dur": 9.99,
+  "price": 0.6
+ },
+ "polnoch_05_0": {
+  "sha": "d50cc26303d76d43",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "polnoch_05_0_0.wav",
+  "text": "Мать Аркадия подняла бокал последней и посмотрела на Свету через стол:",
+  "dur": 5.5,
+  "price": 0.4
+ },
+ "polnoch_06_0": {
+  "sha": "cefb849bed8531c6",
+  "role": "mater",
+  "voice": "Gacrux",
+  "file": "polnoch_06_0_0.wav",
+  "text": "Ну, с Новым годом. И чтоб у Аркаши всё было... И у тебя, Света.",
+  "dur": 6.36,
+  "price": 0.36
+ },
+ "polnoch_07_0": {
+  "sha": "aba404e7418c3539",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "polnoch_07_0_0.wav",
+  "text": "За столом стало тихо, как бывает после таких слов. Света кивнула и отпила из своего бокала, там был лимонад. Мама смотрела на неё и ничего не сказала.",
+  "dur": 13.89,
+  "price": 0.85
+ },
+ "polnoch_08_0": {
+  "sha": "7d7358169003865f",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "polnoch_08_0_0.wav",
+  "text": "Отец Аркадия пересадил Аркашу поближе к ёлке, и тот вдруг потянулся к гирлянде, всей рукой, не дотягиваясь.",
+  "dur": 8.84,
+  "price": 0.61
+ },
+ "polnoch_09_0": {
+  "sha": "f5f1f7d294251d47",
+  "role": "mater",
+  "voice": "Gacrux",
+  "file": "polnoch_09_0_0.wav",
+  "text": "Ой",
+  "dur": 1.02,
+  "price": 0.02
+ },
+ "polnoch_09_1": {
+  "sha": "0b8c1415d9506424",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "polnoch_09_1_0.wav",
+  "text": "сказала мать Аркадия.",
+  "dur": 1.84,
+  "price": 0.12
+ },
+ "polnoch_09_2": {
+  "sha": "d101819f0a6ce447",
+  "role": "mater",
+  "voice": "Gacrux",
+  "file": "polnoch_09_2_0.wav",
+  "text": "Смотри-ка.",
+  "dur": 1.38,
+  "price": 0.06
+ },
+ "polnoch_10_0": {
+  "sha": "82e89e7cf85e429e",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "polnoch_10_0_0.wav",
+  "text": "Разговоры смолкли сами. Отец Аркадия подвинул внука ближе, и Аркаша ухватил лампочку в кулак.",
+  "dur": 7.93,
+  "price": 0.53
+ },
+ "polnoch_11_0": {
+  "sha": "0c657b80c00e8bb1",
+  "role": "sveta",
+  "voice": "Despina",
+  "file": "polnoch_11_0_0.wav",
+  "text": "Не обожгись",
+  "dur": 0.92,
+  "price": 0.07
+ },
+ "polnoch_11_1": {
+  "sha": "252103d8c763b3d8",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "polnoch_11_1_0.wav",
+  "text": "сказала Света, но он уже держал, и лампочка светилась сквозь его ладонь красным.",
+  "dur": 6.98,
+  "price": 0.46
+ },
+ "polnoch_11_2": {
+  "sha": "fdca2a786195a6f5",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "file": "polnoch_11_2_0.wav",
+  "text": "Ничего",
+  "dur": 0.91,
+  "price": 0.04
+ },
+ "polnoch_11_3": {
+  "sha": "47ce864b7ad67102",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "polnoch_11_3_0.wav",
+  "text": "тихо сказал отец Аркадия.",
+  "dur": 2.47,
+  "price": 0.15
+ },
+ "polnoch_11_4": {
+  "sha": "1e7c8933943d5031",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "file": "polnoch_11_4_0.wav",
+  "text": "Пусть держит.",
+  "dur": 0.92,
+  "price": 0.08
+ },
+ "polnoch_12_0": {
+  "sha": "d7bd3dd8af9dfbdb",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "file": "polnoch_12_0_0.wav",
+  "text": "Он как Аркаша в этом возрасте",
+  "dur": 2.23,
+  "price": 0.17
+ },
+ "polnoch_12_1": {
+  "sha": "b555642984118026",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "polnoch_12_1_0.wav",
+  "text": "добавил отец Аркадия.",
+  "dur": 1.59,
+  "price": 0.12
+ },
+ "polnoch_12_2": {
+  "sha": "b1433c84ba2f1b65",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "file": "polnoch_12_2_0.wav",
+  "text": "Так же за всё хватался.",
+  "dur": 1.96,
+  "price": 0.14
+ },
+ "polnoch_13_0": {
+  "sha": "fe5d99b690178041",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "polnoch_13_0_0.wav",
+  "text": "На другом конце стола Костя наклонился к Оле:",
+  "dur": 3.14,
+  "price": 0.26
+ },
+ "polnoch_14_0": {
+  "sha": "396ce1dcdea9eccc",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "polnoch_14_0_0.wav",
+  "text": "Смотри, она улыбается.",
+  "dur": 2.41,
+  "price": 0.13
+ },
+ "polnoch_14_1": {
+  "sha": "dc1e24779d9320e5",
+  "role": "olya",
+  "voice": "Leda",
+  "file": "polnoch_14_1_0.wav",
+  "text": "Я же говорила",
+  "dur": 0.95,
+  "price": 0.08
+ },
+ "polnoch_14_2": {
+  "sha": "65df2894036d1da4",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "polnoch_14_2_0.wav",
+  "text": "сказала Оля.",
+  "dur": 0.91,
+  "price": 0.07
+ },
+ "polnoch_15_0": {
+  "sha": "e9429e4d2194e981",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "polnoch_15_0_0.wav",
+  "text": "Он не подошёл и ничего не сказал. Он сидел на своём конце стола и радовался, и Света видела, что радуется по-настоящему.",
+  "dur": 9.2,
+  "price": 0.68
+ },
+ "polnoch_16_0": {
+  "sha": "234bbde396c28dc0",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "polnoch_16_0_0.wav",
+  "text": "За окном разом захлопало, во дворе и дальше, над крышами. Света стояла у стекла, и в нём отражались и ёлка, и Аркаша с лампочкой в кулаке.",
+  "dur": 13.07,
+  "price": 0.79
+ },
+ "polnoch_17_0": {
+  "sha": "35f8a5fddd37b68a",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "polnoch_17_0_0.wav",
+  "text": "Салют был далеко, глухой. Она смотрела и не вздрагивала.",
+  "dur": 4.76,
+  "price": 0.32
+ },
+ "polnoch_18_0": {
+  "sha": "dc2417e3d00fb1d9",
+  "role": "mater",
+  "voice": "Gacrux",
+  "file": "polnoch_18_0_0.wav",
+  "text": "Света, садись, оливье стынет!",
+  "dur": 4.06,
+  "price": 0.17
+ },
+ "polnoch_18_1": {
+  "sha": "2d75008e87882f36",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "polnoch_18_1_0.wav",
+  "text": "позвала мать Аркадия.",
+  "dur": 1.96,
+  "price": 0.12
+ },
+ "polnoch_19_0": {
+  "sha": "173e0355692052c7",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "polnoch_19_0_0.wav",
+  "text": "Она вернулась к столу и села, и улыбка не сошла с её лица, пока она шла.",
+  "dur": 6.05,
+  "price": 0.41
+ },
+ "noch_00_0": {
+  "sha": "b2361b7eaad34dc3",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_00_0_0.wav",
+  "text": "Праздник кончился в половине третьего. Мать Аркадия выключила в гостиной верхний свет, и ёлка осталась одна, с гирляндой и осыпавшейся мишурой.",
+  "dur": 11.84,
+  "price": 0.81
+ },
+ "noch_01_0": {
+  "sha": "11a2d28dd5719227",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_01_0_0.wav",
+  "text": "В коридоре горела одна лампочка, и по стенам шли длинные тени от пальто на вешалке.",
+  "dur": 7.49,
+  "price": 0.47
+ },
+ "noch_02_0": {
+  "sha": "fb4b64345924d2fc",
+  "role": "mater",
+  "voice": "Gacrux",
+  "file": "noch_02_0_0.wav",
+  "text": "Ты ложись рядом с Аркашей",
+  "dur": 2.44,
+  "price": 0.15
+ },
+ "noch_02_1": {
+  "sha": "b7574e5182666100",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_02_1_0.wav",
+  "text": "сказала матери Светы мать Аркадия.",
+  "dur": 3.02,
+  "price": 0.2
+ },
+ "noch_02_2": {
+  "sha": "37be4f81937588c2",
+  "role": "mater",
+  "voice": "Gacrux",
+  "file": "noch_02_2_0.wav",
+  "text": "Он ночью встаёт, а Свете отдохнуть надо.",
+  "dur": 3.78,
+  "price": 0.23
+ },
+ "noch_03_0": {
+  "sha": "87fa609eb9a5a442",
+  "role": "mama",
+  "voice": "Gacrux",
+  "file": "noch_03_0_0.wav",
+  "text": "Да я и рада",
+  "dur": 1.22,
+  "price": 0.07
+ },
+ "noch_03_1": {
+  "sha": "5483a1cfb027ee7f",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_03_1_0.wav",
+  "text": "сказала мама, и было видно, что не притворяется. Аркашу она несла по коридору и что-то ему говорила на ухо, тихо, своё.",
+  "dur": 9.58,
+  "price": 0.68
+ },
+ "noch_04_0": {
+  "sha": "bd12aa91a2513413",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_04_0_0.wav",
+  "text": "Свете постелили в соседней комнате. Кровать узкая, бельё чистое и жёсткое, на подушке пахло мылом, а от стен, чужим домом.",
+  "dur": 11.3,
+  "price": 0.7
+ },
+ "noch_05_0": {
+  "sha": "cedec377e163ba49",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_05_0_0.wav",
+  "text": "Она легла и не сразу поняла, что делать с тишиной. В панели за стеной всегда кто-то ходил или ругался, а тут дом только пощёлкивал и гудел холодильником.",
+  "dur": 11.56,
+  "price": 0.87
+ },
+ "noch_06_0": {
+  "sha": "3176e392bb0461d5",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_06_0_0.wav",
+  "text": "В гостевой горел ночник. Костя сидел на кровати в красной шубе и не знал, куда её девать.",
+  "dur": 6.28,
+  "price": 0.51
+ },
+ "noch_07_0": {
+  "sha": "bacfb2d0ecc31546",
+  "role": "olya",
+  "voice": "Leda",
+  "file": "noch_07_0_0.wav",
+  "text": "Снимай, Дед Мороз, отработали",
+  "dur": 2.24,
+  "price": 0.17
+ },
+ "noch_07_1": {
+  "sha": "65df2894036d1da4",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_07_1_0.wav",
+  "text": "сказала Оля.",
+  "dur": 1.03,
+  "price": 0.07
+ },
+ "noch_08_0": {
+  "sha": "43c44add5e6461f3",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_08_0_0.wav",
+  "text": "Она сняла с него бороду и положила на тумбочку, а он повесил шубу на спинку стула и остался в свитере.",
+  "dur": 8.04,
+  "price": 0.58
+ },
+ "noch_09_0": {
+  "sha": "828ab31fefe51851",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "noch_09_0_0.wav",
+  "text": "Отработали",
+  "dur": 3.86,
+  "price": 0.06
+ },
+ "noch_09_1": {
+  "sha": "db5bcd5e0bd9aee0",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_09_1_0.wav",
+  "text": "сказал Костя.",
+  "dur": 1.24,
+  "price": 0.08
+ },
+ "noch_10_0": {
+  "sha": "1e9b447a9090b71b",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_10_0_0.wav",
+  "text": "Оля села рядом, всё ещё в голубом платье, и положила голову ему на плечо. Он ничего не сказал, только придержал её за плечо ладонью.",
+  "dur": 11.92,
+  "price": 0.75
+ },
+ "noch_11_0": {
+  "sha": "a881217e8e57cde9",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_11_0_0.wav",
+  "text": "Света вышла за водой и на середине коридора услышала за дверью гостевой, как скрипнула кровать и как кто-то засмеялся в подушку и сказал ой.",
+  "dur": 11.09,
+  "price": 0.8
+ },
+ "noch_12_0": {
+  "sha": "a1a35d5958376615",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_12_0_0.wav",
+  "text": "Она налила воды на кухне и вернулась к себе. За стеной стало тихо.",
+  "dur": 6.86,
+  "price": 0.38
+ },
+ "noch_13_0": {
+  "sha": "89c6f0ac5f1c8007",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_13_0_0.wav",
+  "text": "Ночью заплакал Аркаша, коротко и требовательно, как умеют только дети в чужом доме. Света встала сразу, нашарила халат и вышла в коридор.",
+  "dur": 11.34,
+  "price": 0.78
+ },
+ "noch_14_0": {
+  "sha": "d74c7b53878ceda8",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_14_0_0.wav",
+  "text": "На пороге мама уже стояла, в его халате поверх ночной рубашки:",
+  "dur": 4.91,
+  "price": 0.36
+ },
+ "noch_15_0": {
+  "sha": "70a322a04491bd90",
+  "role": "mama",
+  "voice": "Gacrux",
+  "file": "noch_15_0_0.wav",
+  "text": "Я сама. Спи.",
+  "dur": 1.67,
+  "price": 0.07
+ },
+ "noch_16_0": {
+  "sha": "8611fa7651a9141c",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_16_0_0.wav",
+  "text": "Света хотела сказать, что он не заснёт, что его надо на руках, но мама уже закрывала дверь, и из-за двери было слышно, как она забормотала то же самое, что говорила ей когда-то.",
+  "dur": 12.19,
+  "price": 1.01
+ },
+ "noch_17_0": {
+  "sha": "c508ad2c51f115fd",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_17_0_0.wav",
+  "text": "Света постояла в коридоре, вернулась и легла. Дверь в детской закрылась, дом постоял и затих.",
+  "dur": 9.35,
+  "price": 0.53
+ },
+ "noch_18_0": {
+  "sha": "66591f0d0275f7c7",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "noch_18_0_0.wav",
+  "text": "Утром она проснулась оттого, что было светло.",
+  "dur": 3.51,
+  "price": 0.26
+ },
+ "utro_00_0": {
+  "sha": "b4665fab1b92c6bb",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_00_0_0.wav",
+  "text": "Первое января было серым. Мокрый снег шёл с ночи и лежал на подоконнике тонким слоем, а двор внизу был чистый, будто его подмели.",
+  "dur": 12.55,
+  "price": 0.73
+ },
+ "utro_01_0": {
+  "sha": "a65084ce9033af85",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_01_0_0.wav",
+  "text": "На кухне уже гремели противнем. Мать Аркадия стояла у плиты в фартуке поверх платья и не оборачивалась, только сказала в сторону:",
+  "dur": 10.36,
+  "price": 0.73
+ },
+ "utro_02_0": {
+  "sha": "fe740e37219c18ec",
+  "role": "mater",
+  "voice": "Gacrux",
+  "file": "utro_02_0_0.wav",
+  "text": "Садись, чего стоишь. Сырники стынут.",
+  "dur": 4.24,
+  "price": 0.21
+ },
+ "utro_03_0": {
+  "sha": "7eb6cf0a61c92ab3",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_03_0_0.wav",
+  "text": "Мама Светы вышла с Аркашей на руках, выспавшаяся, спокойная, в халате с чужого плеча. Аркаша держал её за ворот и смотрел на свет из окна.",
+  "dur": 12.59,
+  "price": 0.79
+ },
+ "utro_04_0": {
+  "sha": "f561cc5847128d07",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_04_0_0.wav",
+  "text": "Света вышла следом и остановилась в дверях: на кухне пахло творогом, кофе и чужим домом, и от этого вдруг захотелось есть.",
+  "dur": 10.51,
+  "price": 0.7
+ },
+ "utro_05_0": {
+  "sha": "dfc4693b5cc56ad8",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_05_0_0.wav",
+  "text": "Костя вышел в свитере отца Аркадия, своя рубашка осталась в гостевой, пригладил волосы и сел на краешек стула.",
+  "dur": 8.17,
+  "price": 0.63
+ },
+ "utro_06_0": {
+  "sha": "a13c2ab7d250a1ed",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_06_0_0.wav",
+  "text": "Оля вышла за ним босиком, в красной шубе Деда Мороза на голое тело, запахнутая на одну пуговицу. Косички растрёпались, на щеке след от подушки.",
+  "dur": 12.15,
+  "price": 0.81
+ },
+ "utro_07_0": {
+  "sha": "8bae6708aebd74e3",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_07_0_0.wav",
+  "text": "Никто ничего не сказал. Мать Аркадия только подвинула ей тарелку:",
+  "dur": 4.87,
+  "price": 0.37
+ },
+ "utro_08_0": {
+  "sha": "46eaaae9a36b26dd",
+  "role": "mater",
+  "voice": "Gacrux",
+  "file": "utro_08_0_0.wav",
+  "text": "Ну, артисты, садитесь.",
+  "dur": 3.23,
+  "price": 0.13
+ },
+ "utro_09_0": {
+  "sha": "7284c6a91965da4a",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "file": "utro_09_0_0.wav",
+  "text": "Свитер мой",
+  "dur": 1.05,
+  "price": 0.06
+ },
+ "utro_09_1": {
+  "sha": "d201c0bd849dee25",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_09_1_0.wav",
+  "text": "сказал отец Аркадия, не поднимая глаз от газеты.",
+  "dur": 3.76,
+  "price": 0.28
+ },
+ "utro_09_2": {
+  "sha": "af828b895866ce4e",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "file": "utro_09_2_0.wav",
+  "text": "Хорошо сидит.",
+  "dur": 0.82,
+  "price": 0.08
+ },
+ "utro_10_0": {
+  "sha": "d7fecc954dcf58a3",
+  "role": "kostya",
+  "voice": "Charon",
+  "file": "utro_10_0_0.wav",
+  "text": "Спасибо",
+  "dur": 0.8,
+  "price": 0.04
+ },
+ "utro_10_1": {
+  "sha": "db5bcd5e0bd9aee0",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_10_1_0.wav",
+  "text": "сказал Костя.",
+  "dur": 1.26,
+  "price": 0.08
+ },
+ "utro_11_0": {
+  "sha": "4aaddfd9b41597b1",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_11_0_0.wav",
+  "text": "И это спасибо было не за свитер, и все за столом это поняли, и никто не стал уточнять.",
+  "dur": 8.21,
+  "price": 0.49
+ },
+ "utro_12_0": {
+  "sha": "2b25ceecbd304ccf",
+  "role": "mater",
+  "voice": "Gacrux",
+  "file": "utro_12_0_0.wav",
+  "text": "Тапочки в прихожей, в шкафу",
+  "dur": 3.5,
+  "price": 0.16
+ },
+ "utro_12_1": {
+  "sha": "e943e903e8168712",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_12_1_0.wav",
+  "text": "сказала матери Аркадия.",
+  "dur": 1.71,
+  "price": 0.14
+ },
+ "utro_12_2": {
+  "sha": "1c59477b1cec9b8f",
+  "role": "mater",
+  "voice": "Gacrux",
+  "file": "utro_12_2_0.wav",
+  "text": "А то простудишься, Снегурочка.",
+  "dur": 3.06,
+  "price": 0.17
+ },
+ "utro_13_0": {
+  "sha": "644fefda61d1fa37",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_13_0_0.wav",
+  "text": "После завтрака отец Аркадия взял чашку и кивнул Свете на веранду.",
+  "dur": 5.76,
+  "price": 0.37
+ },
+ "utro_14_0": {
+  "sha": "aa38349a2018e3a2",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_14_0_0.wav",
+  "text": "На веранде было холодно и тихо. Снег лежал на перилах ровно, без следов, и было слышно, как где-то за домом кто-то чистит машину.",
+  "dur": 10.3,
+  "price": 0.73
+ },
+ "utro_15_0": {
+  "sha": "871aaba616fa537c",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "file": "utro_15_0_0.wav",
+  "text": "Кассы за декабрь я тебе отдам в понедельник",
+  "dur": 2.83,
+  "price": 0.25
+ },
+ "utro_15_1": {
+  "sha": "f57935337ba08105",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_15_1_0.wav",
+  "text": "сказал он.",
+  "dur": 0.9,
+  "price": 0.06
+ },
+ "utro_15_2": {
+  "sha": "e85a63d3eea6bd7c",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "file": "utro_15_2_0.wav",
+  "text": "С них и начнёшь. С середины января, как договорились.",
+  "dur": 4.14,
+  "price": 0.3
+ },
+ "utro_16_0": {
+  "sha": "34845f96cbc56b14",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_16_0_0.wav",
+  "text": "Света кивнула. Он посмотрел на неё поверх чашки и добавил:",
+  "dur": 5.87,
+  "price": 0.33
+ },
+ "utro_17_0": {
+  "sha": "4fc7672216f1c7f0",
+  "role": "otec",
+  "voice": "Sadaltager",
+  "file": "utro_17_0_0.wav",
+  "text": "И не сиди там до ночи. Аркаша без матери не должен привыкать.",
+  "dur": 4.74,
+  "price": 0.35
+ },
+ "utro_18_0": {
+  "sha": "a0ef08ea7593f913",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_18_0_0.wav",
+  "text": "Она опять кивнула, и он ушёл в дом, и она осталась с чашкой в руках.",
+  "dur": 5.54,
+  "price": 0.39
+ },
+ "utro_19_0": {
+  "sha": "c6bd2bf38c6ad43c",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_19_0_0.wav",
+  "text": "Через стекло было видно, как он остановился в гостиной, как мама передала ему Аркашу, как он поднял его на руки, высоко, к самой гирлянде, и как Аркаша опять потянулся к огням.",
+  "dur": 13.56,
+  "price": 1.0
+ },
+ "utro_20_0": {
+  "sha": "b1a174bbb5924a6d",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_20_0_0.wav",
+  "text": "В доме было слышно, как мать Аркадия что-то говорит на кухне, как Оля смеётся, как гудит Аркаша на руках у деда.",
+  "dur": 8.39,
+  "price": 0.64
+ },
+ "utro_21_0": {
+  "sha": "553ee9e54803e08d",
+  "role": "narr",
+  "voice": "Iapetus",
+  "file": "utro_21_0_0.wav",
+  "text": "На стуле у веранды лежала забытая борода Деда Мороза, белая, с резинкой. Света смотрела на неё и на снег за стеклом.",
+  "dur": 10.72,
+  "price": 0.66
+ }
+}

@@ -341,6 +341,295 @@ STYLE_VN2 = {
 }
 
 
+# --------------------------------------------------------------- история 3
+# Каст тот же, что в историях 1–2 (выборы Ивана). Мать Аркадия — Gacrux со
+# «старым» стилем (его выбор 2026-12-31 по пробе mater_audition.mp3),
+# отец Аркадия он же «деда Саша» — одна роль `otec` (Sadaltager).
+VOICES_VN3 = {
+    'narr': VOICES_VN2['narr'],
+    'sveta': VOICES_VN2['sveta'],
+    'kostya': VOICES_VN2['kostya'],
+    'olya': VOICES_VN2['olya'],
+    'mama': VOICES_VN2['mama'],
+    'otec': VOICES_VN2['otec'],
+    'mater': VOICES_VN2['mater'],
+    'vrach': VOICES_VN2['vrach'],
+    'malchik': {
+        'voice': 'Leda',
+        'style': ('Звонкий детский голос, мальчик лет шести. Спрашивает громко, без '
+                  'боязни, с любопытством, коротко. Не взрослая женщина, не шёпот.'),
+    },
+}
+
+# Страницы с ёлочками-репликами: роли по порядку.
+QUOTES_VN3 = {
+    'prolog:1': ['vrach'],
+    'prolog:5': ['sveta'],
+    'kvartira:3': ['sveta'],
+    'kvartira:5': ['olya'],
+    'stol:4': ['mater'],
+}
+
+# Страницы-диалоги (реплики с тире): роли речевых кусков ПО ПОРЯДКУ.
+QUOTERS_VN3 = {
+    'kvartira:6': ['sveta'],
+    'kvartira:7': ['olya'],
+    'podezd:4': ['sveta'],
+    'podezd:8': ['otec'],
+    'podezd:9': ['sveta'],
+    'podezd:12': ['sveta'],
+    'shesterka:4': ['olya'],
+    'shesterka:5': ['kostya'],
+    'shesterka:7': ['kostya'],
+    'shesterka:8': ['malchik'],
+    'shesterka:9': ['kostya'],
+    'shesterka:12': ['kostya'],
+    'shesterka:13': ['olya'],
+    'shesterka:15': ['kostya'],
+    'shesterka:16': ['olya'],
+    'shesterka:22': ['olya'],
+    'shesterka:23': ['kostya'],
+    'shesterka:25': ['olya'],
+    'shesterka:26': ['kostya'],
+    'dom:2': ['mater'],
+    'dom:4': ['sveta'],
+    'dom:5': ['otec'],
+    'dom:6': ['mater'],
+    'dom:11': ['kostya'],
+    'dom:13': ['olya'],
+    'dom:14': ['sveta'],
+    'dom:16': ['olya'],
+    'dom:17': ['mater'],
+    'dom:19': ['kostya'],
+    'dom:20': ['sveta'],
+    'dom:22': ['kostya'],
+    'dom:25': ['kostya'],
+    'stol:6': ['sveta'],
+    'stol:11': ['otec'],
+    'stol:12': ['sveta'],
+    'stol:14': ['otec'],
+    'polnoch:6': ['mater'],
+    'polnoch:9': ['mater'],
+    'polnoch:12': ['otec'],
+    'polnoch:14': ['kostya', 'olya'],
+    'noch:2': ['mater'],
+    'noch:7': ['olya'],
+    'noch:9': ['kostya'],
+    'noch:15': ['mama'],
+    'utro:2': ['mater'],
+    'utro:8': ['mater'],
+    'utro:9': ['otec'],
+    'utro:10': ['kostya'],
+    'utro:12': ['mater'],
+    'utro:15': ['otec'],
+    'utro:17': ['otec'],
+}
+
+# Страницы, где разбивка автоматом врёт (вставка автора/рассказ посреди
+# реплики): сегменты заданы руками.
+VN3_MANUAL = {
+    'podezd:5': [('otec', 'Здравствуй, Света. Деда Саша приехал вот.'),
+                 ('narr', 'Он шагнул ближе, заглянул в лицо внуку.'),
+                 ('otec', 'А это кто у нас? Аркаша!')],
+    'podezd:10': [('otec', 'Готовы…'),
+                  ('narr', 'Он переложил шапку из руки в руку.'),
+                  ('otec', 'Я не за сыном приехал. За тобой.')],
+    'dom:10': [('olya', 'Здравствуйте!'),
+               ('narr', 'бодро сказала Оля.'),
+               ('olya', 'Мы с халтуры. У нас подарки остались. Можно?')],
+    'stol:8': [('otec', 'Света, ты не на собеседовании. Ты дома.'),
+               ('narr', 'Он помолчал.'),
+               ('otec', 'Но раз принесла — покажи.')],
+    'polnoch:2': [('mater', 'Тише!'),
+                  ('narr', 'сказала мать Аркадия.'),
+                  ('mater', 'Сейчас будут бить.'),
+                  ('narr', 'Отец Аркадия поднял Аркашу с дивана и перехватил '
+                           'удобнее.')],
+    'polnoch:4': [('olya', 'С Новым годом!'),
+                  ('narr', 'крикнула Оля раньше всех и засмеялась. По телевизору '
+                           'погасло и зажглось: три нуля. Пробка ушла в потолок.')],
+    'polnoch:11': [('sveta', 'Не обожгись'),
+                   ('narr', 'сказала Света, но он уже держал, и лампочка '
+                            'светилась сквозь его ладонь красным.'),
+                   ('otec', 'Ничего'),
+                   ('narr', 'тихо сказал отец Аркадия.'),
+                   ('otec', 'Пусть держит.')],
+    'polnoch:18': [('mater', 'Света, садись, оливье стынет!'),
+                   ('narr', 'позвала мать Аркадия.')],
+    'shesterka:8': [('narr', 'Мальчик лет шести вышел из ряда, потянул его за '
+                      'полу шубы:'),
+                    ('malchik', 'Дедушка Мороз, а ты настоящий?')],
+    'noch:3': [('mama', 'Да я и рада'),
+               ('narr', 'сказала мама, и было видно, что не притворяется. Аркашу '
+                        'она несла по коридору и что-то ему говорила на ухо, тихо, '
+                        'своё.')],
+}
+
+TAG3 = re.compile(r'^(?:\S+\s+){0,2}(сказал|сказала|сказали|спросил|спросила|'
+                  r'ответил|ответила|проговорил|проговорила|повторил|повторила|'
+                  r'добавил|добавила|крикнул|крикнула|позвал|позвала)\b',
+                  re.IGNORECASE)
+DASH3 = re.compile(r'(?:^|(?<=\n))[ \t]*—[ \t]+|\s*,\s*—\s*|\s+—\s+', re.M)
+
+
+DASH_ANY = re.compile(r'(?:^|(?<=\n))[ \t]*—[ \t]+|\s*,\s*—\s*|\s+—\s+', re.M)
+
+
+def _tag_split(ch):
+    """Кусок, начинающийся с «сказала Оля…», рознять на вставку и речь."""
+    m = re.search(r'[.!?…](?=\s)', ch)
+    if not m:
+        return ch, ''
+    return ch[:m.end()], ch[m.end():]
+
+
+def vn3_dash_runs(tx, roles):
+    """Абзац с тире → куски (роль, текст).
+
+    Репликой считается только тире в начале абзаца/строки, после запятой
+    (вставка автора) или после точки; обычное тире внутри фразы («Звонок в
+    дверь — короткий и настойчивый») остаётся в том же куске.
+    """
+    matches = list(DASH_ANY.finditer(tx))
+    chunks, seps = [], []
+    prev = 0
+    for m in matches:
+        chunks.append(tx[prev:m.start()])
+        seps.append(m.group(0))
+        prev = m.end()
+    chunks.append(tx[prev:])
+
+    out = []
+    ri, last_sp = 0, 'narr'
+    for k, ch in enumerate(chunks):
+        if k:
+            sep = seps[k - 1]
+            st = matches[k - 1].start()
+            before = tx[st - 1] if st > 0 else ''
+            kind = ('turn' if ('\n' in sep or st == 0 or before in '.!?…:')
+                    else ('said' if ',' in sep else 'inline'))
+            if kind == 'inline':
+                # тире внутри фразы: тот же кусок, та же роль
+                if out:
+                    r, t = out[-1]
+                    out[-1] = (r, (t + ' — ' + ch.strip()).strip())
+                continue
+        ch = ch.strip()
+        if not ch:
+            continue
+        if k == 0 and not matches:
+            out.append(('narr', ch))
+            continue
+        if k == 0:
+            out.append(('narr', ch))
+            continue
+        if TAG3.match(ch):
+            tag, rest = _tag_split(ch)
+            out.append(('narr', tag.strip()))
+            if rest.strip():
+                out.append((last_sp, rest.strip()))
+            continue
+        role = roles[ri] if ri < len(roles) else last_sp
+        ri += 1
+        last_sp = role
+        out.append((role, ch))
+    return out
+
+
+def vn3_quote_runs(tx, roles):
+    """Абзац с ёлочками-репликами (как в истории 2)."""
+    spans, depth, start = [], 0, -1
+    for pos, ch in enumerate(tx):
+        if ch == '«':
+            if depth == 0:
+                start = pos
+            depth += 1
+        elif ch == '»' and depth:
+            depth -= 1
+            if depth == 0:
+                spans.append((start, pos + 1))
+    out, i = [], 0
+    for k, (a, b) in enumerate(spans):
+        role = roles[k] if k < len(roles) else 'narr'
+        if a > i:
+            out.append(('narr', tx[i:a]))
+        out.extend(split_quote(tx[a + 1:b - 1], role))
+        i = b
+    if i < len(tx):
+        out.append(('narr', tx[i:]))
+    return out
+
+
+def build_vn3(only=None):
+    global VN2_MODE
+    VN2_MODE = True
+    pages = json.load(open(os.path.join(ROOT, 'data', 'vo_pages_vn3.json'),
+                           encoding='utf-8'))
+    plan, segs_total, chars, unmapped = [], 0, 0, []
+    for pg in pages:
+        key = '%s:%d' % (pg['node'], pg['p'])
+        if only and pg['node'] != only:
+            continue
+        tx = pg['tx']
+        nq = len(pg['quotes'])
+        if key in VN3_MANUAL:
+            runs = list(VN3_MANUAL[key])
+        elif key in QUOTES_VN3:
+            if len(QUOTES_VN3[key]) != nq:
+                sys.exit('%s: в QUOTES_VN3 %d ролей, реплик %d'
+                         % (key, len(QUOTES_VN3[key]), nq))
+            runs = vn3_quote_runs(tx, QUOTES_VN3[key])
+        elif nq:
+            # ёлочки-слова внутри закадра («шестёрке», «спасибо») — не речь
+            runs = [('narr', tx)]
+        elif key in QUOTERS_VN3:
+            runs = vn3_dash_runs(tx, QUOTERS_VN3[key])
+        elif tx.lstrip().startswith('—'):
+            unmapped.append(key)
+            continue
+        else:
+            runs = [('narr', tx)]
+        out = []
+        for role, s in runs:
+            s = clean(s)
+            if not re.search(r'\w', s, re.UNICODE):
+                continue
+            if out and out[-1]['role'] == role:
+                tail = out[-1]['text']
+                joiner = ' ' if tail[-1:] in '.!?…' else ', '
+                out[-1]['text'] = (tail + joiner + s).strip()
+                continue
+            out.append({'role': role, 'text': s})
+        if not out:
+            out = [{'role': 'narr', 'text': clean(tx)}]
+        plan.append({'node': pg['node'], 'p': pg['p'], 'segs': out})
+        segs_total += len(out)
+        chars += sum(len(s['text']) for s in out)
+    out_path = os.path.join(ROOT, 'data', 'vo_plan_vn3.json')
+    json.dump({'voices': VOICES_VN3, 'pages': plan},
+              open(out_path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print('страниц %d, сегментов %d, знаков %d -> %s'
+          % (len(plan), segs_total, chars, os.path.relpath(out_path, ROOT)))
+    if unmapped:
+        print('БЕЗ КАСТА (пропущены): %d' % len(unmapped))
+        print('   ' + ', '.join(unmapped))
+    by = {}
+    for rec in plan:
+        for s in rec['segs']:
+            a = by.setdefault(s['role'], [0, 0])
+            a[0] += 1
+            a[1] += len(s['text'])
+    for r, (n, c) in sorted(by.items()):
+        print('  %-7s %2d сегм. %4d зн.  голос %s'
+              % (r, n, c, VOICES_VN3[r]['voice']))
+    for rec in plan:
+        if len(rec['segs']) > 1:
+            print('%s:%d' % (rec['node'], rec['p']))
+            for s in rec['segs']:
+                print('    %-7s %s' % (s['role'], s['text'][:90]))
+    return 0
+
+
 def clean(s):
     """Текст для TTS: без ёлочек, без ведущего тире, без лишних пробелов."""
     s = s.replace('«', '').replace('»', '')
@@ -381,10 +670,12 @@ def main():
     only = None
     args = sys.argv[1:]
     for i, a in enumerate(args):
-        if a in ('vn', 'vn2'):
+        if a in ('vn', 'vn2', 'vn3'):
             story = a
         elif a == '--only' and i + 1 < len(args):
             only = args[i + 1]
+    if story == 'vn3':
+        return build_vn3(only)
     if story == 'vn':
         pages_path, out_path = PAGES, OUT
         voices, quoters = VOICES, QUOTERS
