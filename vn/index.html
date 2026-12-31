@@ -54,11 +54,11 @@
      родительского контроля (RTA — веб-аналог нашего 18+). -->
 <meta name="rating" content="RTA-5042-1996-1400-1577-RTA">
 <meta name="age-rating" content="18+">
-<link rel="icon" href="img/logo.png?v=170508635">
-<link rel="stylesheet" href="style.css?v=170508635">
+<link rel="icon" href="img/logo.png?v=204254458">
+<link rel="stylesheet" href="style.css?v=204254458">
 <!-- стили шлюза 18+ (age.js); отдельным файлом, чтобы движок и сборник
      держали свои концы style.css -->
-<link rel="stylesheet" href="age.css?v=170508635">
+<link rel="stylesheet" href="age.css?v=204254458">
 <style>
 /* ссылка «Все истории» на витрину: как у ghost-кнопки (button{} ссылку не покрывает).
    Абсолютный адрес — чтобы работала и на sveta1996.ru, и в ZIP для itch.io,
@@ -242,6 +242,9 @@ a.ghost.back-link{display:inline-block; text-decoration:none; white-space:nowrap
     <!-- Титры: кинематографический ролл (появляются в конце серии сами) -->
     <section id="credits" class="screen" aria-hidden="true">
       <div class="cr-stars" aria-hidden="true"><i class="l0"></i><i class="l1"></i><i class="l2"></i></div>
+      <!-- новогоднее убранство титров (Иван 2026-12-31): салют и гирлянда лампочек -->
+      <canvas class="cr-salut" id="crsalut" aria-hidden="true"></canvas>
+      <div class="cr-garland" id="crgarland" aria-hidden="true"></div>
       <div class="cr-view" id="crview">
         <div class="cr-roll" id="crlist"></div>
       </div>
@@ -261,9 +264,9 @@ a.ghost.back-link{display:inline-block; text-decoration:none; white-space:nowrap
   <audio id="voice" preload="auto"></audio>
   <!-- звуки сцены (@sfx): второй канал, музыка под ними приглушается -->
   <audio id="sfx" preload="auto"></audio>
-  <script src="content.js?v=170508635"></script>
+  <script src="content.js?v=204254458"></script>
   <!-- шлюз 18+ (маркировка ФЗ-436): до движка, чтобы заставка не успела мелькнуть -->
-  <script src="age.js?v=170508635"></script>
-  <script src="app.js?v=170508635"></script>
+  <script src="age.js?v=204254458"></script>
+  <script src="app.js?v=204254458"></script>
 </body>
 </html>

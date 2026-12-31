@@ -1935,11 +1935,158 @@
     crMusicOn = false;
     if (D.crMusic && musicKey === D.crMusic) music.loop = true;
   }
+  // ---------- новогоднее убранство титров: гирлянда и салют ----------
+  // Иван 2026-12-31: «гирлянда лампочек хватить. Может еще салют». Оба слоя живут
+  // только пока открыты титры (openCredits/closeCredits). Салют — 2D canvas,
+  // гирлянда — 27 лампочек на SVG-нити; оба уважают prefers-reduced-motion.
+  const LAMP_COLS = [["#ffd27a", "#a8640f"], ["#ff7a66", "#8d1f17"],
+                     ["#8ff0a0", "#1f7a3c"], ["#8fd2ff", "#1a5a94"],
+                     ["#ffe9a8", "#9c7318"]];
+  function crMotionOk() {
+    return !(window.matchMedia &&
+             window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  }
+  function crGarland() {
+    const host = $("crgarland");
+    if (!host) return;
+    host.innerHTML = "";
+    const bays = 3, per = 9;                   // три фестона по 9 лампочек
+    const VBH = 86;                            // высота вьюбокса = px высоты слоя
+    const NS = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(NS, "svg");
+    svg.setAttribute("viewBox", "0 0 100 " + VBH);
+    svg.setAttribute("preserveAspectRatio", "none");
+    let d = "M 0 4";
+    for (let b = 0; b < bays; b++) {
+      const x0 = b * 100 / bays, x1 = (b + 1) * 100 / bays, dx = x1 - x0;
+      d += " C " + (x0 + dx * 0.24).toFixed(2) + " 70, " +
+           (x1 - dx * 0.24).toFixed(2) + " 70, " + x1.toFixed(2) + " 4";
+    }
+    const path = document.createElementNS(NS, "path");
+    path.setAttribute("d", d);
+    path.setAttribute("fill", "none");
+    path.setAttribute("stroke", "rgba(150,165,190,.40)");
+    path.setAttribute("stroke-width", "1.2");
+    path.setAttribute("vector-effect", "non-scaling-stroke");
+    svg.appendChild(path);
+    host.appendChild(svg);
+    const hh = host.clientHeight || VBH, sx = 1, sy = hh / VBH;
+    let n = 0;
+    for (let b = 0; b < bays; b++) {
+      const x0 = b * 100 / bays, dx = 100 / bays;
+      for (let k = 1; k <= per; k++) {
+        const t = k / (per + 1), u = 1 - t;
+        // кубическая Безье с теми же контрольными точками, что у нити
+        const yv = u * u * u * 4 + 3 * u * u * t * 70 + 3 * u * t * t * 70 + t * t * t * 4;
+        const lp = crEl("span", "lp");
+        const col = LAMP_COLS[n % LAMP_COLS.length];
+        lp.style.left = (x0 + t * dx).toFixed(2) + "%";
+        lp.style.top = (yv * sy * sx).toFixed(1) + "px";
+        lp.style.setProperty("--c", col[0]);
+        lp.style.setProperty("--c2", col[1]);
+        lp.style.animationDelay = (n * 0.13).toFixed(2) + "s";
+        host.appendChild(lp);
+        n += 1;
+      }
+    }
+  }
+  const SAL = { on: false, raf: 0, parts: [], flash: [], next: 0, last: 0,
+                cv: null, ctx: null, w: 0, h: 0, dpr: 1, tick: 0 };
+  function salSize() {
+    const cv = SAL.cv;
+    if (!cv || !SAL.ctx) return;
+    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    const w = creditsEl.clientWidth || window.innerWidth;
+    const h = creditsEl.clientHeight || window.innerHeight;
+    if (SAL.w === w && SAL.h === h && SAL.dpr === dpr) return;
+    SAL.w = w; SAL.h = h; SAL.dpr = dpr;
+    cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
+    SAL.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  function salBurst() {
+    const w = SAL.w, h = SAL.h;
+    const cx = w * (0.12 + Math.random() * 0.76);
+    const cy = h * (0.10 + Math.random() * 0.34);
+    const hues = [45, 0, 130, 200, 320, 60];
+    const hue = hues[Math.floor(Math.random() * hues.length)];
+    const n = 46 + Math.floor(Math.random() * 28);
+    const sp = h * (0.15 + Math.random() * 0.15);
+    SAL.flash.push({ x: cx, y: cy, life: 0, max: 0.32, hue: hue, r: h * 0.075 });
+    for (let i = 0; i < n; i++) {
+      const a = (i / n) * Math.PI * 2 + Math.random() * 0.14;
+      const r = sp * (0.55 + Math.random() * 0.55);
+      SAL.parts.push({ x: cx, y: cy, px: cx, py: cy,
+        vx: Math.cos(a) * r, vy: Math.sin(a) * r,
+        life: 0, max: 0.95 + Math.random() * 0.85,
+        hue: hue + (Math.random() * 28 - 14) });
+    }
+  }
+  function salFrame(ts) {
+    if (!SAL.on) return;
+    const dt = Math.min(0.05, Math.max(0, (ts - (SAL.last || ts)) / 1000));
+    SAL.last = ts;
+    if ((SAL.tick += 1) % 30 === 0) salSize();
+    const ctx = SAL.ctx, w = SAL.w, h = SAL.h;
+    ctx.clearRect(0, 0, w, h);
+    if (ts > SAL.next) { salBurst(); SAL.next = ts + 700 + Math.random() * 900; }
+    ctx.globalCompositeOperation = "lighter";
+    ctx.lineCap = "round";
+    for (let i = SAL.flash.length - 1; i >= 0; i--) {
+      const f = SAL.flash[i];
+      f.life += dt;
+      if (f.life > f.max) { SAL.flash.splice(i, 1); continue; }
+      const fk = 1 - f.life / f.max;
+      const rad = f.r * (0.5 + 0.9 * (1 - fk));
+      const gr = ctx.createRadialGradient(f.x, f.y, 0, f.x, f.y, rad);
+      gr.addColorStop(0, "hsla(" + f.hue.toFixed(0) + ",100%,86%," +
+        (0.55 * fk * fk).toFixed(3) + ")");
+      gr.addColorStop(1, "hsla(" + f.hue.toFixed(0) + ",100%,60%,0)");
+      ctx.fillStyle = gr;
+      ctx.beginPath(); ctx.arc(f.x, f.y, rad, 0, Math.PI * 2); ctx.fill();
+    }
+    const g = h * 0.085;
+    for (let i = SAL.parts.length - 1; i >= 0; i--) {
+      const p = SAL.parts[i];
+      p.life += dt;
+      if (p.life > p.max) { SAL.parts.splice(i, 1); continue; }
+      p.px = p.x; p.py = p.y;
+      p.vy += g * dt;
+      p.vx *= 1 - 1.1 * dt; p.vy *= 1 - 1.1 * dt;
+      p.x += p.vx * dt; p.y += p.vy * dt;
+      const k = 1 - p.life / p.max;
+      ctx.strokeStyle = "hsla(" + p.hue.toFixed(0) + ",100%," +
+        (56 + 26 * k).toFixed(0) + "%," + (k * 0.9).toFixed(3) + ")";
+      ctx.lineWidth = 1.1 + 1.1 * k;
+      ctx.beginPath(); ctx.moveTo(p.px, p.py); ctx.lineTo(p.x, p.y); ctx.stroke();
+    }
+    ctx.globalCompositeOperation = "source-over";
+    SAL.raf = requestAnimationFrame(salFrame);
+  }
+  function salutStart() {
+    if (SAL.on || !crMotionOk()) return;
+    SAL.cv = SAL.cv || $("crsalut");
+    if (!SAL.cv || !SAL.cv.getContext) return;
+    SAL.ctx = SAL.ctx || SAL.cv.getContext("2d");
+    if (!SAL.ctx) return;
+    salSize();
+    SAL.on = true; SAL.last = 0; SAL.next = 0; SAL.tick = 0;
+    SAL.parts.length = 0; SAL.flash.length = 0;
+    SAL.raf = requestAnimationFrame(salFrame);
+  }
+  function salutStop() {
+    SAL.on = false;
+    if (SAL.raf) cancelAnimationFrame(SAL.raf);
+    SAL.raf = 0; SAL.parts.length = 0; SAL.flash.length = 0;
+    if (SAL.ctx) SAL.ctx.clearRect(0, 0, SAL.w, SAL.h);
+  }
   function openCredits() {
+    if (crOpen()) return;          // повторный вызов (кнопка/URL) — не плодим второй цикл салюта
     renderCredits();
     endScr.classList.remove("show");        // титры — поверх пустого кадра, не поверх кнопок
     creditsEl.classList.add("show");
     creditsEl.setAttribute("aria-hidden", "false");
+    crGarland();                            // новогодняя гирлянда (Иван 2026-12-31)
+    salutStart();                           // и салют за текстом
     crMusicStart();
     runRoll();
   }
@@ -1951,6 +2098,7 @@
   function closeCredits() {
     creditsEl.classList.remove("show");
     creditsEl.setAttribute("aria-hidden", "true");
+    salutStop();
     stopRoll();
     crMusicEnd();
   }

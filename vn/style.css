@@ -451,7 +451,22 @@ body.nofx #trans, body.nofx #trans .tlogo{transition:none}
 }
 /* STARS:END */
 
-.cr-view{position:absolute; inset:0; overflow:hidden;
+/* ---- новогоднее убранство титров (Иван 2026-12-31: «гирлянда лампочек… может ещё салют»).
+   Оба слоя — только в титрах, 0 ₽ ресурсов: салют — 2D canvas, гирлянда — 27 лампочек HTML/SVG.
+   Салют за текстом (z-index:1), гирлянда над ним у самого верха (z-index:2), сам ролл — .cr-view. ---- */
+.cr-salut{position:absolute; inset:0; width:100%; height:100%; z-index:1; pointer-events:none}
+.cr-garland{position:absolute; top:54px; left:0; right:0; height:64px; z-index:2; pointer-events:none}
+.cr-garland svg{position:absolute; top:0; left:0; width:100%; height:100%; display:block}
+.cr-garland .lp{position:absolute; width:9px; height:14px; margin-left:-4.5px;
+  border-radius:48% 48% 46% 46%;
+  background:radial-gradient(circle at 50% 30%, #fff 0 14%, var(--c) 46%, var(--c2) 100%);
+  box-shadow:0 0 9px 2px var(--c), 0 0 22px 6px rgba(255,214,120,.16);
+  opacity:.9; animation:crLamp 2.6s ease-in-out infinite alternate}
+@keyframes crLamp{from{opacity:.42} to{opacity:1}}
+@media (prefers-reduced-motion: reduce){
+  .cr-garland .lp{animation:none!important; opacity:.85}
+}
+.cr-view{position:absolute; inset:0; overflow:hidden; z-index:3;
   -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 13%,#000 87%,transparent 100%);
           mask-image:linear-gradient(to bottom,transparent 0,#000 13%,#000 87%,transparent 100%)}
 .cr-roll{position:absolute; top:0; left:50%; width:min(90vw,760px);
@@ -489,7 +504,7 @@ body.nofx #trans, body.nofx #trans .tlogo{transition:none}
 .crfin-ttl{margin:0; font-size:clamp(18px,3.4vmin,34px); letter-spacing:.28em; color:#c9d2e2}
 .crfin-line{margin:.9em 0 0; color:#8b94a8; letter-spacing:.18em; text-transform:uppercase;
   font-size:clamp(9px,1.4vmin,13px)}
-.crskip{position:absolute; right:max(14px,3vw); bottom:max(12px,3vh); margin:0; z-index:2;
+.crskip{position:absolute; right:max(14px,3vw); bottom:max(12px,3vh); margin:0; z-index:4;
   font-size:clamp(12px,1.7vmin,16px); padding:.5em 1.4em; opacity:.7}
 .crskip:hover{opacity:1}
 
