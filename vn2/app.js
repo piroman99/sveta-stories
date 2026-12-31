@@ -1474,6 +1474,8 @@
     stopSfx();              // звук сцены не тянем на финальный экран
     const kick = $("e-kicker");
     if (kick && D.endKicker) kick.textContent = D.endKicker;
+    const nx = $("e-next");
+    if (nx) { nx.textContent = D.nextLine || ""; nx.hidden = !D.nextLine; }
     curNode = -1;
     clearCast();
     applyProp(null);        // предмет сцены не должен висеть над финальным экраном
@@ -1876,7 +1878,9 @@
       crList.appendChild(qb);
     }
     fin.appendChild(crEl("p", "crfin-ttl", D.title || "ЗАРЯНКА"));
-    fin.appendChild(crEl("p", "crfin-line", "Ждите следующих серий"));
+    // Строка «Ждите следующих серий» — из данных (D.nextLine); пусто = не выводим
+    // (Иван 2026-12-31: «фразу ждите следующих серий убери, серий больше не будет»).
+    if (D.nextLine) fin.appendChild(crEl("p", "crfin-line", D.nextLine));
     crList.appendChild(fin);
     crList.dataset.done = "1";
   }
